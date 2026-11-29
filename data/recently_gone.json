@@ -1,1 +1,98 @@
-[]
+[
+ {
+  "id": "5d72749c68029b85",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-zoe-a4e38faa18ea826647a9d06e9cc31752-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-29T18:47:17",
+  "last_rate": 179.0
+ },
+ {
+  "id": "c09b752f22d819d4",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-electric-extreme-3b3eead772d9bd682d53fa1d904c99b1-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-29T18:47:17",
+  "last_rate": 199.0
+ },
+ {
+  "id": "f2e3a277b75d78fd",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-grande-panda-e-la-prima-leasingaktion-winterpak-cd86631375d3cf756440110d108090ee-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-29T18:47:17",
+  "last_rate": 249.0
+ },
+ {
+  "id": "6927bc26769f8c53",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/mg-4-ev-urban-54kwh-comfort-bis-30112026-a75fac70646e106231f9bb887b977ba3-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-29T18:47:17",
+  "last_rate": 259.0
+ },
+ {
+  "id": "eefe601e9e7bdf35",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/mg-s5-49-kwh-comfort-standard-range-bee390e99d0614bda0844ce3b24f1ab6-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-29T18:47:17",
+  "last_rate": 259.0
+ },
+ {
+  "id": "43d6d72e8b4deadb",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/skoda-epiq-40-essence-led-pdc-shz-acc-carplay-sunset-548bb2b2a6525156b7c201545e1a4ccb-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-29T18:47:17",
+  "last_rate": 269.0
+ },
+ {
+  "id": "53ea7d727db5681b",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-grande-panda-5a915d9cb3f7296f5174cc968e17bd92-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-29T18:47:17",
+  "last_rate": 269.0
+ },
+ {
+  "id": "fcd36b23fa558523",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/leapmotor-b10-bev-69kwh-eu-life-pro-max-konfigurierbar-6feebad4d0b51062587bb37ee3a113c1-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-29T18:47:17",
+  "last_rate": 300.0
+ },
+ {
+  "id": "b339b669a83244a5",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-megane-e-tech-ev60220-evolution-naviledshz-908c57433961f80080ec1d58c93d1137-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-29T18:47:17",
+  "last_rate": 319.0
+ },
+ {
+  "id": "3a4981c07db18483",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-ioniq-9-ff0579c77a5f67ccd4d04dae581464e5-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-29T18:47:17",
+  "last_rate": 849.0
+ },
+ {
+  "id": "f9d93cc8fdf58b6b",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_4/13320679?adVariant=38992996&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2170%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A74%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-29T18:47:17",
+  "last_rate": 430.0
+ },
+ {
+  "id": "eb6db752c4e6644d",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/suzuki-e_vitara/13321244?adVariant=38527428&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2170%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A75%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-29T18:47:17",
+  "last_rate": 430.12
+ }
+]
