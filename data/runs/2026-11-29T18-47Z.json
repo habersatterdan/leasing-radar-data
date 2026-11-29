@@ -1,0 +1,42 @@
+{
+ "at": "2026-11-29T18:47:17",
+ "offers": 500,
+ "sources": [
+  {
+   "id": "lkc-ohne-anzahlung-privat",
+   "pages": 1,
+   "cards": 210,
+   "errors": []
+  },
+  {
+   "id": "lkc-gebraucht",
+   "pages": 1,
+   "cards": 73,
+   "errors": []
+  },
+  {
+   "id": "leasingmarkt-e-auto-gebraucht",
+   "pages": 5,
+   "cards": 75,
+   "errors": []
+  },
+  {
+   "id": "goleasy-privat-e-auto",
+   "pages": 4,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "goleasy-abo-e-auto",
+   "pages": 3,
+   "cards": 45,
+   "errors": []
+  },
+  {
+   "id": "finn-elektro",
+   "pages": 1,
+   "cards": 37,
+   "errors": []
+  }
+ ]
+}
