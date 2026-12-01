@@ -1,5 +1,61 @@
 [
  {
+  "id": "81fc037f3fd6cab8",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-electric-essential-4d55a75f0ac52c39d4314a0850ad6400-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 169.0
+ },
+ {
+  "id": "f2de10fa7318c3c8",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/leapmotor-t03-design-panoramaglasdachkameranavi-c4f8b13ab47fe4d597f86ed0213afb8b-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 177.0
+ },
+ {
+  "id": "5d72749c68029b85",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-zoe-a4e38faa18ea826647a9d06e9cc31752-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 179.0
+ },
+ {
+  "id": "ab7bef21f94e9523",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/mg-4-ev-urban-43kwh-active-75db12e75112a8866348480d9a4fbb4c-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 217.94
+ },
+ {
+  "id": "cf6a258dd70a6ca4",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/nissan-pixo-engage-27-kwh-60-kw-82-ps-259-km-reich-71ebe32eadbdff1562b681c290e3ffd6-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 220.08
+ },
+ {
+  "id": "e6e5fe7fb1b73d8a",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-megane-e-tech-evolution-ev-60-130-hp-naviledbt-bed283783581e06bc057f3f3cb4ade3c-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 239.0
+ },
+ {
+  "id": "62e4d17496b6b83e",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/mg-4-urban-comfort-43kwh-6b66b79dca9e4daece273128d9207912-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 239.33
+ },
+ {
   "id": "1d22e04fbb90b7bd",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-inster-select-i-49-kwh-i-navi-i-rckfahrkamera-i-9710b58dd88555f8725c817cbf43d7ea-p/?offer_months=48",
@@ -8,12 +64,36 @@
   "last_rate": 241.18
  },
  {
+  "id": "f36daf1c7e63ccb0",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/mg-s5-ev-49kwh-comfort-acc-led-kam-totw-shz-pdc-8723ca84f94e8f61f13bcfe4eac336c2-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 243.0
+ },
+ {
+  "id": "1f7f4f3432843c41",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/leapmotor-b03x-life-pro-9c924193bb41e9c9de18d0460dd20f6c-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 243.56
+ },
+ {
   "id": "f2e3a277b75d78fd",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-grande-panda-e-la-prima-leasingaktion-winterpak-cd86631375d3cf756440110d108090ee-p/?offer_months=60",
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-11-29T18:47:17",
   "last_rate": 249.0
+ },
+ {
+  "id": "6927bc26769f8c53",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/mg-4-ev-urban-54kwh-comfort-bis-30112026-a75fac70646e106231f9bb887b977ba3-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 259.0
  },
  {
   "id": "3bd8f711dbcf25a8",
@@ -40,6 +120,30 @@
   "last_rate": 264.4
  },
  {
+  "id": "099fa073396b48f3",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/cupra-raval-plus-99kw-37kwh-5a02ac0ae011578476c7fa48afd8335e-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 265.0
+ },
+ {
+  "id": "1cbeb61618a4da39",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id4-pure-performance-accledcarplaypdcklima-0574c2ce4f89b6dbe5a7f71483369c25-p/?offer_months=24",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 269.0
+ },
+ {
+  "id": "43d6d72e8b4deadb",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/skoda-epiq-40-essence-led-pdc-shz-acc-carplay-sunset-548bb2b2a6525156b7c201545e1a4ccb-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 269.0
+ },
+ {
   "id": "53ea7d727db5681b",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-grande-panda-5a915d9cb3f7296f5174cc968e17bd92-p/?offer_months=48",
@@ -56,20 +160,28 @@
   "last_rate": 276.37
  },
  {
-  "id": "ddbaafb092f40e4c",
+  "id": "8df7f15c923a9697",
   "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-idpolo-life-116ps-halloween-deal-elektro-8c6fde98b02510eaa01324515f0810da-p/?offer_months=48",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/kia-ev2-422-kwh-air-86d4028417632e3026f227c8b912a26f-p/?offer_months=48",
   "first_seen": "2026-11-29T18:47:17",
-  "last_seen": "2026-11-30T04:50:05",
-  "last_rate": 279.0
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 277.0
  },
  {
-  "id": "60f89eec39c3d350",
+  "id": "f9f6844c799e9744",
   "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/geely-e2-471-kwh-max-nav-leder-elsitze-kam-shz-keyles-leasing-privat-0500406c9ac04268ff71c504ca61296c-p/?offer_months=36",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-idcross-life-bestellfahrzeug-abholung-wob-2ac4ed35e168aa6bc1c35e2e0efb787a-p/?offer_months=48",
   "first_seen": "2026-11-29T18:47:17",
-  "last_seen": "2026-11-30T04:50:05",
-  "last_rate": 280.3
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 278.0
+ },
+ {
+  "id": "638ea5fe3c83d81d",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/mg-4-urban-premium-54kwh-8af3f2065c9d70abd3bb2bcd6ad51f65-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 279.33
  },
  {
   "id": "a5e5760e9054e9a6",
@@ -80,12 +192,36 @@
   "last_rate": 281.06
  },
  {
+  "id": "9be5b01804a0c042",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-e-up-edition-bluetooth-klima-rfk-shz-dab-eafc88b6921c508e83dbea0e4912da11-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 283.0
+ },
+ {
   "id": "aa7866fcc4319185",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/cupra-raval-plus-135-ps-37kwh-ohne-loyal-fr-alle-c4e0e512173c2bc185d17fe3ff2da8f6-p/?offer_months=48",
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-11-30T04:50:05",
   "last_rate": 285.0
+ },
+ {
+  "id": "317acb90fa9b57a1",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/cupra-born-58-kwh-lednavaccshzpdckameradabbeats-02d698a4a227df4177a4b792c4160b4e-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 289.0
+ },
+ {
+  "id": "a34ea1660a8e609c",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/kia-ev2-b6a5048a57fdd01de0c0a849e3e80758-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 294.12
  },
  {
   "id": "f3d472824a8762e3",
@@ -96,6 +232,14 @@
   "last_rate": 296.15
  },
  {
+  "id": "67542f549760a94f",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/leapmotor-b05-promax-life-160-kw-218-ps-1d82301633747a2ea19e0f882de7fec3-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 297.25
+ },
+ {
   "id": "14b4e9346c667b7f",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/mg-4-ev-64kwh-premium-0b0be07cfec90a1085daf0f9ca93ca27-p/?offer_months=60",
@@ -104,12 +248,68 @@
   "last_rate": 299.0
  },
  {
+  "id": "43a8f712cbf37b77",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-kona-elektro-select-49-kwh-navieffizienz-paket-a84b320377cbb0c0c26af1ea7c72ca63-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 299.0
+ },
+ {
+  "id": "fcd36b23fa558523",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/leapmotor-b10-bev-69kwh-eu-life-pro-max-konfigurierbar-6feebad4d0b51062587bb37ee3a113c1-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 300.0
+ },
+ {
   "id": "90d7a45b29f1461e",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-idcross-life-135psblackdealganzjahresreifen-5d7fd3c1e8eb69a8824371281ae15937-p/?offer_months=48",
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-11-30T04:50:05",
   "last_rate": 303.0
+ },
+ {
+  "id": "a222a989e84b8f0e",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-kona-ev-mj27-sx2-select-49kwh-navi-led-acc-apple-615930f4ca05deb78d16b3055cbac423-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 304.17
+ },
+ {
+  "id": "e0e615e63466e274",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/cupra-born-58-kwh-dcc-lednavwrmepuaccpdckameras-3348908a958177f163d9922f140c85f4-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 308.0
+ },
+ {
+  "id": "d9314ed047684315",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/peugeot-208-3b285c0d9b9daccbfe8abc23c63328ef-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 309.0
+ },
+ {
+  "id": "54730a2c9ab80860",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/leapmotor-b05-pro-max-design-671kwh-9a1ffdd645a60d5fa1e9f803362c28e6-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 313.0
+ },
+ {
+  "id": "5f444404521f3e37",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-500e-laprima-topplus-paket-led-navi-klima-rfk-25a4c00b01b3983b0e263461595d1b8d-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 314.0
  },
  {
   "id": "65a2a5566517f86d",
@@ -128,6 +328,38 @@
   "last_rate": 315.0
  },
  {
+  "id": "ea1cd8131c5a1473",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/kia-ev4-58-kwh-air-9d6567649739911b42b0481d7bdae4c1-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 316.0
+ },
+ {
+  "id": "4ebc4cb5f723d7ff",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-r5-34cd34fdf3bdaef49c8d5c900822c17b-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 316.3
+ },
+ {
+  "id": "a192e78f20e9fced",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/citroen-e-c3-cd9a66552812c196e4326cd8b15211a0-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 318.91
+ },
+ {
+  "id": "6f252441e1b3b0fa",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/kia-ev3-e8f78b1e8441852d15fda40d511847d4-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 319.0
+ },
+ {
   "id": "eb7dbbda9132481a",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id-cross-r-line-37-kwh-99-kw-2fb1e5075477882e81f803c5ee0b989f-p/?offer_months=48",
@@ -144,6 +376,174 @@
   "last_rate": 319.0
  },
  {
+  "id": "2bfa3b1ebe3b3f2e",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/kia-ev2-earth-422-kwh-p3-navi-acc-pdc-shz-rckfah-a1f9a06149263e83d8fcb90088ceb4b2-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 319.0
+ },
+ {
+  "id": "b93765f39468b70c",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-600e-elektro-business-edition-navi-shz-2e3e0e43da1a50e5e6cddb67f60aa445-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 321.0
+ },
+ {
+  "id": "e89920b65a6b0e83",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/opel-mokka-a5e2c35111194d0cb227b26d5078aca3-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 321.74
+ },
+ {
+  "id": "ba8808f32c17c9dc",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-electric-80-journey-5dr-d4c7ed741a43a4823c3c012519bc6d07-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 322.0
+ },
+ {
+  "id": "2f814ddea05538e0",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-megane-e-tech-ev60-220-equilibre-opticharge-shz-leasing-privat-d0a4d18dcfa5b8ceaa6c840b85881d21-p/?offer_months=36",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 322.92
+ },
+ {
+  "id": "4565975d87c7ba65",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-r-4-e-tech-evolution-120-urban-range-47dca89b50b5f84ce30cc5ed167d1f48-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 323.0
+ },
+ {
+  "id": "aae1ed8f87b1816c",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-kona-ev-select-rfkvoll-lednaviwrmepumpepdc-f54bd5e6aa701cbd8a560c85d5f2cbd2-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 324.0
+ },
+ {
+  "id": "512d4acdfd0fd365",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/nissan-leaf-6c7d842d35c325c17f36396165029257-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 324.99
+ },
+ {
+  "id": "8e00146414600cd4",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/peugeot-208-3d63485ad09c56685929af43471d6099-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 325.0
+ },
+ {
+  "id": "f1b610f11327410e",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-ioniq-3-my27-61kwh-n-line-360-led-digi-cockpit-a-13c46a8cff7041d54554085b6f8752d7-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 325.17
+ },
+ {
+  "id": "9c299ec3e3a8c833",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/opel-frontera-44kwh-ultimate-winterp-shz-lhz-nav-kam-leasing-privat-0378652f3a80ede086f19177400e9efa-p/?offer_months=36",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 325.67
+ },
+ {
+  "id": "9d43e0c33f453a9d",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/skoda-epiq-55-selection-55-kwh-privatkundenaktion-1cf384c9c664169efd731209ccdd8374-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 326.0
+ },
+ {
+  "id": "2381baf6b0748779",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/mg-4-ev-premium-sportlich-mit-viel-reichweite-c30947f56b49a16370d95b490ed46166-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 326.0
+ },
+ {
+  "id": "ed1473d0bb256c09",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/skoda-elroq-60-essence-privatkundenaktion-dc90bfdc12ed733aff1c5ba8a61df640-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 327.0
+ },
+ {
+  "id": "fed2cc47e3838202",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id3-pro-62kwhledccse-soundapp-connect-a20fea113c2be4fc220c16ac8a65c920-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 327.0
+ },
+ {
+  "id": "0e32a0b568f1a100",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/toyota-urban-cruiser-active-49-kwh-klima-kamera-einp-ae4069257e505180b0a7def7e6249d01-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 327.92
+ },
+ {
+  "id": "6cddc393d797ac0f",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/cupra-raval-endurance-edition-dynamic-155-kw-52kwh-5e7f5f76163619e670d9466913251ec6-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 328.0
+ },
+ {
+  "id": "8065a4a0dd7683b4",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id4-pure-performance-navi-led-standklimatisi-029fc6b4479c3c6bee6b2a217ab183bc-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 328.0
+ },
+ {
+  "id": "6d7497e1e63de6cb",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-id3-72ec52b8c33e5c150739f3b5a15dcc1d-p/?offer_months=42",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 299.0
+ },
+ {
+  "id": "5f724cd06443f6ab",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/cupra-born-c551164637ee1a4aefee01255e348bea-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 329.0
+ },
+ {
+  "id": "cca1ead71ea5eb58",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/opel-corsa-50afcda2f9b5b1f40f2d09010917bed9-p/?offer_months=36",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 351.33
+ },
+ {
   "id": "691bc0dcf140690e",
   "source": "lkc-gebraucht",
   "link": "http://www.leasingkostencheck.de/leasingangebot/vw-id5-bad1c9d438e69f410feb75972a0b1446-p/?offer_months=48",
@@ -158,6 +558,14 @@
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-11-30T04:50:05",
   "last_rate": 385.0
+ },
+ {
+  "id": "d41c32022b6059fb",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-q4-e-tron-13a75df9417e6b89e62673c46c2450c8-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 455.0
  },
  {
   "id": "15ebb50201c573de",
@@ -208,12 +616,20 @@
   "last_rate": 576.0
  },
  {
-  "id": "d72b939da41674ea",
+  "id": "7cc34cee5facf7a5",
   "source": "lkc-gebraucht",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-s6-e-tron-c40b87983693614a0ac0bebd9b6903e1-p/?offer_months=24",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-s6-e-tron-69adafc798ff235ef07bb74eb5962cf4-p/?offer_months=24",
   "first_seen": "2026-11-29T18:47:17",
-  "last_seen": "2026-11-30T04:50:05",
-  "last_rate": 679.0
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 616.0
+ },
+ {
+  "id": "afaea94849d1459b",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/bmw-i5-f97434a30b94d2d962b3f2ca2430451a-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 699.0
  },
  {
   "id": "5353473d6866aa89",
@@ -224,12 +640,164 @@
   "last_rate": 716.38
  },
  {
+  "id": "175fe3bc59ed9fd3",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/peugeot-2008-79c7051b92089407a66942c0da893c05-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 561.06
+ },
+ {
+  "id": "ede7c40b66c28858",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/peugeot-3008-f15cfce6f299c4e05f83e40e247b2748-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 668.65
+ },
+ {
+  "id": "4a321919eedb3d15",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-rs-e-tron-gt-3e34375c311f8b422060a02b91148898-p/?offer_months=36",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 949.0
+ },
+ {
+  "id": "c0470c431aaac97d",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/bmw-ix-eaa41dbe044ab1fc336f95486c7d98e2-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 1049.0
+ },
+ {
   "id": "24e066eb1ddb38d3",
   "source": "leasingmarkt-e-auto-gebraucht",
   "link": "https://www.leasingmarkt.de/leasing/pkw/dacia-spring/12346001?adVariant=40591165&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2176%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A3%257D",
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-11-30T04:50:05",
   "last_rate": 199.0
+ },
+ {
+  "id": "667f3fcf65e44281",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13374966?adVariant=40039781&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A21%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 323.0
+ },
+ {
+  "id": "333fbfd559d2add0",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/cupra-born/13329380?adVariant=38716418&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A25%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 329.0
+ },
+ {
+  "id": "bb451ccf3bd9a94c",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/suzuki-e_vitara/12781706?adVariant=34439987&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A40%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 349.0
+ },
+ {
+  "id": "d0ebf31f9dfb0862",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/kia-ev2/12738901?adVariant=35718710&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A41%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 349.34
+ },
+ {
+  "id": "632785483779d392",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/opel-corsa/12846729?adVariant=34598742&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A43%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 351.33
+ },
+ {
+  "id": "9520df25ea9a96ac",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13363432?adVariant=39926408&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A44%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 352.0
+ },
+ {
+  "id": "05ec26094db3e3f1",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_4/13406098?adVariant=40970047&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A45%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 358.0
+ },
+ {
+  "id": "27b48df4e734bf69",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_4/13362012?adVariant=40228490&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A46%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 358.0
+ },
+ {
+  "id": "5247f32908dd9d0d",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_4/13409241?adVariant=41160604&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A47%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 359.0
+ },
+ {
+  "id": "4fdd84d5b731c11b",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13308824?adVariant=38337925&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A49%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 361.0
+ },
+ {
+  "id": "8d1c76713eb07e43",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-megane_e_tech/13300815?adVariant=37851385&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A50%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 363.35
+ },
+ {
+  "id": "5a124fb7ada24afd",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13308823?adVariant=38337916&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A51%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 367.0
+ },
+ {
+  "id": "a551882b6cf846e8",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13308825?adVariant=38337924&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A53%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 376.0
+ },
+ {
+  "id": "1c285b77f96aae98",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13314454?adVariant=38335570&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A55%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 379.0
+ },
+ {
+  "id": "f8578a6e1a04fbb7",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13349347?adVariant=39926409&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A56%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 380.0
  },
  {
   "id": "6c12e9627669c9b4",
@@ -240,12 +808,140 @@
   "last_rate": 380.0
  },
  {
+  "id": "122d51d957c7ac45",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_4/13291725?adVariant=40505399&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A57%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 382.0
+ },
+ {
+  "id": "8997dddc95755567",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_5/13208772?adVariant=35918471&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A59%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 384.0
+ },
+ {
   "id": "49e7dfc105a8ed48",
   "source": "leasingmarkt-e-auto-gebraucht",
   "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_buzz/13349419?adVariant=39644765&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2176%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A52%257D",
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-11-30T04:50:05",
   "last_rate": 385.0
+ },
+ {
+  "id": "0f1f84d3b0391dd2",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_4/13385942?adVariant=40320887&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A60%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 386.0
+ },
+ {
+  "id": "d43823b63584ceda",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_5/13363434?adVariant=39926411&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A61%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 387.0
+ },
+ {
+  "id": "61c91d69051c5a23",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/suzuki-e_vitara/13358706?adVariant=40770104&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A62%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 388.0
+ },
+ {
+  "id": "37ea2d78c5eedc79",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_5/13172309?adVariant=35818201&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A42%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 350.0
+ },
+ {
+  "id": "fdf9e552b2812137",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_4/13378746?adVariant=40135312&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A63%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 392.0
+ },
+ {
+  "id": "31c7049b1e0e6400",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-r4/12186333?adVariant=34425162&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A64%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 394.0
+ },
+ {
+  "id": "9867fe05b9d833b9",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_4/13291726?adVariant=40590827&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A65%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 396.0
+ },
+ {
+  "id": "189e80357cc4d79e",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_5/13261904?adVariant=36752690&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A66%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 398.0
+ },
+ {
+  "id": "695bbfcda58c5252",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13345512?adVariant=39279593&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A69%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 399.0
+ },
+ {
+  "id": "3f069eb7303f2a1f",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/nissan-ariya/13335357?adVariant=38994008&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A70%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 399.0
+ },
+ {
+  "id": "b13dd767a4c1849f",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_5/13192233?adVariant=37671319&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A71%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 399.0
+ },
+ {
+  "id": "85896a3da778bc45",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/mazda-cx_6e/13410088?adVariant=41064564&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A72%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 399.88
+ },
+ {
+  "id": "adc1097bfe1b9dbc",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13345588?adVariant=40769209&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A74%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 349.0
+ },
+ {
+  "id": "61bcf821be6f7186",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/ford-puma/13079630?adVariant=35494453&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A75%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 411.4
  },
  {
   "id": "00c30689a06fbb05",
@@ -326,14 +1022,6 @@
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-11-29T18:47:17",
   "last_rate": 430.12
- },
- {
-  "id": "e58e86f5867e3b05",
-  "source": "goleasy-privat-e-auto",
-  "link": "https://www.goleasy.de/inserate?dl=eeeffa38-7e5c-405c-a53a-cd97cc87b600",
-  "first_seen": "2026-11-29T18:47:17",
-  "last_seen": "2026-11-30T04:50:05",
-  "last_rate": 159.96
  },
  {
   "id": "410f0c01a77654d8",
@@ -424,20 +1112,44 @@
   "last_rate": 229.0
  },
  {
-  "id": "070cbcd2434d56e3",
+  "id": "f272ec7b6b987e02",
   "source": "goleasy-abo-e-auto",
-  "link": "https://www.goleasy.de/inserate?dl=2fa83636-0f50-479d-851b-5a395c24c848",
+  "link": "https://www.goleasy.de/inserate?dl=22858897-7387-4c77-b5e7-449110e7ea61",
   "first_seen": "2026-11-29T18:47:17",
-  "last_seen": "2026-11-30T04:50:05",
-  "last_rate": 651.0
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 458.0
  },
  {
-  "id": "2f7e99879ccbabb7",
+  "id": "8166195315e4c8c1",
   "source": "goleasy-abo-e-auto",
-  "link": "https://www.goleasy.de/inserate?dl=ead36914-666a-4910-8201-8bf75874771c",
+  "link": "https://www.goleasy.de/inserate?dl=6e341ced-1929-4283-83d4-9aa7148c8340",
   "first_seen": "2026-11-29T18:47:17",
-  "last_seen": "2026-11-30T04:50:05",
-  "last_rate": 849.0
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 540.0
+ },
+ {
+  "id": "21a9989003c45100",
+  "source": "goleasy-abo-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=04edbbba-c73f-4426-928e-f5392a30fd3d",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 551.0
+ },
+ {
+  "id": "037a8d1cce3dea47",
+  "source": "goleasy-abo-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=e81b595d-f78b-482e-93fd-727adc4320e0",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 561.0
+ },
+ {
+  "id": "f2e5b7f89d5da693",
+  "source": "goleasy-abo-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=e9bd27a9-b98c-48e8-9c4f-e7538cf1815d",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 674.0
  },
  {
   "id": "2ce9b58bfed03699",
@@ -472,12 +1184,12 @@
   "last_rate": 269.0
  },
  {
-  "id": "8b242f650933b5d3",
+  "id": "f67696777c5a99fb",
   "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/leapmotor-b10-60975833113bfac494eae3825870071e-p/?offer_months=48",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-grande-panda-elektro-83-kw-la-prima-31-sparen-9f9468aaf0eae36ecea9bf78af46d851-p/?offer_months=48",
   "first_seen": "2026-11-29T19:10:15",
-  "last_seen": "2026-11-30T04:50:05",
-  "last_rate": 300.0
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 269.0
  },
  {
   "id": "629cd3a43522cb73",
@@ -504,22 +1216,6 @@
   "last_rate": 389.0
  },
  {
-  "id": "fc309a68b9c1a09f",
-  "source": "leasingmarkt-e-auto-neu-privat",
-  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-twingo/13261397?adVariant=36750297&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2946%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A17%257D",
-  "first_seen": "2026-11-29T19:10:15",
-  "last_seen": "2026-11-30T04:50:05",
-  "last_rate": 240.62
- },
- {
-  "id": "6fbd40f389495015",
-  "source": "leasingmarkt-e-auto-neu-privat",
-  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-twingo/13261548?adVariant=36751165&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2946%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A23%257D",
-  "first_seen": "2026-11-29T19:10:15",
-  "last_seen": "2026-11-30T04:50:05",
-  "last_rate": 250.32
- },
- {
   "id": "4ccff895b9137232",
   "source": "leasingmarkt-e-auto-neu-privat",
   "link": "https://www.leasingmarkt.de/leasing/pkw/mg-mg4/12805281?adVariant=34501878&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2946%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A24%257D",
@@ -536,12 +1232,180 @@
   "last_rate": 259.0
  },
  {
+  "id": "6f799c023339a033",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/fiat-grande_panda/12568835?adVariant=34001528&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A43%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 269.0
+ },
+ {
+  "id": "ab5de06d36add272",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/fiat-grande_panda/13061876?adVariant=35446730&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A44%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 270.46
+ },
+ {
+  "id": "20e9beea446e952e",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-twingo/13371155?adVariant=39927668&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A45%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 271.94
+ },
+ {
+  "id": "5d9556e348c8c75f",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-twingo/13371153?adVariant=39927601&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A46%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 271.94
+ },
+ {
   "id": "19e3b9b818f8797b",
   "source": "leasingmarkt-e-auto-neu-privat",
   "link": "https://www.leasingmarkt.de/leasing/pkw/renault-r5/13287895?adVariant=37422757&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2946%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A50%257D",
   "first_seen": "2026-11-29T19:10:15",
   "last_seen": "2026-11-30T04:50:05",
   "last_rate": 277.13
+ },
+ {
+  "id": "30f0ed4b6695f959",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-r5/12516016?adVariant=34341271&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A47%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 277.79
+ },
+ {
+  "id": "1a6971ab57bc3b26",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-r4/13333838?adVariant=38986429&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A48%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 279.99
+ },
+ {
+  "id": "a29efb47df29cd38",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_3/13256842?adVariant=36660377&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A49%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 280.0
+ },
+ {
+  "id": "c6aaa0353d868d01",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_3/13379108?adVariant=40136836&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A50%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 280.23
+ },
+ {
+  "id": "04255c4af0ec656d",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/kia-ev2/12714237?adVariant=34219118&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A51%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 281.33
+ },
+ {
+  "id": "1a76101123e6a1a3",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-r5/11494625?adVariant=29870051&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A52%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 282.37
+ },
+ {
+  "id": "7421f13287ab6059",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/fiat-500e/12212196?adVariant=32399780&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A53%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 284.3
+ },
+ {
+  "id": "f7f0fbd44e388f6d",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/opel-frontera/13401733?adVariant=40874126&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A54%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 287.0
+ },
+ {
+  "id": "36434ddd1d1a2003",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_3/13362849?adVariant=39840816&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A55%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 289.0
+ },
+ {
+  "id": "4e59cd49457a1a81",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_3/13362361?adVariant=39838171&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A56%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 289.0
+ },
+ {
+  "id": "c81576bf7c07f794",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_3/13355148?adVariant=39650797&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A57%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 289.0
+ },
+ {
+  "id": "daa0d017030ab4c2",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_3/13355144?adVariant=39650794&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A58%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 289.0
+ },
+ {
+  "id": "08efacc6bf8c10ce",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-inster/13345761?adVariant=39377369&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A59%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 289.0
+ },
+ {
+  "id": "e0979265f16847c2",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/ford-puma/12888890?adVariant=40134410&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A60%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 289.0
+ },
+ {
+  "id": "b4dc89d6fba550c6",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/citroen-c3_aircross/12494812?adVariant=33351882&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A61%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 289.0
+ },
+ {
+  "id": "2687048bd5019528",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/kia-ev2/13366433?adVariant=39925286&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A62%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 289.44
+ },
+ {
+  "id": "48e11f8467c15896",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_polo/13382938?adVariant=40228238&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A63%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 291.55
  },
  {
   "id": "2ee0e08f00d99199",
@@ -552,11 +1416,283 @@
   "last_rate": 293.25
  },
  {
+  "id": "23dc8d11a0936d66",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/kia-ev2/13378353?adVariant=40133931&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A64%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 294.12
+ },
+ {
+  "id": "4ad3636f2d9c1ba5",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/kia-ev2/12800547?adVariant=37950596&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A65%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 294.45
+ },
+ {
+  "id": "451e843e7ed6298a",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/kia-ev2/12800525?adVariant=37950600&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A66%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 294.45
+ },
+ {
+  "id": "4c75d538b42d038b",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/kia-ev2/12800515?adVariant=37950599&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A67%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 294.45
+ },
+ {
+  "id": "512a79c9e1dde0d6",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/kia-ev2/12800459?adVariant=37950597&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A68%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 294.45
+ },
+ {
+  "id": "9fcceaa41e9e77a1",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/kia-ev2/12784720?adVariant=37950598&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A69%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 294.45
+ },
+ {
+  "id": "d57f802e98fd5a2d",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/vinfast-vf6/13374819?adVariant=40038980&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A70%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 294.46
+ },
+ {
+  "id": "ef208a79db988a91",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-inster/13042939?adVariant=35432696&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A71%257D",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 294.77
+ },
+ {
+  "id": "58c7756b708d12e7",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-inster-elektro-comfort-42kwh-71-kw-accsofort-4b7a00fd2e1e5352925692a71d943f82-p/?offer_months=48",
+  "first_seen": "2026-11-30T04:50:05",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 239.0
+ },
+ {
+  "id": "da0abbd8035fdc25",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-grande-panda-elektro-la-prima-44-kwh-winter-pak-c355959fcb9763af6ee5a2d0c8780688-p/?offer_months=48",
+  "first_seen": "2026-11-30T04:50:05",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 249.0
+ },
+ {
   "id": "a8e8e7d510a2c252",
   "source": "leasingmarkt-e-auto-gebraucht",
   "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_5/13125220?adVariant=40321721&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2176%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A65%257D",
   "first_seen": "2026-11-30T04:50:05",
   "last_seen": "2026-11-30T04:50:05",
   "last_rate": 399.0
+ },
+ {
+  "id": "9321db1d1cb02edb",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-ioniq-3-my27-42kwh-trend-ev-komfort-p-led-acc-d-38a888caa864c28b874cad1130b6c3f2-p/?offer_months=48",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 276.37
+ },
+ {
+  "id": "35bfa36342f09eb0",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/geely-e2-471-kwh-max-nav-leder-elsitze-kam-shz-keyles-leasing-privat-65f7abb98715ae2ca66649184539ef97-p/?offer_months=36",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 280.3
+ },
+ {
+  "id": "8942fcb0c9cac723",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id-polo-life-37-kwh-99-kw-5c5d89b6939bd15068b5189e97136717-p/?offer_months=48",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 284.55
+ },
+ {
+  "id": "ab8654cce8964ad9",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/mg-4-premium-my-26-e525a36531985f4eba22b15da6c85a31-p/?offer_months=60",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 299.0
+ },
+ {
+  "id": "c6c2c6f285833256",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/toyota-bz4x-comfort-neues-modell-35d0f0c248f63f1006737ea5ab08f853-p/?offer_months=60",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 315.0
+ },
+ {
+  "id": "df12911521d92726",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id-cross-life-59dc1b6bbdee22d1896f7e07644bfb3a-p/?offer_months=48",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 316.0
+ },
+ {
+  "id": "18df1a52f9471852",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/byd-dolphin-surf-my27-comfort-jetzt-e-bonus-siche-a5aefd105a4850fb730a9a60041faa34-p/?offer_months=48",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 328.0
+ },
+ {
+  "id": "de2cb4aaa32db1dd",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-idbuzz-85b241bc777aa04543ff1ab1ad4d2002-p/?offer_months=48",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 496.0
+ },
+ {
+  "id": "31c27270362b008c",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-q6-e-tron-8d135bc9008a053f39fa591473adf6f1-p/?offer_months=36",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 539.0
+ },
+ {
+  "id": "5cd04f59c6270ebb",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-s6-e-tron-5d230a33ea59025b4550a28c6d6b0f3e-p/?offer_months=24",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 625.0
+ },
+ {
+  "id": "bde4d66fba6c367a",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13030146?adVariant=35878159&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A30%257D",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 340.0
+ },
+ {
+  "id": "dec9ac3abae58de3",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13270631?adVariant=41333008&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A48%257D",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 360.0
+ },
+ {
+  "id": "e48b205f02d3da53",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/peugeot-2008/12599524?adVariant=33862563&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A52%257D",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 372.22
+ },
+ {
+  "id": "bae85bdd256ed66c",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_5/13414757?adVariant=41333369&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A54%257D",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 379.0
+ },
+ {
+  "id": "a5407888f6577c41",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_4/13321968?adVariant=41333209&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A58%257D",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 384.0
+ },
+ {
+  "id": "b3e2860b5cfb4a82",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_4/13415071?adVariant=41334906&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A67%257D",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 399.0
+ },
+ {
+  "id": "f1e7f090d007c46a",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/cupra-raval/13368366?adVariant=39921405&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A68%257D",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 399.0
+ },
+ {
+  "id": "3636be0072226d15",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_4/13409769?adVariant=41333371&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2154%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A73%257D",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 400.0
+ },
+ {
+  "id": "191aaf5792c356b9",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_3/13395657?adVariant=40969689&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A72%257D",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 297.0
+ },
+ {
+  "id": "4f26f4849b46d382",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/nissan-micra/12897611?adVariant=34777328&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A73%257D",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 297.0
+ },
+ {
+  "id": "aeb7b7b64c55e9dd",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/opel-mokka/12925794?adVariant=36918760&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A74%257D",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 298.0
+ },
+ {
+  "id": "62486e50b10fcada",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/nissan-micra/13385970?adVariant=40320967&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2907%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A75%257D",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 299.0
+ },
+ {
+  "id": "4f75d5739e3c7bbd",
+  "source": "goleasy-abo-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=ff466b26-787b-4de8-bb13-76016ccecb2e",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 651.0
+ },
+ {
+  "id": "5f9cc1240c507b60",
+  "source": "finn-elektro",
+  "link": "https://www.finn.com/de-DE/models/genesis/electrified-gv70?fuels=Elektro",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-11-30T15:50:03",
+  "last_rate": 719.0
  }
 ]
