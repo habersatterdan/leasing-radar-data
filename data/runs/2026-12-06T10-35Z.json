@@ -1,0 +1,528 @@
+{
+ "at": "2026-12-06T10:35:58",
+ "offers": 2884,
+ "sources": [
+  {
+   "id": "lkc-ohne-anzahlung-privat",
+   "pages": 1,
+   "cards": 210,
+   "errors": []
+  },
+  {
+   "id": "lkc-gebraucht",
+   "pages": 1,
+   "cards": 85,
+   "errors": []
+  },
+  {
+   "id": "leasingmarkt-e-auto-gebraucht",
+   "pages": 5,
+   "cards": 75,
+   "errors": []
+  },
+  {
+   "id": "leasingmarkt-e-auto-neu-privat",
+   "pages": 5,
+   "cards": 75,
+   "errors": []
+  },
+  {
+   "id": "goleasy-privat-e-auto",
+   "pages": 4,
+   "cards": 61,
+   "errors": []
+  },
+  {
+   "id": "goleasy-abo-e-auto",
+   "pages": 3,
+   "cards": 45,
+   "errors": []
+  },
+  {
+   "id": "finn-elektro",
+   "pages": 1,
+   "cards": 39,
+   "errors": []
+  },
+  {
+   "id": "mydealz-rss-privat-leasing",
+   "pages": 1,
+   "cards": 15,
+   "errors": []
+  },
+  {
+   "id": "mydealz-rss-elektroautos",
+   "pages": 1,
+   "cards": 28,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-byd",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-fiat",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-citroen",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-opel",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-peugeot",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-jeep",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-renault",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-dacia",
+   "pages": 2,
+   "cards": 28,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-hyundai",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-kia",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-mg",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-skoda",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-volkswagen",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-cupra",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-leapmotor",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-volvo",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-smart",
+   "pages": 2,
+   "cards": 18,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-toyota",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-nissan",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-ford",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-suzuki",
+   "pages": 2,
+   "cards": 25,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-xpeng",
+   "pages": 2,
+   "cards": 22,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-omoda",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-jaecoo",
+   "pages": 1,
+   "cards": 6,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-gwm",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-mini",
+   "pages": 2,
+   "cards": 16,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-geely",
+   "pages": 2,
+   "cards": 22,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-tesla",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "mivodo-elektro",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-byd",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-fiat",
+   "pages": 1,
+   "cards": 59,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-citroen",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-opel",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-peugeot",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-jeep",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-renault",
+   "pages": 1,
+   "cards": 59,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-dacia",
+   "pages": 1,
+   "cards": 35,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-hyundai",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-kia",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-skoda",
+   "pages": 1,
+   "cards": 59,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-vw",
+   "pages": 1,
+   "cards": 59,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-cupra",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-volvo",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-smart",
+   "pages": 1,
+   "cards": 37,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-toyota",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-nissan",
+   "pages": 1,
+   "cards": 57,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-ford",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-suzuki",
+   "pages": 1,
+   "cards": 38,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-omoda",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-jaecoo",
+   "pages": 1,
+   "cards": 8,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-gwm",
+   "pages": 1,
+   "cards": 4,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-mini",
+   "pages": 1,
+   "cards": 28,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-geely",
+   "pages": 1,
+   "cards": 32,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-tesla",
+   "pages": 1,
+   "cards": 32,
+   "errors": []
+  },
+  {
+   "id": "meinauto-elektro-privat",
+   "pages": 3,
+   "cards": 143,
+   "errors": []
+  },
+  {
+   "id": "leasingmarkt-e-auto-neu-privat-10000km",
+   "pages": 8,
+   "cards": 120,
+   "errors": []
+  },
+  {
+   "id": "leasingmarkt-uebernahme-e-auto-privat",
+   "pages": 3,
+   "cards": 40,
+   "errors": []
+  },
+  {
+   "id": "allane-elektro-privat",
+   "pages": 3,
+   "cards": 156,
+   "errors": []
+  },
+  {
+   "id": "hersteller-byd",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-fiat",
+   "pages": 0,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-citroen",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-opel",
+   "pages": 0,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-peugeot",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-jeep",
+   "pages": 0,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-renault",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-dacia",
+   "pages": 0,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-hyundai",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-kia",
+   "pages": 0,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-mg",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-skoda",
+   "pages": 0,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-vw",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-cupra",
+   "pages": 0,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-leapmotor",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-smart",
+   "pages": 0,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-toyota",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-nissan",
+   "pages": 0,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-suzuki",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-mini",
+   "pages": 0,
+   "cards": 0,
+   "errors": []
+  }
+ ]
+}
