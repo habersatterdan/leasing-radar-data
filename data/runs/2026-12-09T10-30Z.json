@@ -1,0 +1,954 @@
+{
+ "at": "2026-12-09T10:30:04",
+ "offers": 3825,
+ "sources": [
+  {
+   "id": "lkc-ohne-anzahlung-privat",
+   "pages": 1,
+   "cards": 210,
+   "errors": []
+  },
+  {
+   "id": "lkc-gebraucht",
+   "pages": 1,
+   "cards": 86,
+   "errors": []
+  },
+  {
+   "id": "leasingmarkt-e-auto-gebraucht",
+   "pages": 5,
+   "cards": 75,
+   "errors": []
+  },
+  {
+   "id": "leasingmarkt-e-auto-neu-privat",
+   "pages": 5,
+   "cards": 75,
+   "errors": []
+  },
+  {
+   "id": "goleasy-privat-e-auto",
+   "pages": 4,
+   "cards": 61,
+   "errors": []
+  },
+  {
+   "id": "goleasy-abo-e-auto",
+   "pages": 3,
+   "cards": 45,
+   "errors": []
+  },
+  {
+   "id": "finn-elektro",
+   "pages": 1,
+   "cards": 36,
+   "errors": []
+  },
+  {
+   "id": "mydealz-rss-privat-leasing",
+   "pages": 1,
+   "cards": 12,
+   "errors": []
+  },
+  {
+   "id": "mydealz-rss-elektroautos",
+   "pages": 1,
+   "cards": 28,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-abarth",
+   "pages": 2,
+   "cards": 25,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-alfa-romeo",
+   "pages": 1,
+   "cards": 11,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-alpina",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-alpine",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-aston-martin",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-audi",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-baic",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-bentley",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-bmw",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-byd",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-cadillac",
+   "pages": 1,
+   "cards": 6,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-chevrolet",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-citroen",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-corvette",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-cupra",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-dacia",
+   "pages": 2,
+   "cards": 28,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-denza",
+   "pages": 1,
+   "cards": 1,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-ds-automobiles",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-fiat",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-ford",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-forthing",
+   "pages": 1,
+   "cards": 1,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-geely",
+   "pages": 2,
+   "cards": 22,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-genesis",
+   "pages": 1,
+   "cards": 13,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-gwm",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-honda",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-hyundai",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-jaecoo",
+   "pages": 1,
+   "cards": 6,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-jaguar",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-jeep",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-kgm",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-kia",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-lamborghini",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-land-rover",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-leapmotor",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-lexus",
+   "pages": 1,
+   "cards": 12,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-lotus",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-lynk-and-co",
+   "pages": 1,
+   "cards": 9,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-maserati",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-mazda",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-mclaren",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-mercedes-benz",
+   "pages": 1,
+   "cards": 13,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-mg",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-micro",
+   "pages": 1,
+   "cards": 4,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-mini",
+   "pages": 2,
+   "cards": 16,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-mitsubishi",
+   "pages": 1,
+   "cards": 2,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-nio",
+   "pages": 2,
+   "cards": 15,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-nissan",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-omoda",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-opel",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-peugeot",
+   "pages": 2,
+   "cards": 27,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-polestar",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-porsche",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-renault",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-seat",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-seres",
+   "pages": 1,
+   "cards": 1,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-silence",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-skoda",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-smart",
+   "pages": 2,
+   "cards": 18,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-ssangyong",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-subaru",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-suzuki",
+   "pages": 2,
+   "cards": 17,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-tesla",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-toyota",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-volkswagen",
+   "pages": 2,
+   "cards": 29,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-volvo",
+   "pages": 2,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "goleasy-marke-xpeng",
+   "pages": 2,
+   "cards": 21,
+   "errors": []
+  },
+  {
+   "id": "mivodo-elektro",
+   "pages": 1,
+   "cards": 59,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-abarth",
+   "pages": 1,
+   "cards": 29,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-alfa-romeo",
+   "pages": 1,
+   "cards": 17,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-alpina",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-alpine",
+   "pages": 1,
+   "cards": 37,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-aston-martin",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-audi",
+   "pages": 1,
+   "cards": 59,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-baic",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-bentley",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-bmw",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-byd",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-citroen",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-cupra",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-dacia",
+   "pages": 1,
+   "cards": 42,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-dfsk",
+   "pages": 1,
+   "cards": 3,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-ds-automobiles",
+   "pages": 1,
+   "cards": 19,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-ferrari",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-fiat",
+   "pages": 1,
+   "cards": 59,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-ford",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-geely",
+   "pages": 1,
+   "cards": 26,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-genesis",
+   "pages": 1,
+   "cards": 13,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-gwm",
+   "pages": 1,
+   "cards": 4,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-honda",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-hyundai",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-jaecoo",
+   "pages": 1,
+   "cards": 8,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-jaguar",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-jeep",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-kgm",
+   "pages": 1,
+   "cards": 3,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-kia",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-land-rover",
+   "pages": 1,
+   "cards": 4,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-lexus",
+   "pages": 1,
+   "cards": 24,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-lotus",
+   "pages": 1,
+   "cards": 15,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-lucid",
+   "pages": 1,
+   "cards": 15,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-lynk-co",
+   "pages": 1,
+   "cards": 10,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-maserati",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-mazda",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-mclaren",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-mercedes-benz",
+   "pages": 1,
+   "cards": 42,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-mini",
+   "pages": 1,
+   "cards": 28,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-mitsubishi",
+   "pages": 1,
+   "cards": 4,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-nio",
+   "pages": 1,
+   "cards": 13,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-nissan",
+   "pages": 1,
+   "cards": 56,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-omoda",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-opel",
+   "pages": 1,
+   "cards": 59,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-peugeot",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-polestar",
+   "pages": 1,
+   "cards": 52,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-porsche",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-renault",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-seat",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-skoda",
+   "pages": 1,
+   "cards": 59,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-smart",
+   "pages": 1,
+   "cards": 37,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-subaru",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-suzuki",
+   "pages": 1,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-tesla",
+   "pages": 1,
+   "cards": 33,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-toyota",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-volvo",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "mivodo-marke-vw",
+   "pages": 1,
+   "cards": 60,
+   "errors": []
+  },
+  {
+   "id": "meinauto-elektro-privat",
+   "pages": 3,
+   "cards": 142,
+   "errors": []
+  },
+  {
+   "id": "leasingmarkt-e-auto-neu-privat-10000km",
+   "pages": 8,
+   "cards": 120,
+   "errors": []
+  },
+  {
+   "id": "leasingmarkt-uebernahme-e-auto-privat",
+   "pages": 3,
+   "cards": 39,
+   "errors": []
+  },
+  {
+   "id": "allane-elektro-privat",
+   "pages": 3,
+   "cards": 150,
+   "errors": []
+  },
+  {
+   "id": "hersteller-byd",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-fiat",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-citroen",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-opel",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-peugeot",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-jeep",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-renault",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-dacia",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-hyundai",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-kia",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-mg",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-skoda",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-vw",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-cupra",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-leapmotor",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-smart",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-toyota",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-nissan",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-suzuki",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "hersteller-mini",
+   "pages": 1,
+   "cards": 0,
+   "errors": []
+  },
+  {
+   "id": "mydealz-rss-autos",
+   "pages": 1,
+   "cards": 30,
+   "errors": []
+  },
+  {
+   "id": "meinauto-elektro-finanzierung",
+   "pages": 2,
+   "cards": 94,
+   "errors": []
+  }
+ ]
+}
