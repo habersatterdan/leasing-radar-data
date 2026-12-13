@@ -1,0 +1,1697 @@
+{
+ "alarms": [],
+ "deals": {
+  "0248ff7243bb853b": {
+   "alarm": null,
+   "down": 0,
+   "eff": 149.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 149.0,
+     "rate": 149.0
+    }
+   ],
+   "id": "0248ff7243bb853b",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-e935ea95b708b2d9e7b322f400a06481-p/?offer_months=48",
+   "model": "Dacia Spring Electric 45 Essential",
+   "months": 48,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 149.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 0
+  },
+  "02528ff4ed07c4e2": {
+   "eff": null,
+   "firstSeen": "2026-12-13",
+   "history": [],
+   "id": "02528ff4ed07c4e2",
+   "lastSeen": "2026-12-13",
+   "link": "https://www.leasingmarkt.de/leasing/pkw/opel-rocks/11925258?adVariant=31439795&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3106%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A1%257D",
+   "model": "Opel Rocks",
+   "rate": 70.01,
+   "reason": "Leichtfahrzeug",
+   "source": "leasingmarkt-e-auto-neu-privat",
+   "status": "raus"
+  },
+  "0308001e544305f3": {
+   "alarm": null,
+   "down": null,
+   "eff": 189.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 189.0,
+     "rate": 189.0
+    }
+   ],
+   "id": "0308001e544305f3",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=be6be0e9-5ddd-42e8-962a-07f63b5d4fb3",
+   "model": "Dacia Spring Essential",
+   "months": 36,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 189.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "05ef2d09d885e78d": {
+   "alarm": null,
+   "down": 1000,
+   "eff": 222.56,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 222.56,
+     "rate": 167.0
+    }
+   ],
+   "id": "05ef2d09d885e78d",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/e7deda955b9bcba536bec077b6b2b7e5bdaa595a",
+   "model": "Dacia Spring Elektro",
+   "months": 18,
+   "ps": 102,
+   "rangeKm": null,
+   "rate": 167.0,
+   "reason": "Finanzierung",
+   "source": "meinauto-elektro-finanzierung",
+   "status": "raus",
+   "uef": null
+  },
+  "06b7e50f2d79f466": {
+   "alarm": null,
+   "down": null,
+   "eff": 216.19,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 216.19,
+     "rate": 201.32
+    }
+   ],
+   "id": "06b7e50f2d79f466",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=a4526f2e-7e32-4cd1-8b8b-5b835d1fb210&entity_type=vehicle_monthly_offer",
+   "model": "Citroën ë-C3 Standard-Range YOU",
+   "months": 60,
+   "ps": 113,
+   "rangeKm": 212,
+   "rate": 201.32,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 892.5
+  },
+  "08eec60c36aded6f": {
+   "alarm": null,
+   "down": null,
+   "eff": 149.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 149.0,
+     "rate": 149.0
+    }
+   ],
+   "id": "08eec60c36aded6f",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=a26c716d-be06-4efb-9c06-6ddbae8a6df6",
+   "model": "Dacia Spring Electric 45 Essential",
+   "months": 48,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 149.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "0c5ebf0721a30a56": {
+   "alarm": null,
+   "down": 0,
+   "eff": 112.33,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 112.33,
+     "rate": 91.5
+    }
+   ],
+   "id": "0c5ebf0721a30a56",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=2be8ccfd-4be7-45a1-854b-e6adf30cea6e",
+   "model": "Citroën AmiBEV inkl. Farbpaket",
+   "months": 48,
+   "ps": 8,
+   "rangeKm": null,
+   "rate": 91.5,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-citroen",
+   "status": "raus",
+   "uef": 1000.0
+  },
+  "0ce9fba3e2e14e07": {
+   "alarm": null,
+   "down": null,
+   "eff": 149.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 149.0,
+     "rate": 149.0
+    }
+   ],
+   "id": "0ce9fba3e2e14e07",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=bc1e8b9c-c7d0-484c-b9dc-2c60adbc3425&entity_type=vehicle_monthly_offer",
+   "model": "Renault Twingo Electric Techno Paket",
+   "months": 48,
+   "ps": 81,
+   "rangeKm": 190,
+   "rate": 149.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": null
+  },
+  "11fb6d925355f31d": {
+   "eff": null,
+   "firstSeen": "2026-12-13",
+   "history": [],
+   "id": "11fb6d925355f31d",
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=4fec9292-81e1-4a2f-8826-47228ddcd3e5&entity_type=vehicle_monthly_offer",
+   "model": "Citroën Ami NEU! ami colour | inkl. Farbpaket in spicy rot oder minty grün",
+   "rate": 91.5,
+   "reason": "Leichtfahrzeug",
+   "source": "mivodo-elektro",
+   "status": "raus"
+  },
+  "1806a7813b0a9c85": {
+   "eff": null,
+   "firstSeen": "2026-12-13",
+   "history": [],
+   "id": "1806a7813b0a9c85",
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=9ed37c9e-02ac-4e9f-a593-7ccd5d39ca52&entity_type=vehicle_monthly_offer",
+   "model": "Citroën Ami NEU! ami basis - Lieferung innerhalb von 20 Wochen",
+   "rate": 79.38,
+   "reason": "Leichtfahrzeug",
+   "source": "mivodo-elektro",
+   "status": "raus"
+  },
+  "1cebabc5e8fce500": {
+   "alarm": null,
+   "down": 1000,
+   "eff": 172.52,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 172.52,
+     "rate": 154.0
+    }
+   ],
+   "id": "1cebabc5e8fce500",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8894174&conditionType=private&evaModelId=9508&financeProduct=leasing&conditionId=152954-12437-457225&term=54&deposit=1000&mileage=10000",
+   "model": "Citroën ë-C3 TONIC",
+   "months": 54,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 154.0,
+   "reason": "Foerderung eingerechnet",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
+  "26feb3f6245bc169": {
+   "alarm": null,
+   "down": null,
+   "eff": 169.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 169.0,
+     "rate": 169.0
+    }
+   ],
+   "id": "26feb3f6245bc169",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=14c80d2a-3c21-412e-a19e-f6576093a161",
+   "model": "MG MG4 EV 51kWh Standard",
+   "months": 48,
+   "ps": 170,
+   "rangeKm": null,
+   "rate": 169.0,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "goleasy-marke-mg",
+   "status": "anfragen",
+   "uef": null
+  },
+  "2865383475c9aa3d": {
+   "alarm": null,
+   "down": null,
+   "eff": 159.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 159.0,
+     "rate": 159.0
+    }
+   ],
+   "id": "2865383475c9aa3d",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=01ee88de-178a-4350-bfbb-43ce93b75aa2&entity_type=vehicle_monthly_offer",
+   "model": "Renault Twingo Electric Techno",
+   "months": 48,
+   "ps": 81,
+   "rangeKm": 190,
+   "rate": 159.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": null
+  },
+  "2aea0db395c60be3": {
+   "eff": null,
+   "firstSeen": "2026-12-13",
+   "history": [],
+   "id": "2aea0db395c60be3",
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=f22f47c1-ac72-4660-a15b-4e1fd58d88c0&entity_type=vehicle_monthly_offer",
+   "model": "Opel Rocks Edition |💛 Neues Modell 💛|🕒 ca. 20 Wochen",
+   "rate": 70.01,
+   "reason": "Leichtfahrzeug",
+   "source": "mivodo-elektro",
+   "status": "raus"
+  },
+  "2bc3f877fb12bc2f": {
+   "eff": null,
+   "firstSeen": "2026-12-13",
+   "history": [],
+   "id": "2bc3f877fb12bc2f",
+   "lastSeen": "2026-12-13",
+   "link": "https://www.leasingmarkt.de/leasing/pkw/citroen-ami/12004003?adVariant=31688350&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3106%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A4%257D",
+   "model": "Citroën Ami",
+   "rate": 91.5,
+   "reason": "Leichtfahrzeug",
+   "source": "leasingmarkt-e-auto-neu-privat",
+   "status": "raus"
+  },
+  "2f57b8d8f262dded": {
+   "alarm": null,
+   "down": null,
+   "eff": 159.71,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 159.71,
+     "rate": 129.0
+    }
+   ],
+   "id": "2f57b8d8f262dded",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=5660b0af-a5fa-4e81-8b21-816179f2135f",
+   "model": "Micro Microlino Competizione",
+   "months": 42,
+   "ps": 12,
+   "rangeKm": null,
+   "rate": 129.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-micro",
+   "status": "raus",
+   "uef": 1290.0
+  },
+  "308ed0494e5d0e92": {
+   "alarm": null,
+   "down": null,
+   "eff": 169.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 169.0,
+     "rate": 169.0
+    }
+   ],
+   "id": "308ed0494e5d0e92",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.leasingmarkt.de/leasing/pkw/mg-mg4/13317244?adVariant=38430902&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1957%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A3%257D",
+   "model": "MG MG4 Standard",
+   "months": 48,
+   "ps": 170,
+   "rangeKm": null,
+   "rate": 169.0,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "leasingmarkt-e-auto-gebraucht",
+   "status": "anfragen",
+   "uef": null
+  },
+  "34c57b0c0360ae1b": {
+   "alarm": null,
+   "down": 0,
+   "eff": 199.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 199.0,
+     "rate": 199.0
+    }
+   ],
+   "id": "34c57b0c0360ae1b",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/renault-zoe-b55fe3eed274570a21cbdb96e7b5e7aa-p/?offer_months=48",
+   "model": "Renault ZOE R135 Z.E.50 Experience",
+   "months": 48,
+   "ps": 69,
+   "rangeKm": null,
+   "rate": 199.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 0
+  },
+  "37cd661dff4320fb": {
+   "alarm": null,
+   "down": null,
+   "eff": 189.19,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 189.19,
+     "rate": 174.32
+    }
+   ],
+   "id": "37cd661dff4320fb",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=981ec5c9-172c-4e4d-8caa-1e49ad041f18&entity_type=vehicle_monthly_offer",
+   "model": "Citroën ë-C3 Urban-Range YOU",
+   "months": 60,
+   "ps": 113,
+   "rangeKm": 212,
+   "rate": 174.32,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 892.5
+  },
+  "3b42baa5c4e1e1ff": {
+   "alarm": null,
+   "down": null,
+   "eff": 213.4,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 213.4,
+     "rate": 198.52
+    }
+   ],
+   "id": "3b42baa5c4e1e1ff",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=ce31bd9f-c556-4afa-b34a-04c61dfb4c75&entity_type=vehicle_monthly_offer",
+   "model": "Citroën ë-C3 Standard-Range TONIC",
+   "months": 60,
+   "ps": 113,
+   "rangeKm": 212,
+   "rate": 198.52,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 892.5
+  },
+  "406ffb345150f351": {
+   "alarm": null,
+   "down": 0,
+   "eff": 199.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 199.0,
+     "rate": 199.0
+    }
+   ],
+   "id": "406ffb345150f351",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.mydealz.de/deals/privat-hyundai-tucson-n-line-179-ps-automatik-fur-199-eurmon-eff-238-eurmon-inkl-uf-36-mon-5000-kmj-sofort-verfugbar-2892789?utm_source=rss&utm_medium=rss&utm_campaign=group-privat-leasing&utm_content=privat-hyundai-tucson-n-line-179-ps-automatik-fur-199-eurmon-eff-238-eurmon-inkl-uf-36-mon-5000-kmj-sofort-verfugbar-2892789",
+   "model": "Hyundai Tucson N Line",
+   "months": 36,
+   "ps": 179,
+   "rangeKm": null,
+   "rate": 199.0,
+   "reason": "kein BEV",
+   "source": "mydealz-rss-privat-leasing",
+   "status": "raus",
+   "uef": null
+  },
+  "43d1e28240878f0b": {
+   "alarm": null,
+   "down": null,
+   "eff": 199.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 199.0,
+     "rate": 199.0
+    }
+   ],
+   "id": "43d1e28240878f0b",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=22c57805-0063-4b20-847b-1b3d41f1b166",
+   "model": "Dacia Spring Electric Extreme",
+   "months": 60,
+   "ps": 48,
+   "rangeKm": null,
+   "rate": 199.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "453548f63af22f21": {
+   "alarm": null,
+   "down": null,
+   "eff": 199.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 199.0,
+     "rate": 199.0
+    }
+   ],
+   "id": "453548f63af22f21",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=07e15ec4-4179-4bad-9913-49007858be59",
+   "model": "Dacia Spring Extreme ELECTRIC 65",
+   "months": 48,
+   "ps": 65,
+   "rangeKm": null,
+   "rate": 199.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "4b15fb9e8637cde9": {
+   "alarm": null,
+   "down": null,
+   "eff": 127.2,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 127.2,
+     "rate": 127.2
+    }
+   ],
+   "id": "4b15fb9e8637cde9",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=469b1413-1001-4796-b891-daca6e3c061c&entity_type=vehicle_monthly_offer",
+   "model": "Renault Kangoo Z.E. 60 Maxi",
+   "months": 60,
+   "ps": 60,
+   "rangeKm": null,
+   "rate": 127.2,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 0
+  },
+  "4b3ea12e3869a72a": {
+   "alarm": null,
+   "down": null,
+   "eff": 159.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 159.0,
+     "rate": 159.0
+    }
+   ],
+   "id": "4b3ea12e3869a72a",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=af4dd78d-6e7c-41f1-8a4a-73fe6da92af9&entity_type=vehicle_monthly_offer",
+   "model": "Renault Twingo Techno",
+   "months": 48,
+   "ps": 82,
+   "rangeKm": 190,
+   "rate": 159.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 0
+  },
+  "4e962e6ab8698a83": {
+   "alarm": null,
+   "down": null,
+   "eff": 179.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 179.0,
+     "rate": 179.0
+    }
+   ],
+   "id": "4e962e6ab8698a83",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=7166d444-6222-4d6a-8ad8-3b5d24dcf09a",
+   "model": "Dacia Spring Essential Electric 45",
+   "months": 60,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 179.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "561299258dbbf680": {
+   "alarm": null,
+   "down": null,
+   "eff": 250.75,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 250.75,
+     "rate": 197.0
+    }
+   ],
+   "id": "561299258dbbf680",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=926fd5bf-4c6d-4e93-89e6-99b59557bffe&entity_type=vehicle_monthly_offer",
+   "model": "Hyundai INSTER Select",
+   "months": 24,
+   "ps": 97,
+   "rangeKm": 327,
+   "rate": 197.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 1290.0
+  },
+  "56eb821b581f047a": {
+   "alarm": null,
+   "down": null,
+   "eff": 199.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 199.0,
+     "rate": 199.0
+    }
+   ],
+   "id": "56eb821b581f047a",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=17c3a8d0-9cbf-43a4-b83c-5d63c6414368&entity_type=vehicle_monthly_offer",
+   "model": "Renault ZOE INTENS R135",
+   "months": 60,
+   "ps": 136,
+   "rangeKm": 265,
+   "rate": 199.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 0
+  },
+  "56f7e52c237cc72d": {
+   "alarm": null,
+   "down": 1000,
+   "eff": 175.52,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 175.52,
+     "rate": 157.0
+    }
+   ],
+   "id": "56f7e52c237cc72d",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8888433&conditionType=private&evaModelId=9939&financeProduct=leasing&conditionId=152916-12438-457199&term=54&deposit=1000&mileage=10000",
+   "model": "Citroën ë-C3 YOU",
+   "months": 54,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 157.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
+  "5adacd740d722077": {
+   "alarm": null,
+   "down": null,
+   "eff": 129.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 129.0,
+     "rate": 129.0
+    }
+   ],
+   "id": "5adacd740d722077",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=946efd42-c006-49a5-b434-28e9f33088db",
+   "model": "Dacia Spring Essential",
+   "months": 48,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 129.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "6ae52ef73748f0f0": {
+   "alarm": null,
+   "down": 0,
+   "eff": 169.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 169.0,
+     "rate": 169.0
+    }
+   ],
+   "id": "6ae52ef73748f0f0",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/renault-twingo-intens-electric-klimatyp2ledshzdabbt-6f92c387ac56488ad1e787d9fa7620a8-p/?offer_months=60",
+   "model": "Renault Twingo Intens",
+   "months": 60,
+   "ps": 82,
+   "rangeKm": null,
+   "rate": 169.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 0
+  },
+  "6af2cac3a05dd96c": {
+   "alarm": null,
+   "down": null,
+   "eff": 179.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 179.0,
+     "rate": 179.0
+    }
+   ],
+   "id": "6af2cac3a05dd96c",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.mydealz.de/deals/privatleasing-gewerbeleasing-skoda-karoq-sportline-20tsi-4x4-dsg-fur-179eur-149eur-4x4-190ps-10000kmjahr-lf-038-glf-055-2887026?utm_source=rss&utm_medium=rss&utm_campaign=group-privat-leasing&utm_content=privatleasing-gewerbeleasing-skoda-karoq-sportline-20tsi-4x4-dsg-fur-179eur-149eur-4x4-190ps-10000kmjahr-lf-038-glf-055-2887026",
+   "model": "Skoda Karoq Sportline",
+   "months": 18,
+   "ps": 190,
+   "rangeKm": null,
+   "rate": 179.0,
+   "reason": "kein BEV",
+   "source": "mydealz-rss-privat-leasing",
+   "status": "raus",
+   "uef": null
+  },
+  "6ee87e24fc4866df": {
+   "alarm": null,
+   "down": 0,
+   "eff": 250.75,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 250.75,
+     "rate": 197.0
+    }
+   ],
+   "id": "6ee87e24fc4866df",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-inster-f1f198ed1bbbf4ccc0c58d78ab2aa62f-p/?offer_months=24",
+   "model": "Hyundai INSTER Select",
+   "months": 24,
+   "ps": 97,
+   "rangeKm": null,
+   "rate": 197.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 1290.0
+  },
+  "79a01839f37ac7e0": {
+   "alarm": null,
+   "down": 0,
+   "eff": 199.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 199.0,
+     "rate": 199.0
+    }
+   ],
+   "id": "79a01839f37ac7e0",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-8b41a60074420f6f42833963b26e2f06-p/?offer_months=48",
+   "model": "Dacia Spring Extreme ELECTRIC 65",
+   "months": 48,
+   "ps": 65,
+   "rangeKm": null,
+   "rate": 199.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 0
+  },
+  "7e305c93371145fc": {
+   "alarm": null,
+   "down": 0,
+   "eff": 100.21,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 100.21,
+     "rate": 79.38
+    }
+   ],
+   "id": "7e305c93371145fc",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=89fe4d16-9567-477f-9c61-8ed3a9029fc5",
+   "model": "Citroën AmiBEV Basis",
+   "months": 48,
+   "ps": 8,
+   "rangeKm": null,
+   "rate": 79.38,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-citroen",
+   "status": "raus",
+   "uef": 1000.0
+  },
+  "7eeea82797122a98": {
+   "eff": null,
+   "firstSeen": "2026-12-13",
+   "history": [],
+   "id": "7eeea82797122a98",
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=e3d141ec-f2ea-427b-a145-e4fb8b662d9d&entity_type=vehicle_monthly_offer",
+   "model": "Microlino Competizione /90km/h/FALTDACH/LED/BT/ALCANTARA",
+   "rate": 129.0,
+   "reason": "Leichtfahrzeug",
+   "source": "mivodo-elektro",
+   "status": "raus"
+  },
+  "819346fdd0b5ec1b": {
+   "alarm": null,
+   "down": 0,
+   "eff": 129.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 129.0,
+     "rate": 129.0
+    }
+   ],
+   "id": "819346fdd0b5ec1b",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-essential-kamera-klima-led-84c357cab37583ca2c8daa644e0c7ca2-p/?offer_months=48",
+   "model": "Dacia Spring Essential",
+   "months": 48,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 129.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 0
+  },
+  "81fc037f3fd6cab8": {
+   "alarm": null,
+   "down": 0,
+   "eff": 169.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 169.0,
+     "rate": 169.0
+    }
+   ],
+   "id": "81fc037f3fd6cab8",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-electric-essential-4d55a75f0ac52c39d4314a0850ad6400-p/?offer_months=60",
+   "model": "Dacia Spring Electric Essential",
+   "months": 60,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 169.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 0
+  },
+  "82b8e71fcb3bc0c1": {
+   "alarm": null,
+   "down": null,
+   "eff": 149.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 149.0,
+     "rate": 149.0
+    }
+   ],
+   "id": "82b8e71fcb3bc0c1",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=9a1aa5cb-6501-4b41-aa70-e343f8e38f59",
+   "model": "Dacia Spring Extreme Electric 65",
+   "months": 60,
+   "ps": 65,
+   "rangeKm": null,
+   "rate": 149.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "87bb7fa648b8eeb8": {
+   "alarm": null,
+   "down": null,
+   "eff": 199.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 199.0,
+     "rate": 199.0
+    }
+   ],
+   "id": "87bb7fa648b8eeb8",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=d7178315-dfd1-44eb-b215-595b2f51a37b",
+   "model": "Citroën e-C3",
+   "months": 24,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 199.0,
+   "reason": "unklar: anzahlung, reichweite, ps",
+   "source": "goleasy-marke-citroen",
+   "status": "offen",
+   "uef": null
+  },
+  "8dfecd2ea5201afd": {
+   "alarm": null,
+   "down": null,
+   "eff": 169.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 169.0,
+     "rate": 169.0
+    }
+   ],
+   "id": "8dfecd2ea5201afd",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=5ca083f2-fb4e-42bd-b3ff-dac0f05026fd",
+   "model": "Renault Twingo E-Tech Intens",
+   "months": 60,
+   "ps": 82,
+   "rangeKm": null,
+   "rate": 169.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-renault",
+   "status": "raus",
+   "uef": null
+  },
+  "8e7977107b2d0bcc": {
+   "alarm": null,
+   "down": null,
+   "eff": 159.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 159.0,
+     "rate": 159.0
+    }
+   ],
+   "id": "8e7977107b2d0bcc",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=c98daa8f-0735-427a-aaa1-946244585164",
+   "model": "Renault Twingo E-Tech Techno",
+   "months": 48,
+   "ps": 81,
+   "rangeKm": null,
+   "rate": 159.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-renault",
+   "status": "raus",
+   "uef": null
+  },
+  "976937230586dac8": {
+   "alarm": null,
+   "down": null,
+   "eff": 213.31,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 213.31,
+     "rate": 198.44
+    }
+   ],
+   "id": "976937230586dac8",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=77a18239-d880-4724-8683-3928111b7438&entity_type=vehicle_monthly_offer",
+   "model": "Citroën ë-C3 Urban-Range PLUS",
+   "months": 60,
+   "ps": 113,
+   "rangeKm": 212,
+   "rate": 198.44,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 892.5
+  },
+  "9ddd0358b8883f0b": {
+   "alarm": null,
+   "down": null,
+   "eff": 169.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 169.0,
+     "rate": 169.0
+    }
+   ],
+   "id": "9ddd0358b8883f0b",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=03a41cf5-70b8-462e-b701-f45cbfa76dfa",
+   "model": "Dacia Spring Essential CCS",
+   "months": 60,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 169.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "9e096b8741e027a8": {
+   "alarm": null,
+   "down": null,
+   "eff": 149.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 149.0,
+     "rate": 149.0
+    }
+   ],
+   "id": "9e096b8741e027a8",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=16a75ba3-346a-42a7-8098-98e5950ae263&entity_type=vehicle_monthly_offer",
+   "model": "Dacia Spring Electric 45 Essential",
+   "months": 48,
+   "ps": 45,
+   "rangeKm": 230,
+   "rate": 149.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 0
+  },
+  "9f4cd5f3316620d5": {
+   "alarm": null,
+   "down": 0,
+   "eff": 199.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 199.0,
+     "rate": 199.0
+    }
+   ],
+   "id": "9f4cd5f3316620d5",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/renault-zoe-r135-ze50-experience-klima-allwetter-8c576d8a269febe3777019d220396d93-p/?offer_months=48",
+   "model": "Renault ZOE R135 Z.E.50 Experience",
+   "months": 48,
+   "ps": 69,
+   "rangeKm": null,
+   "rate": 199.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "lkc-gebraucht",
+   "status": "raus",
+   "uef": 0
+  },
+  "a10601c7b3c0ffdf": {
+   "alarm": null,
+   "down": 0,
+   "eff": 159.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 159.0,
+     "rate": 159.0
+    }
+   ],
+   "id": "a10601c7b3c0ffdf",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/renault-twingo-9176f33dc47ad2801971489b76fa564b-p/?offer_months=48",
+   "model": "Renault Twingo Techno",
+   "months": 48,
+   "ps": 82,
+   "rangeKm": null,
+   "rate": 159.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "lkc-gebraucht",
+   "status": "raus",
+   "uef": 0
+  },
+  "a4e59555bc7a6b07": {
+   "alarm": null,
+   "down": null,
+   "eff": null,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": null,
+     "rate": 170.87
+    }
+   ],
+   "id": "a4e59555bc7a6b07",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=6b063dbe-5223-4919-8598-b56c4b8a00ce&entity_type=vehicle_monthly_offer",
+   "model": "Citroën ë-C3 Urban-Range TONIC",
+   "months": null,
+   "ps": 113,
+   "rangeKm": 212,
+   "rate": 170.87,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 892.5
+  },
+  "a5bd22a2a09505f3": {
+   "alarm": null,
+   "down": null,
+   "eff": 189.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 189.0,
+     "rate": 189.0
+    }
+   ],
+   "id": "a5bd22a2a09505f3",
+   "km": 15000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=38de7f52-4282-402f-a1b5-50dad306c28c",
+   "model": "Renault Twingo E-Tech Techno",
+   "months": 48,
+   "ps": 81,
+   "rangeKm": null,
+   "rate": 189.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-renault",
+   "status": "raus",
+   "uef": null
+  },
+  "aaabff2a55fbf81c": {
+   "alarm": null,
+   "down": null,
+   "eff": 149.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 149.0,
+     "rate": 149.0
+    }
+   ],
+   "id": "aaabff2a55fbf81c",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=9fe5c53e-0ecb-4cbd-a9aa-811acc8c82cf",
+   "model": "Renault Twingo E-Tech Techno Paket",
+   "months": 48,
+   "ps": 81,
+   "rangeKm": null,
+   "rate": 149.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-renault",
+   "status": "raus",
+   "uef": null
+  },
+  "ba96e9441a044d7c": {
+   "eff": null,
+   "firstSeen": "2026-12-13",
+   "history": [],
+   "id": "ba96e9441a044d7c",
+   "lastSeen": "2026-12-13",
+   "link": "https://www.leasingmarkt.de/leasing/pkw/citroen-ami/11988186?adVariant=31639181&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3106%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A3%257D",
+   "model": "Citroën Ami",
+   "rate": 79.38,
+   "reason": "Leichtfahrzeug",
+   "source": "leasingmarkt-e-auto-neu-privat",
+   "status": "raus"
+  },
+  "c2a7d48d694d36c4": {
+   "alarm": null,
+   "down": null,
+   "eff": 199.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 199.0,
+     "rate": 199.0
+    }
+   ],
+   "id": "c2a7d48d694d36c4",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=44b077e5-9334-40aa-95e3-e5151dc723fa&entity_type=vehicle_monthly_offer",
+   "model": "Dacia Spring Extreme ELECTRIC 65",
+   "months": 48,
+   "ps": 65,
+   "rangeKm": null,
+   "rate": 199.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 0
+  },
+  "c3611804758a5b8f": {
+   "alarm": null,
+   "down": 0,
+   "eff": 180.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 180.0,
+     "rate": 180.0
+    }
+   ],
+   "id": "c3611804758a5b8f",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/mg-5-f03de52d981846abca35d52218310e81-p/?offer_months=48",
+   "model": "MG MG5 Standard Luxury",
+   "months": 48,
+   "ps": 156,
+   "rangeKm": null,
+   "rate": 180.0,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "anfragen",
+   "uef": 0
+  },
+  "d1d9714465c773e5": {
+   "alarm": null,
+   "down": null,
+   "eff": 199.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 199.0,
+     "rate": 199.0
+    }
+   ],
+   "id": "d1d9714465c773e5",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=fbae95c7-b86b-46a2-b13b-e77a71712ffc",
+   "model": "Dacia Spring Extreme Electric 65",
+   "months": 48,
+   "ps": 65,
+   "rangeKm": null,
+   "rate": 199.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "d260c8f83edaf57e": {
+   "alarm": null,
+   "down": null,
+   "eff": 129.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 129.0,
+     "rate": 129.0
+    }
+   ],
+   "id": "d260c8f83edaf57e",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=6cd9a8ac-167d-4807-bf24-870c2ec388d0",
+   "model": "Dacia Spring Essential",
+   "months": 48,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 129.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "dc9e2b2eccc63055": {
+   "alarm": null,
+   "down": null,
+   "eff": 179.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 179.0,
+     "rate": 179.0
+    }
+   ],
+   "id": "dc9e2b2eccc63055",
+   "km": 15000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=6b4a7ff5-9eec-457f-8acf-8e3c81d7c0a0",
+   "model": "Dacia Spring Essential Electric 45",
+   "months": 48,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 179.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "df338799c22dc734": {
+   "alarm": null,
+   "down": null,
+   "eff": 180.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 180.0,
+     "rate": 180.0
+    }
+   ],
+   "id": "df338799c22dc734",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.leasingmarkt.de/leasing/pkw/mg-mg5/13204150?adVariant=35908460&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1957%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A4%257D",
+   "model": "MG MG5 Standard Luxury",
+   "months": 48,
+   "ps": 156,
+   "rangeKm": null,
+   "rate": 180.0,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "leasingmarkt-e-auto-gebraucht",
+   "status": "anfragen",
+   "uef": null
+  },
+  "e06feda1d668e51e": {
+   "alarm": null,
+   "down": null,
+   "eff": 149.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 149.0,
+     "rate": 149.0
+    }
+   ],
+   "id": "e06feda1d668e51e",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=cbb2345a-0212-45ca-bcf9-0454eafccf09",
+   "model": "Dacia Spring Essential Electric 45",
+   "months": 48,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 149.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "e0e64293a6552d0e": {
+   "alarm": null,
+   "down": null,
+   "eff": 179.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 179.0,
+     "rate": 179.0
+    }
+   ],
+   "id": "e0e64293a6552d0e",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=7d183d64-cfd3-40a8-85c1-042885704eb3",
+   "model": "Dacia Spring Essential Electric 45",
+   "months": 60,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 179.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "ee18b7cdf1b3ed7b": {
+   "alarm": null,
+   "down": 0,
+   "eff": 189.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 189.0,
+     "rate": 189.0
+    }
+   ],
+   "id": "ee18b7cdf1b3ed7b",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.mydealz.de/deals/privatleasing-vw-taigo-r-line-10-tsi-dsg-116-ps-189-eurmtl-42-monate-10000-kmjahr-0-eur-sz-lf-049-gf-058-2888936?utm_source=rss&utm_medium=rss&utm_campaign=group-privat-leasing&utm_content=privatleasing-vw-taigo-r-line-10-tsi-dsg-116-ps-189-eurmtl-42-monate-10000-kmjahr-0-eur-sz-lf-049-gf-058-2888936",
+   "model": "VW Taigo R-Line",
+   "months": 42,
+   "ps": 116,
+   "rangeKm": null,
+   "rate": 189.0,
+   "reason": "kein BEV",
+   "source": "mydealz-rss-privat-leasing",
+   "status": "raus",
+   "uef": 0
+  },
+  "ee78ac03a1c26061": {
+   "alarm": null,
+   "down": null,
+   "eff": 179.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 179.0,
+     "rate": 179.0
+    }
+   ],
+   "id": "ee78ac03a1c26061",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=e98805a6-475e-43b6-bb3c-f1b67f647df0",
+   "model": "Dacia Spring Essential Electric 45",
+   "months": 60,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 179.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "eee1f15511917565": {
+   "alarm": null,
+   "down": null,
+   "eff": 129.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 129.0,
+     "rate": 129.0
+    }
+   ],
+   "id": "eee1f15511917565",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=81c3b571-d48e-426b-bd87-b63abe7e3cb7&entity_type=vehicle_monthly_offer",
+   "model": "Dacia Spring Essential",
+   "months": 48,
+   "ps": 44,
+   "rangeKm": null,
+   "rate": 129.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 0
+  },
+  "f025afbc83b1d7da": {
+   "alarm": null,
+   "down": 0,
+   "eff": 169.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 169.0,
+     "rate": 169.0
+    }
+   ],
+   "id": "f025afbc83b1d7da",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/mg-4-b9fd1d375c4f8567fd5d693854adfa24-p/?offer_months=48",
+   "model": "MG MG4 Standard",
+   "months": 48,
+   "ps": 170,
+   "rangeKm": null,
+   "rate": 169.0,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "anfragen",
+   "uef": 0
+  },
+  "f18b2a8c2b90b01b": {
+   "eff": null,
+   "firstSeen": "2026-12-13",
+   "history": [],
+   "id": "f18b2a8c2b90b01b",
+   "lastSeen": "2026-12-13",
+   "link": "https://www.leasingmarkt.de/leasing/pkw/opel-rocks/11925279?adVariant=31439895&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3106%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A2%257D",
+   "model": "Opel Rocks",
+   "rate": 79.21,
+   "reason": "Leichtfahrzeug",
+   "source": "leasingmarkt-e-auto-neu-privat",
+   "status": "raus"
+  },
+  "f24b45d4bfe1a99d": {
+   "eff": null,
+   "firstSeen": "2026-12-13",
+   "history": [],
+   "id": "f24b45d4bfe1a99d",
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=7773e990-054a-4018-8142-0e83f98faeb2&entity_type=vehicle_monthly_offer",
+   "model": "Opel Rocks GS |💛 Neues Modell 💛|🕒 ca. 20 Wochen",
+   "rate": 79.21,
+   "reason": "Leichtfahrzeug",
+   "source": "mivodo-elektro",
+   "status": "raus"
+  },
+  "f8a8b26a12550b05": {
+   "alarm": null,
+   "down": 1000,
+   "eff": 221.52,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 221.52,
+     "rate": 203.0
+    }
+   ],
+   "id": "f8a8b26a12550b05",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8894871&conditionType=private&evaModelId=10284&financeProduct=leasing&conditionId=152981-10162-457238&term=54&deposit=1000&mileage=10000",
+   "model": "Opel Frontera Start",
+   "months": 54,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 203.0,
+   "reason": "Foerderung eingerechnet",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
+  "fbaeb3590ed1eddc": {
+   "alarm": null,
+   "down": 1000,
+   "eff": 211.52,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 211.52,
+     "rate": 193.0
+    }
+   ],
+   "id": "fbaeb3590ed1eddc",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8886411&conditionType=private&evaModelId=10314&financeProduct=leasing&conditionId=152955-12437-457228&term=54&deposit=1000&mileage=10000",
+   "model": "Citroën ë-C3 Aircross YOU",
+   "months": 54,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 193.0,
+   "reason": "Foerderung eingerechnet",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
+  "fbccbb9600a9686a": {
+   "alarm": null,
+   "down": null,
+   "eff": 149.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 149.0,
+     "rate": 149.0
+    }
+   ],
+   "id": "fbccbb9600a9686a",
+   "km": 15000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=2e046474-b057-41b8-808d-3f429f03c981",
+   "model": "Dacia Spring Essential",
+   "months": 48,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 149.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "febd88e0a740ab43": {
+   "alarm": null,
+   "down": 0,
+   "eff": 293.06,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 293.06,
+     "rate": 146.53
+    }
+   ],
+   "id": "febd88e0a740ab43",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.mydealz.de/deals/privatleasing-opel-corsa-f-edition-101-ps-3-jahre-10000-kmjahr-105eurmtl-eff14653eurmonat-null-leasing-autohaus-furth-2890122?utm_source=rss&utm_medium=rss&utm_campaign=group-privat-leasing&utm_content=privatleasing-opel-corsa-f-edition-101-ps-3-jahre-10000-kmjahr-105eurmtl-eff14653eurmonat-null-leasing-autohaus-furth-2890122",
+   "model": "Opel Corsa F Edition",
+   "months": 36,
+   "ps": 101,
+   "rangeKm": null,
+   "rate": 146.53,
+   "reason": "kein BEV",
+   "source": "mydealz-rss-privat-leasing",
+   "status": "raus",
+   "uef": 5275.0
+  }
+ },
+ "runs": [
+  {
+   "d": "2026-12-13",
+   "fehler": null,
+   "geprueft": 60,
+   "kandidaten": 336,
+   "modell": "gemini-flash-lite-latest",
+   "offen_rest": 276,
+   "status": {
+    "anfragen": 5,
+    "offen": 1,
+    "raus": 63
+   }
+  }
+ ]
+}
