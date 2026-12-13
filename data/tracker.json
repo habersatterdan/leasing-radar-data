@@ -144,6 +144,58 @@
    "status": "raus",
    "uef": null
   },
+  "0af9362dd82d2d16": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 228.52,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 228.52,
+     "rate": 210.0
+    }
+   ],
+   "id": "0af9362dd82d2d16",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8895354&conditionType=private&evaModelId=11073&financeProduct=leasing&conditionId=151634-12121-453908&term=54&deposit=1000&mileage=10000",
+   "model": "Fiat Grande Panda Icon",
+   "months": 54,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 210.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
+  "0b177f9983e4cf4c": {
+   "alarm": null,
+   "down": null,
+   "eff": 209.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 209.0,
+     "rate": 209.0
+    }
+   ],
+   "id": "0b177f9983e4cf4c",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=fdf2a133-5a8f-4280-bb25-aec44e183928&entity_type=vehicle_monthly_offer",
+   "model": "Dacia Spring Essential 45 CCS",
+   "months": 36,
+   "ps": 45,
+   "rangeKm": 230,
+   "rate": 209.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-dacia",
+   "status": "raus",
+   "uef": 0.0
+  },
   "0c5ebf0721a30a56": {
    "alarm": null,
    "down": 0,
@@ -196,6 +248,84 @@
    "status": "raus",
    "uef": null
   },
+  "100931cd41e0ed86": {
+   "alarm": null,
+   "down": null,
+   "eff": 240.78,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 240.78,
+     "rate": 236.63
+    }
+   ],
+   "id": "100931cd41e0ed86",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=29fc2a20-43e5-406b-8f85-d9557a2330fa&entity_type=vehicle_monthly_offer",
+   "model": "Dacia Spring Electric 70 Expression",
+   "months": 60,
+   "ps": 71,
+   "rangeKm": 325,
+   "rate": 236.63,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-dacia",
+   "status": "raus",
+   "uef": 249.0
+  },
+  "10d72e5833afd801": {
+   "alarm": null,
+   "down": null,
+   "eff": 258.35,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 258.35,
+     "rate": 241.85
+    }
+   ],
+   "id": "10d72e5833afd801",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=3c8660be-61fe-4459-9c94-981cdccb5d27&entity_type=vehicle_monthly_offer",
+   "model": "Fiat Grande Panda Pop 44 kWh",
+   "months": 60,
+   "ps": 113,
+   "rangeKm": null,
+   "rate": 241.85,
+   "reason": "unklar: anzahlung, reichweite",
+   "source": "mivodo-marke-fiat",
+   "status": "offen",
+   "uef": 990.0
+  },
+  "10efb4a2fba4e921": {
+   "alarm": null,
+   "down": null,
+   "eff": null,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": null,
+     "rate": 226.93
+    }
+   ],
+   "id": "10efb4a2fba4e921",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=5db377c5-33ac-4aee-9da9-f4c8263e4114&entity_type=vehicle_monthly_offer",
+   "model": "Citroën ë-C3 Elektromotor 113 Standard-R. COLLECTION",
+   "months": null,
+   "ps": 113,
+   "rangeKm": 212,
+   "rate": 226.93,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-citroen",
+   "status": "raus",
+   "uef": 892.5
+  },
   "11fb6d925355f31d": {
    "eff": null,
    "firstSeen": "2026-12-13",
@@ -222,6 +352,32 @@
    "source": "mivodo-elektro",
    "status": "raus"
   },
+  "1cc67744742401a8": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 296.33,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 296.33,
+     "rate": 213.0
+    }
+   ],
+   "id": "1cc67744742401a8",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8889678&conditionType=private&evaModelId=10850&financeProduct=leasing&conditionId=145610-10162-454997&term=12&deposit=1000&mileage=10000",
+   "model": "Volkswagen e-Transporter",
+   "months": 12,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 213.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
   "1cebabc5e8fce500": {
    "alarm": null,
    "down": 1000,
@@ -247,6 +403,32 @@
    "source": "meinauto-elektro-privat",
    "status": "raus",
    "uef": null
+  },
+  "26bdc3b91409fc18": {
+   "alarm": null,
+   "down": null,
+   "eff": 244.81,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 244.81,
+     "rate": 224.0
+    }
+   ],
+   "id": "26bdc3b91409fc18",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=16483f41-c612-4cbe-bea6-af98fdfdef55&entity_type=vehicle_monthly_offer",
+   "model": "Geely E2 Pro",
+   "months": 48,
+   "ps": 82,
+   "rangeKm": null,
+   "rate": 224.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-geely",
+   "status": "raus",
+   "uef": 999.0
   },
   "26feb3f6245bc169": {
    "alarm": null,
@@ -300,6 +482,32 @@
    "status": "raus",
    "uef": null
   },
+  "287cbd68f1d77bec": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 249.67,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 249.67,
+     "rate": 233.0
+    }
+   ],
+   "id": "287cbd68f1d77bec",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/500b529f836b9f482e956bfeb24ffb17020e5657",
+   "model": "Dacia Spring",
+   "months": 60,
+   "ps": 82,
+   "rangeKm": null,
+   "rate": 233.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
   "2aea0db395c60be3": {
    "eff": null,
    "firstSeen": "2026-12-13",
@@ -325,6 +533,32 @@
    "reason": "Leichtfahrzeug",
    "source": "leasingmarkt-e-auto-neu-privat",
    "status": "raus"
+  },
+  "2e2e2c45433e0a6b": {
+   "alarm": null,
+   "down": null,
+   "eff": 179.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 179.0,
+     "rate": 179.0
+    }
+   ],
+   "id": "2e2e2c45433e0a6b",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.leasingmarkt.de/leasing/pkw/dacia-spring/13450405?adVariant=42380021&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1946%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A4%257D",
+   "model": "Dacia Spring ELECTRIC EXTREME 65",
+   "months": 36,
+   "ps": 65,
+   "rangeKm": null,
+   "rate": 179.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "leasingmarkt-e-auto-gebraucht",
+   "status": "raus",
+   "uef": 0.0
   },
   "2f57b8d8f262dded": {
    "alarm": null,
@@ -376,6 +610,58 @@
    "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
    "source": "leasingmarkt-e-auto-gebraucht",
    "status": "anfragen",
+   "uef": null
+  },
+  "30cf8f16a4261fc1": {
+   "alarm": null,
+   "down": 2000.0,
+   "eff": 485.62,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 485.62,
+     "rate": 235.62
+    }
+   ],
+   "id": "30cf8f16a4261fc1",
+   "km": 90000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.leasingmarkt.de/leasing/pkw/mini-cooper_se/13358298?tc=1&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A37%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A1%257D",
+   "model": "MINI Cooper SE",
+   "months": 8,
+   "ps": 218,
+   "rangeKm": null,
+   "rate": 235.62,
+   "reason": "Anzahlung 2000 EUR",
+   "source": "leasingmarkt-uebernahme-e-auto-privat",
+   "status": "raus",
+   "uef": null
+  },
+  "31e5687d8b4a9be9": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 255.52,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 255.52,
+     "rate": 237.0
+    }
+   ],
+   "id": "31e5687d8b4a9be9",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/23d524bc56f357b4d3f6717d1b92c67ca31db25a",
+   "model": "Citroën ë-C3 Aircross MAX",
+   "months": 54,
+   "ps": 113,
+   "rangeKm": null,
+   "rate": 237.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
    "uef": null
   },
   "34c57b0c0360ae1b": {
@@ -430,6 +716,32 @@
    "status": "raus",
    "uef": 892.5
   },
+  "39489dbe8c9e496d": {
+   "alarm": null,
+   "down": 0.0,
+   "eff": 227.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 227.0,
+     "rate": 227.0
+    }
+   ],
+   "id": "39489dbe8c9e496d",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://allane.de/de/liste/citroen-e-c3-486697?customerType=private",
+   "model": "Citroën ë-C3 Elektromotor 113 Standard-Range PLUS",
+   "months": 30,
+   "ps": 113,
+   "rangeKm": null,
+   "rate": 227.0,
+   "reason": "unklar: reichweite",
+   "source": "allane-elektro-privat",
+   "status": "offen",
+   "uef": null
+  },
   "3b42baa5c4e1e1ff": {
    "alarm": null,
    "down": null,
@@ -453,6 +765,32 @@
    "rate": 198.52,
    "reason": "Reichweite/PS zu klein",
    "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 892.5
+  },
+  "401b50a6b55581b7": {
+   "alarm": null,
+   "down": null,
+   "eff": 250.91,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 250.91,
+     "rate": 236.04
+    }
+   ],
+   "id": "401b50a6b55581b7",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=32508caf-86ed-4a2e-9c1b-af1414b16448&entity_type=vehicle_monthly_offer",
+   "model": "Citroën ë-C3 Elektromotor 113 Standard-Range MAX",
+   "months": 60,
+   "ps": 113,
+   "rangeKm": 212,
+   "rate": 236.04,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-citroen",
    "status": "raus",
    "uef": 892.5
   },
@@ -481,6 +819,32 @@
    "source": "mydealz-rss-privat-leasing",
    "status": "raus",
    "uef": null
+  },
+  "409bc0d7fb801d36": {
+   "alarm": null,
+   "down": null,
+   "eff": 237.57,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 237.57,
+     "rate": 237.57
+    }
+   ],
+   "id": "409bc0d7fb801d36",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=d081d4d4-a10c-4fae-bcb5-b34cce6a5def&entity_type=vehicle_monthly_offer",
+   "model": "Renault Megane E-Tech EV40 130 Equilibre",
+   "months": 60,
+   "ps": 130,
+   "rangeKm": null,
+   "rate": 237.57,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "mivodo-marke-renault",
+   "status": "anfragen",
+   "uef": 0.0
   },
   "43d1e28240878f0b": {
    "alarm": null,
@@ -532,6 +896,32 @@
    "reason": "Reichweite/PS zu klein",
    "source": "goleasy-marke-dacia",
    "status": "raus",
+   "uef": null
+  },
+  "4998925be5b2db26": {
+   "alarm": null,
+   "down": 0.0,
+   "eff": 225.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 225.0,
+     "rate": 225.0
+    }
+   ],
+   "id": "4998925be5b2db26",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://allane.de/de/liste/citroen-e-c3-486691?customerType=private",
+   "model": "Citroën ë-C3 Elektromotor 113 Standard-Range PLUS",
+   "months": 30,
+   "ps": 113,
+   "rangeKm": null,
+   "rate": 225.0,
+   "reason": "unklar: reichweite",
+   "source": "allane-elektro-privat",
+   "status": "offen",
    "uef": null
   },
   "4b15fb9e8637cde9": {
@@ -612,6 +1002,32 @@
    "status": "raus",
    "uef": null
   },
+  "4fa86bd01071275f": {
+   "alarm": null,
+   "down": null,
+   "eff": 243.83,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 243.83,
+     "rate": 219.0
+    }
+   ],
+   "id": "4fa86bd01071275f",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=7140d64e-fc68-4fa9-8a47-620adf20c505",
+   "model": "Dacia Spring EXPRESSION ELECTRIC 70",
+   "months": 60,
+   "ps": 71,
+   "rangeKm": null,
+   "rate": 219.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": 1490.0
+  },
   "561299258dbbf680": {
    "alarm": null,
    "down": null,
@@ -690,6 +1106,58 @@
    "status": "raus",
    "uef": null
   },
+  "57b04bbd574fddd2": {
+   "alarm": null,
+   "down": null,
+   "eff": 209.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 209.0,
+     "rate": 209.0
+    }
+   ],
+   "id": "57b04bbd574fddd2",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=1c9b41a1-6b80-49e6-b64c-47b962bed2a6",
+   "model": "Dacia Spring Essential 45",
+   "months": 36,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 209.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "58c7756b708d12e7": {
+   "alarm": null,
+   "down": 0.0,
+   "eff": 259.62,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 259.62,
+     "rate": 239.0
+    }
+   ],
+   "id": "58c7756b708d12e7",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-inster-elektro-comfort-42kwh-71-kw-accsofort-4b7a00fd2e1e5352925692a71d943f82-p/?offer_months=48",
+   "model": "Hyundai INSTER Elektro Comfort 42kWh",
+   "months": 48,
+   "ps": 97,
+   "rangeKm": null,
+   "rate": 239.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 990.0
+  },
   "5adacd740d722077": {
    "alarm": null,
    "down": null,
@@ -711,6 +1179,136 @@
    "ps": 45,
    "rangeKm": null,
    "rate": 129.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "5be715db44215fca": {
+   "alarm": null,
+   "down": 0.0,
+   "eff": 225.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 225.0,
+     "rate": 225.0
+    }
+   ],
+   "id": "5be715db44215fca",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/renault-zoe-bde7f3686dad1329df3aa05913195512-p/?offer_months=60",
+   "model": "Renault ZOE Paket Evolution 110",
+   "months": 60,
+   "ps": 110,
+   "rangeKm": null,
+   "rate": 225.0,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "anfragen",
+   "uef": 0.0
+  },
+  "60cf0d37c7431f98": {
+   "alarm": null,
+   "down": null,
+   "eff": 221.8,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 221.8,
+     "rate": 221.8
+    }
+   ],
+   "id": "60cf0d37c7431f98",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=462e7bc1-7131-499d-a632-dffc67e7283d&entity_type=vehicle_monthly_offer",
+   "model": "Renault Megane E-Tech EV40 130 Equilibre",
+   "months": 60,
+   "ps": 130,
+   "rangeKm": null,
+   "rate": 221.8,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "mivodo-marke-renault",
+   "status": "anfragen",
+   "uef": 0.0
+  },
+  "6142a8b816889733": {
+   "alarm": null,
+   "down": null,
+   "eff": 223.49,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 223.49,
+     "rate": 213.81
+    }
+   ],
+   "id": "6142a8b816889733",
+   "km": 6274,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=d47bb3c7-16f3-4b8a-a647-400dd3bbfa99&entity_type=vehicle_monthly_offer",
+   "model": "Hyundai Inster Select",
+   "months": 31,
+   "ps": 97,
+   "rangeKm": 327,
+   "rate": 213.81,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-hyundai",
+   "status": "raus",
+   "uef": 300.0
+  },
+  "68da0c47286900c9": {
+   "alarm": null,
+   "down": null,
+   "eff": 248.5,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 248.5,
+     "rate": 231.97
+    }
+   ],
+   "id": "68da0c47286900c9",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=615f4da5-169a-40c4-a407-a5928ccc7e16&entity_type=vehicle_monthly_offer",
+   "model": "Opel Frontera Electric 43-kWh-Batterie 83kW Edition",
+   "months": 54,
+   "ps": 113,
+   "rangeKm": 308,
+   "rate": 231.97,
+   "reason": "unklar: anzahlung",
+   "source": "mivodo-marke-opel",
+   "status": "offen",
+   "uef": 892.5
+  },
+  "693cbc26e50277d9": {
+   "alarm": null,
+   "down": null,
+   "eff": 179.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 179.0,
+     "rate": 179.0
+    }
+   ],
+   "id": "693cbc26e50277d9",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=74847260-f9ac-43e5-b001-c340dba7c3d6",
+   "model": "Dacia Spring Extreme Electric 65",
+   "months": 36,
+   "ps": 65,
+   "rangeKm": null,
+   "rate": 179.0,
    "reason": "Reichweite/PS zu klein",
    "source": "goleasy-marke-dacia",
    "status": "raus",
@@ -768,6 +1366,58 @@
    "status": "raus",
    "uef": null
   },
+  "6ba34c8bbed5428c": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 252.67,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 252.67,
+     "rate": 236.0
+    }
+   ],
+   "id": "6ba34c8bbed5428c",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/982de6b9b70cb04c98d69f0cb7c941ca8a900d28",
+   "model": "MG MG4",
+   "months": 60,
+   "ps": 150,
+   "rangeKm": null,
+   "rate": 236.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
+  "6e42804420ddd074": {
+   "alarm": null,
+   "down": null,
+   "eff": 239.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 239.0,
+     "rate": 239.0
+    }
+   ],
+   "id": "6e42804420ddd074",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=97c040aa-2d39-4ec1-b44b-a25d1a6e71bb&entity_type=vehicle_monthly_offer",
+   "model": "Fiat Grande Panda La Prima 44kWh",
+   "months": 60,
+   "ps": 113,
+   "rangeKm": 320,
+   "rate": 239.0,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "mivodo-marke-fiat",
+   "status": "anfragen",
+   "uef": null
+  },
   "6ee87e24fc4866df": {
    "alarm": null,
    "down": 0,
@@ -794,6 +1444,58 @@
    "status": "raus",
    "uef": 1290.0
   },
+  "73aef0d840d7ae0a": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 250.67,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 250.67,
+     "rate": 234.0
+    }
+   ],
+   "id": "73aef0d840d7ae0a",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/50398c6d967e2df078f0a6c73ac4f1bf34caf5ef",
+   "model": "Dacia Spring",
+   "months": 60,
+   "ps": 82,
+   "rangeKm": null,
+   "rate": 234.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
+  "76253308692b21f1": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 249.83,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 249.83,
+     "rate": 229.0
+    }
+   ],
+   "id": "76253308692b21f1",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8896319&conditionType=private&evaModelId=4773&financeProduct=leasing&conditionId=145209-12109-430869&term=48&deposit=1000&mileage=10000",
+   "model": "Fiat 500 Elektro Icon",
+   "months": 48,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 229.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
   "79a01839f37ac7e0": {
    "alarm": null,
    "down": 0,
@@ -819,6 +1521,58 @@
    "source": "lkc-ohne-anzahlung-privat",
    "status": "raus",
    "uef": 0
+  },
+  "7a69abb7bfdf7664": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 250.67,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 250.67,
+     "rate": 234.0
+    }
+   ],
+   "id": "7a69abb7bfdf7664",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8894065&conditionType=private&evaModelId=10333&financeProduct=leasing&conditionId=149792-10204-447425&term=60&deposit=1000&mileage=10000",
+   "model": "Hyundai Inster Select",
+   "months": 60,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 234.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
+  "7c36e9385dac5bbf": {
+   "alarm": null,
+   "down": null,
+   "eff": 229.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 229.0,
+     "rate": 229.0
+    }
+   ],
+   "id": "7c36e9385dac5bbf",
+   "km": 15000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=f230095e-5370-4072-ba30-92bb9a64a5b9",
+   "model": "Dacia Spring Extreme Electric 65",
+   "months": 48,
+   "ps": 65,
+   "rangeKm": null,
+   "rate": 229.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
   },
   "7e305c93371145fc": {
    "alarm": null,
@@ -963,6 +1717,58 @@
    "status": "offen",
    "uef": null
   },
+  "88691a7e7ca26eff": {
+   "alarm": null,
+   "down": null,
+   "eff": 243.71,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 243.71,
+     "rate": 227.25
+    }
+   ],
+   "id": "88691a7e7ca26eff",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=8098e326-dfa9-49e7-90ed-c7dfe6abc2b7&entity_type=vehicle_monthly_offer",
+   "model": "Fiat Grande Panda Icon 44 kWh",
+   "months": 60,
+   "ps": 113,
+   "rangeKm": null,
+   "rate": 227.25,
+   "reason": "unklar: anzahlung, reichweite",
+   "source": "mivodo-marke-fiat",
+   "status": "offen",
+   "uef": 987.7
+  },
+  "8b7ea7025efd401b": {
+   "alarm": null,
+   "down": null,
+   "eff": 246.96,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 246.96,
+     "rate": 218.0
+    }
+   ],
+   "id": "8b7ea7025efd401b",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=60831a88-8d70-46ea-8114-b55ca10520e4&entity_type=vehicle_monthly_offer",
+   "model": "Nissan Pixo Engage 27 kWh",
+   "months": 48,
+   "ps": 82,
+   "rangeKm": 259,
+   "rate": 218.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-nissan",
+   "status": "raus",
+   "uef": 1390.0
+  },
   "8dfecd2ea5201afd": {
    "alarm": null,
    "down": null,
@@ -1014,6 +1820,136 @@
    "source": "goleasy-marke-renault",
    "status": "raus",
    "uef": null
+  },
+  "90c6a4deaa6e93f8": {
+   "alarm": null,
+   "down": null,
+   "eff": 169.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 169.0,
+     "rate": 169.0
+    }
+   ],
+   "id": "90c6a4deaa6e93f8",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=e36821b6-657f-4a69-ae9d-d471cde13cf4&entity_type=vehicle_monthly_offer",
+   "model": "Renault Twingo INTENS ELECTRIC",
+   "months": 60,
+   "ps": 82,
+   "rangeKm": 190,
+   "rate": 169.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 0.0
+  },
+  "90ea657a51c0ef8b": {
+   "alarm": null,
+   "down": 0.0,
+   "eff": 222.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 222.0,
+     "rate": 222.0
+    }
+   ],
+   "id": "90ea657a51c0ef8b",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://allane.de/de/liste/citroen-e-c3-486701?customerType=private",
+   "model": "Citroën ë-C3 Elektromotor 113 Standard-Range PLUS",
+   "months": 30,
+   "ps": 113,
+   "rangeKm": null,
+   "rate": 222.0,
+   "reason": "unklar: reichweite",
+   "source": "allane-elektro-privat",
+   "status": "offen",
+   "uef": null
+  },
+  "922241f74424a4bf": {
+   "alarm": null,
+   "down": null,
+   "eff": 179.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 179.0,
+     "rate": 179.0
+    }
+   ],
+   "id": "922241f74424a4bf",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=e1f177f5-f246-44af-972e-f9d5054496a1&entity_type=vehicle_monthly_offer",
+   "model": "Dacia Spring ELECTRIC EXTREME 27kWh",
+   "months": 36,
+   "ps": 65,
+   "rangeKm": 220,
+   "rate": 179.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 0.0
+  },
+  "9270670f0cf5bb03": {
+   "alarm": null,
+   "down": null,
+   "eff": 237.21,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 237.21,
+     "rate": 220.68
+    }
+   ],
+   "id": "9270670f0cf5bb03",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=f2cc57ed-e38b-491a-bd16-dca922b98014&entity_type=vehicle_monthly_offer",
+   "model": "Opel Frontera Electric 43-kWh-Batterie 83kW Start",
+   "months": 54,
+   "ps": 113,
+   "rangeKm": 308,
+   "rate": 220.68,
+   "reason": "unklar: anzahlung",
+   "source": "mivodo-marke-opel",
+   "status": "offen",
+   "uef": 892.5
+  },
+  "929c5e08665d042b": {
+   "alarm": null,
+   "down": null,
+   "eff": 209.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 209.0,
+     "rate": 209.0
+    }
+   ],
+   "id": "929c5e08665d042b",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.leasingmarkt.de/leasing/pkw/dacia-spring/13382388?adVariant=40226993&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1946%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A10%257D",
+   "model": "Dacia Spring Essential 45 CCS",
+   "months": 36,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 209.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "leasingmarkt-e-auto-gebraucht",
+   "status": "raus",
+   "uef": 0.0
   },
   "976937230586dac8": {
    "alarm": null,
@@ -1145,6 +2081,32 @@
    "status": "raus",
    "uef": 0
   },
+  "a1ae6f68345a7649": {
+   "alarm": null,
+   "down": null,
+   "eff": null,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": null,
+     "rate": 210.25
+    }
+   ],
+   "id": "a1ae6f68345a7649",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=5b8e0636-d049-4b2a-a747-8dd51bebc0e6&entity_type=vehicle_monthly_offer",
+   "model": "Citroën ë-C3 Aircross Elektromotor 113 Standard-Range YOU",
+   "months": null,
+   "ps": 113,
+   "rangeKm": 307,
+   "rate": 210.25,
+   "reason": "unklar: anzahlung, laufzeit",
+   "source": "mivodo-marke-citroen",
+   "status": "offen",
+   "uef": 892.5
+  },
   "a4e59555bc7a6b07": {
    "alarm": null,
    "down": null,
@@ -1197,6 +2159,32 @@
    "status": "raus",
    "uef": null
   },
+  "a9c16f6fc4facfe8": {
+   "alarm": null,
+   "down": null,
+   "eff": 204.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 204.0,
+     "rate": 204.0
+    }
+   ],
+   "id": "a9c16f6fc4facfe8",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=33785b5a-9e99-4355-b099-1451d78fe989",
+   "model": "Citroën e-C3",
+   "months": 24,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 204.0,
+   "reason": "unklar: anzahlung, reichweite, ps",
+   "source": "goleasy-marke-citroen",
+   "status": "offen",
+   "uef": null
+  },
   "aaabff2a55fbf81c": {
    "alarm": null,
    "down": null,
@@ -1220,6 +2208,84 @@
    "rate": 149.0,
    "reason": "Reichweite/PS zu klein",
    "source": "goleasy-marke-renault",
+   "status": "raus",
+   "uef": null
+  },
+  "ac79edab2d8b60c5": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 243.67,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 243.67,
+     "rate": 227.0
+    }
+   ],
+   "id": "ac79edab2d8b60c5",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8895437&conditionType=private&evaModelId=188&financeProduct=leasing&conditionId=153709-10162-459000&term=60&deposit=1000&mileage=10000",
+   "model": "Nissan Micra Engage",
+   "months": 60,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 227.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
+  "b0f161c954f976dd": {
+   "alarm": null,
+   "down": null,
+   "eff": 209.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 209.0,
+     "rate": 209.0
+    }
+   ],
+   "id": "b0f161c954f976dd",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=72b37fc6-a4ed-4f54-804b-3f5cbd0d1470",
+   "model": "Dacia Spring Essential",
+   "months": 36,
+   "ps": 45,
+   "rangeKm": null,
+   "rate": 209.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "b95321a561fe6deb": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 247.67,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 247.67,
+     "rate": 231.0
+    }
+   ],
+   "id": "b95321a561fe6deb",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8890457&conditionType=private&evaModelId=4505&financeProduct=leasing&conditionId=150656-10162-451141&term=60&deposit=1000&mileage=10000",
+   "model": "Renault Twingo E-Tech Evolution",
+   "months": 60,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 231.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
    "status": "raus",
    "uef": null
   },
@@ -1262,6 +2328,32 @@
    "status": "raus",
    "uef": 0
   },
+  "c2d29fcfa1a2860f": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 257.67,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 257.67,
+     "rate": 241.0
+    }
+   ],
+   "id": "c2d29fcfa1a2860f",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8896354&conditionType=private&evaModelId=12029&financeProduct=leasing&conditionId=153684-10162-458970&term=60&deposit=1000&mileage=10000",
+   "model": "Nissan Pixo Engage",
+   "months": 60,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 241.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
   "c3611804758a5b8f": {
    "alarm": null,
    "down": 0,
@@ -1287,6 +2379,110 @@
    "source": "lkc-ohne-anzahlung-privat",
    "status": "anfragen",
    "uef": 0
+  },
+  "c4d9089f6f3b24ae": {
+   "alarm": null,
+   "down": null,
+   "eff": 230.29,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 230.29,
+     "rate": 230.29
+    }
+   ],
+   "id": "c4d9089f6f3b24ae",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=8eeb7f7c-86b3-4d7b-be9d-acb3cc202bf4&entity_type=vehicle_monthly_offer",
+   "model": "Renault Megane E-Tech EV40 130 Equilibre Boost Charge",
+   "months": 60,
+   "ps": 130,
+   "rangeKm": null,
+   "rate": 230.29,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "mivodo-marke-renault",
+   "status": "anfragen",
+   "uef": 0.0
+  },
+  "ca1c336bd98060a4": {
+   "alarm": null,
+   "down": null,
+   "eff": 179.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 179.0,
+     "rate": 179.0
+    }
+   ],
+   "id": "ca1c336bd98060a4",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=56e6bf0f-9f80-49d4-9cd5-bbefd742f5b5&entity_type=vehicle_monthly_offer",
+   "model": "Dacia Spring ELECTRIC EXTREME 65 CCS",
+   "months": 36,
+   "ps": 65,
+   "rangeKm": 228,
+   "rate": 179.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": 0.0
+  },
+  "cb492a5b567b49cb": {
+   "alarm": null,
+   "down": null,
+   "eff": 225.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 225.0,
+     "rate": 225.0
+    }
+   ],
+   "id": "cb492a5b567b49cb",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=289753e6-4cee-456c-b0c6-0256648f4166&entity_type=vehicle_monthly_offer",
+   "model": "Renault ZOE Paket Evolution 110",
+   "months": 60,
+   "ps": 110,
+   "rangeKm": 395,
+   "rate": 225.0,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "mivodo-marke-renault",
+   "status": "anfragen",
+   "uef": null
+  },
+  "cd9a83c254ad2128": {
+   "alarm": null,
+   "down": 2495.0,
+   "eff": 342.71,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 342.71,
+     "rate": 231.88
+    }
+   ],
+   "id": "cd9a83c254ad2128",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=ea0b3836-af4d-49ae-a18c-f8f1c5b2f394&entity_type=vehicle_monthly_offer",
+   "model": "Opel Corsa Electric 100KW Elegance",
+   "months": 36,
+   "ps": 136,
+   "rangeKm": 357,
+   "rate": 231.88,
+   "reason": "Anzahlung 2495 EUR",
+   "source": "mivodo-marke-opel",
+   "status": "raus",
+   "uef": 1495.0
   },
   "d1d9714465c773e5": {
    "alarm": null,
@@ -1340,6 +2536,84 @@
    "status": "raus",
    "uef": null
   },
+  "d65d8b34288dd2d8": {
+   "alarm": null,
+   "down": null,
+   "eff": 255.66,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 255.66,
+     "rate": 231.49
+    }
+   ],
+   "id": "d65d8b34288dd2d8",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=12388359-e0ce-479b-8da2-6069e2f58f86&entity_type=vehicle_monthly_offer",
+   "model": "Renault Twingo Evolution 80 Urban Range",
+   "months": 60,
+   "ps": 82,
+   "rangeKm": 262,
+   "rate": 231.49,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-renault",
+   "status": "raus",
+   "uef": 1450.0
+  },
+  "d75126f1fa64b6c8": {
+   "alarm": null,
+   "down": null,
+   "eff": 229.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 229.0,
+     "rate": 229.0
+    }
+   ],
+   "id": "d75126f1fa64b6c8",
+   "km": 6000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=89ca1dd8-a8f2-4bf1-b7ee-f91b0ae876c7",
+   "model": "Micro Microlino mittlere Batterie",
+   "months": 36,
+   "ps": 18,
+   "rangeKm": null,
+   "rate": 229.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-abo-e-auto",
+   "status": "raus",
+   "uef": null
+  },
+  "db3296eb59aeb81c": {
+   "alarm": null,
+   "down": null,
+   "eff": 231.69,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 231.69,
+     "rate": 216.82
+    }
+   ],
+   "id": "db3296eb59aeb81c",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=b9f8fcfb-e628-446a-8f1a-f419ed2121ff&entity_type=vehicle_monthly_offer",
+   "model": "Citroën ë-C3 Elektromotor 113 Standard-Range PLUS",
+   "months": 60,
+   "ps": 113,
+   "rangeKm": 212,
+   "rate": 216.82,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-citroen",
+   "status": "raus",
+   "uef": 892.5
+  },
   "dc9e2b2eccc63055": {
    "alarm": null,
    "down": null,
@@ -1366,6 +2640,32 @@
    "status": "raus",
    "uef": null
   },
+  "de5a29784abbe718": {
+   "alarm": null,
+   "down": null,
+   "eff": 265.35,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 265.35,
+     "rate": 241.18
+    }
+   ],
+   "id": "de5a29784abbe718",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=5555a6b1-492a-45cc-b534-995c32b3fa10&entity_type=vehicle_monthly_offer",
+   "model": "Renault Twingo Techno 80 Urban Range",
+   "months": 60,
+   "ps": 82,
+   "rangeKm": 262,
+   "rate": 241.18,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-renault",
+   "status": "raus",
+   "uef": 1450.0
+  },
   "df338799c22dc734": {
    "alarm": null,
    "down": null,
@@ -1391,6 +2691,58 @@
    "source": "leasingmarkt-e-auto-gebraucht",
    "status": "anfragen",
    "uef": null
+  },
+  "df3dc14111110dd3": {
+   "alarm": null,
+   "down": null,
+   "eff": 197.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 197.0,
+     "rate": 197.0
+    }
+   ],
+   "id": "df3dc14111110dd3",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=58fe854c-b65f-47ab-976a-dd43ab7769a1",
+   "model": "Hyundai INSTER Select Effizienz-Paket",
+   "months": 24,
+   "ps": 97,
+   "rangeKm": null,
+   "rate": 197.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-hyundai",
+   "status": "raus",
+   "uef": null
+  },
+  "df427880cf8fa23f": {
+   "alarm": null,
+   "down": null,
+   "eff": 243.83,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 243.83,
+     "rate": 219.0
+    }
+   ],
+   "id": "df427880cf8fa23f",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.goleasy.de/inserate?dl=4c35b8cf-7580-4e3a-a05e-6023e78e306a",
+   "model": "Dacia Spring EXPRESSION ELECTRIC 70",
+   "months": 60,
+   "ps": 71,
+   "rangeKm": null,
+   "rate": 219.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": 1490.0
   },
   "e06feda1d668e51e": {
    "alarm": null,
@@ -1441,6 +2793,110 @@
    "rate": 179.0,
    "reason": "Reichweite/PS zu klein",
    "source": "goleasy-marke-dacia",
+   "status": "raus",
+   "uef": null
+  },
+  "e4c96d64a1120180": {
+   "alarm": null,
+   "down": null,
+   "eff": 230.29,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 230.29,
+     "rate": 230.29
+    }
+   ],
+   "id": "e4c96d64a1120180",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=500986bf-7dff-4bb4-b186-4a64e81dc210&entity_type=vehicle_monthly_offer",
+   "model": "Renault Megane E-Tech EV40 130 Equilibre",
+   "months": 60,
+   "ps": 130,
+   "rangeKm": null,
+   "rate": 230.29,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "mivodo-marke-renault",
+   "status": "anfragen",
+   "uef": 0.0
+  },
+  "e87927c7e8ebb7cc": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 254.52,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 254.52,
+     "rate": 236.0
+    }
+   ],
+   "id": "e87927c7e8ebb7cc",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8894959&conditionType=private&evaModelId=11534&financeProduct=leasing&conditionId=152557-10204-456357&term=54&deposit=1000&mileage=10000",
+   "model": "Hyundai IONIQ 3 Select",
+   "months": 54,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 236.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
+  "ea018724e2a1570b": {
+   "alarm": null,
+   "down": null,
+   "eff": null,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": null,
+     "rate": 230.77
+    }
+   ],
+   "id": "ea018724e2a1570b",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://redirect.mivodo.com/?entity_id=2db65940-e860-437a-a9d3-a5a00e6e6125&entity_type=vehicle_monthly_offer",
+   "model": "Citroën ë-C3 Aircross Elektromotor 113 Standard-Range PLUS",
+   "months": null,
+   "ps": 113,
+   "rangeKm": 307,
+   "rate": 230.77,
+   "reason": "unklar: anzahlung, laufzeit",
+   "source": "mivodo-marke-citroen",
+   "status": "offen",
+   "uef": 892.5
+  },
+  "ecd1728d60ecd870": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 259.67,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 259.67,
+     "rate": 243.0
+    }
+   ],
+   "id": "ecd1728d60ecd870",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/6d80231d6695df52494f56137edc64395156caac",
+   "model": "Dacia Spring",
+   "months": 60,
+   "ps": 48,
+   "rangeKm": null,
+   "rate": 243.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
    "status": "raus",
    "uef": null
   },
@@ -1600,6 +3056,84 @@
    "status": "raus",
    "uef": null
   },
+  "f93788260bbcf680": {
+   "alarm": null,
+   "down": 0.0,
+   "eff": 236.63,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 236.63,
+     "rate": 236.63
+    }
+   ],
+   "id": "f93788260bbcf680",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-37e024ffa3b874db92ee1b157158be06-p/?offer_months=60",
+   "model": "Dacia Spring Electric 70 Expression",
+   "months": 60,
+   "ps": 71,
+   "rangeKm": null,
+   "rate": 236.63,
+   "reason": "Reichweite/PS zu klein",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 0.0
+  },
+  "faf3490fb7f0f9e8": {
+   "alarm": null,
+   "down": 0.0,
+   "eff": 239.0,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 239.0,
+     "rate": 239.0
+    }
+   ],
+   "id": "faf3490fb7f0f9e8",
+   "km": 5000,
+   "lastSeen": "2026-12-13",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-grande-panda-e7e9f33c5ce9ce6ea13f527fdcb1861b-p/?offer_months=60",
+   "model": "Fiat Grande Panda La Prima 44kWh",
+   "months": 60,
+   "ps": 113,
+   "rangeKm": null,
+   "rate": 239.0,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "lkc-gebraucht",
+   "status": "anfragen",
+   "uef": 0.0
+  },
+  "fb389983a7d3e974": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 248.67,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 248.67,
+     "rate": 232.0
+    }
+   ],
+   "id": "fb389983a7d3e974",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8890920&conditionType=private&evaModelId=11538&financeProduct=leasing&conditionId=151103-10204-452372&term=60&deposit=1000&mileage=10000",
+   "model": "Kia EV2 Light",
+   "months": 60,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 232.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
   "fbaeb3590ed1eddc": {
    "alarm": null,
    "down": 1000,
@@ -1652,6 +3186,32 @@
    "status": "raus",
    "uef": null
   },
+  "fe7ce10f42978502": {
+   "alarm": null,
+   "down": 1000.0,
+   "eff": 254.67,
+   "firstSeen": "2026-12-13",
+   "history": [
+    {
+     "d": "2026-12-13",
+     "eff": 254.67,
+     "rate": 238.0
+    }
+   ],
+   "id": "fe7ce10f42978502",
+   "km": 10000,
+   "lastSeen": "2026-12-13",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8895195&conditionType=private&evaModelId=4845&financeProduct=leasing&conditionId=152663-10162-456543&term=60&deposit=1000&mileage=10000",
+   "model": "Dacia Spring Expression",
+   "months": 60,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 238.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
   "febd88e0a740ab43": {
    "alarm": null,
    "down": 0,
@@ -1691,6 +3251,19 @@
     "anfragen": 5,
     "offen": 1,
     "raus": 63
+   }
+  },
+  {
+   "d": "2026-12-13",
+   "fehler": null,
+   "geprueft": 60,
+   "kandidaten": 333,
+   "modell": "gemini-flash-latest",
+   "offen_rest": 206,
+   "status": {
+    "anfragen": 13,
+    "offen": 11,
+    "raus": 105
    }
   }
  ]
