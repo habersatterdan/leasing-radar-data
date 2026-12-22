@@ -248,7 +248,7 @@
    ],
    "id": "0308001e544305f3",
    "km": 10000,
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-22",
    "link": "https://www.goleasy.de/inserate?dl=be6be0e9-5ddd-42e8-962a-07f63b5d4fb3",
    "model": "Dacia Spring Essential",
    "months": 36,
@@ -257,8 +257,7 @@
    "rate": 189.0,
    "reason": "Reichweite/PS zu klein",
    "source": "goleasy-marke-dacia",
-   "status": "weg",
-   "status_vor_weg": "raus",
+   "status": "raus",
    "uef": null
   },
   "03147bda75ce31a2": {
@@ -575,6 +574,32 @@
    "source": "goleasy-marke-dacia",
    "status": "raus",
    "uef": null
+  },
+  "0a2f9ba5017a5d09": {
+   "eff": null,
+   "fin": {
+    "gesamt": 22810.98,
+    "preis": 20730.0,
+    "schlussrate": 18119.0,
+    "zins": 6.99
+   },
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 196.0
+    }
+   ],
+   "id": "0a2f9ba5017a5d09",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/3dddee7caf0ee5aaecb9574a6867d0da9974598b",
+   "model": "Dacia Spring",
+   "rate": 196.0,
+   "reason": "eff. Zins 6.99 %",
+   "source": "meinauto-elektro-finanzierung",
+   "status": "raus",
+   "typ": "finanzierung"
   },
   "0af9362dd82d2d16": {
    "alarm": null,
@@ -1025,7 +1050,13 @@
   "116a336a4f88d6ef": {
    "alarm": null,
    "down": 1000,
-   "eff": 243.56,
+   "eff": null,
+   "fin": {
+    "gesamt": 22580.95,
+    "preis": 20640.0,
+    "schlussrate": 18040.0,
+    "zins": 6.49
+   },
    "firstSeen": "2026-12-17",
    "history": [
     {
@@ -1036,17 +1067,18 @@
    ],
    "id": "116a336a4f88d6ef",
    "km": 10000,
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-22",
    "link": "https://www.meinauto.de/fahrzeugsuche/detail/c20167b83b6a3497e4680415ad41d5d75306a456",
-   "model": "Geely E2",
+   "model": "Finanzierung inkl. MwSt. Details",
    "months": 18,
    "ps": 82,
    "rangeKm": null,
    "rate": 188.0,
-   "reason": "Finanzierung",
+   "reason": "eff. Zins 6.49 %",
    "source": "meinauto-elektro-finanzierung",
-   "status": "weg",
+   "status": "raus",
    "status_vor_weg": "raus",
+   "typ": "finanzierung",
    "uef": null
   },
   "11fb6d925355f31d": {
@@ -1260,7 +1292,7 @@
    ],
    "id": "154576f182df2721",
    "km": 5000,
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=422fb32d-a07e-4ec3-84ad-99c6a0930d18&entity_type=vehicle_monthly_offer",
    "model": "Renault Megane E-Tech EV40 130 Equilibre",
    "months": 60,
@@ -1297,6 +1329,32 @@
    "source": "mivodo-marke-opel",
    "status": "raus",
    "uef": 1290.0
+  },
+  "164612a0132ab7fe": {
+   "eff": null,
+   "fin": {
+    "gesamt": 22810.98,
+    "preis": 20730.0,
+    "schlussrate": 18119.0,
+    "zins": 6.99
+   },
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 196.0
+    }
+   ],
+   "id": "164612a0132ab7fe",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/4438beb3a15cf1b05cccb21ada5c55e48823d06d",
+   "model": "Dacia Spring",
+   "rate": 196.0,
+   "reason": "eff. Zins 6.99 %",
+   "source": "meinauto-elektro-finanzierung",
+   "status": "raus",
+   "typ": "finanzierung"
   },
   "164c9f10eb109de4": {
    "alarm": null,
@@ -1665,7 +1723,7 @@
    ],
    "id": "1e1a3a60c4f88d2b",
    "km": 10000,
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-22",
    "link": "https://allane.de/de/liste/leapmotor-t03-487264?customerType=private",
    "model": "Leapmotor T03BEV 37kWh Design",
    "months": 30,
@@ -1674,8 +1732,7 @@
    "rate": 216.0,
    "reason": "Reichweite/PS zu klein",
    "source": "allane-elektro-privat",
-   "status": "weg",
-   "status_vor_weg": "raus",
+   "status": "raus",
    "uef": null
   },
   "1e57f61705f0c976": {
@@ -1807,6 +1864,32 @@
    "source": "mivodo-marke-fiat",
    "status": "offen",
    "uef": 990.0
+  },
+  "2370ec5433ec9c3f": {
+   "eff": null,
+   "fin": {
+    "gesamt": 21205.21,
+    "preis": 19490.0,
+    "schlussrate": 17035.0,
+    "zins": 5.99
+   },
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 167.0
+    }
+   ],
+   "id": "2370ec5433ec9c3f",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/25f233c1570f452dac1f94d06c7ff2ad8753b5a9",
+   "model": "Dacia Spring",
+   "rate": 167.0,
+   "reason": "eff. Zins 5.99 %",
+   "source": "meinauto-elektro-finanzierung",
+   "status": "raus",
+   "typ": "finanzierung"
   },
   "23f53aab2423ad72": {
    "alarm": null,
@@ -1953,7 +2036,7 @@
    ],
    "id": "2575a2771d80010f",
    "km": 5000,
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=f9e4da4b-c95e-4b63-8cef-860c6969ba2e&entity_type=vehicle_monthly_offer",
    "model": "Dacia Spring JOURNEY",
    "months": 60,
@@ -2411,6 +2494,32 @@
    "source": "mivodo-marke-opel",
    "status": "anfragen",
    "uef": 1290.0
+  },
+  "2c804b57af372b34": {
+   "eff": null,
+   "fin": {
+    "gesamt": 22810.98,
+    "preis": 20730.0,
+    "schlussrate": 18119.0,
+    "zins": 6.99
+   },
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 196.0
+    }
+   ],
+   "id": "2c804b57af372b34",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/bc3bd9f0007fb331a208b9c75ba68299aeff02db",
+   "model": "Dacia Spring",
+   "rate": 196.0,
+   "reason": "eff. Zins 6.99 %",
+   "source": "meinauto-elektro-finanzierung",
+   "status": "raus",
+   "typ": "finanzierung"
   },
   "2ca88e70f736d590": {
    "alarm": null,
@@ -2971,6 +3080,32 @@
    "status": "weg",
    "status_vor_weg": "raus",
    "uef": 1500.0
+  },
+  "341cd16543f7c639": {
+   "eff": null,
+   "fin": {
+    "gesamt": 22810.98,
+    "preis": 20730.0,
+    "schlussrate": 18119.0,
+    "zins": 6.99
+   },
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 196.0
+    }
+   ],
+   "id": "341cd16543f7c639",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/5bd513775c1a901537998a1ce8ae1df8fb4502e6",
+   "model": "Dacia Spring",
+   "rate": 196.0,
+   "reason": "eff. Zins 6.99 %",
+   "source": "meinauto-elektro-finanzierung",
+   "status": "raus",
+   "typ": "finanzierung"
   },
   "342ba68115e15601": {
    "alarm": null,
@@ -4045,7 +4180,7 @@
    ],
    "id": "453548f63af22f21",
    "km": 10000,
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-22",
    "link": "https://www.goleasy.de/inserate?dl=07e15ec4-4179-4bad-9913-49007858be59",
    "model": "Dacia Spring Extreme ELECTRIC 65",
    "months": 48,
@@ -4054,8 +4189,7 @@
    "rate": 199.0,
    "reason": "Reichweite/PS zu klein",
    "source": "goleasy-marke-dacia",
-   "status": "weg",
-   "status_vor_weg": "raus",
+   "status": "raus",
    "uef": null
   },
   "45aca207546ef228": {
@@ -4484,6 +4618,32 @@
    "source": "meinauto-elektro-privat",
    "status": "raus",
    "uef": null
+  },
+  "4cf96ec8bcec7dd6": {
+   "eff": null,
+   "fin": {
+    "gesamt": 22810.98,
+    "preis": 20730.0,
+    "schlussrate": 18119.0,
+    "zins": 6.99
+   },
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 196.0
+    }
+   ],
+   "id": "4cf96ec8bcec7dd6",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/ff1e5d29c5b50e3142e1ac4cbfff3cbd023c6caa",
+   "model": "Dacia Spring",
+   "rate": 196.0,
+   "reason": "eff. Zins 6.99 %",
+   "source": "meinauto-elektro-finanzierung",
+   "status": "raus",
+   "typ": "finanzierung"
   },
   "4d1dec237bc89d06": {
    "alarm": null,
@@ -5387,7 +5547,10 @@
    "uef": 0
   },
   "5be715db44215fca": {
-   "alarm": null,
+   "alarm": "unter 250",
+   "alarme": {
+    "unter 250": 225.0
+   },
    "down": 0.0,
    "eff": 225.0,
    "firstSeen": "2026-12-13",
@@ -5400,7 +5563,7 @@
    ],
    "id": "5be715db44215fca",
    "km": 5000,
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-22",
    "link": "http://www.leasingkostencheck.de/leasingangebot/renault-zoe-bde7f3686dad1329df3aa05913195512-p/?offer_months=60",
    "model": "Renault ZOE Paket Evolution 110",
    "months": 60,
@@ -5409,8 +5572,7 @@
    "rate": 225.0,
    "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
    "source": "lkc-ohne-anzahlung-privat",
-   "status": "weg",
-   "status_vor_weg": "anfragen",
+   "status": "anfragen",
    "uef": 0.0
   },
   "5c8f8bb840e5f888": {
@@ -5770,7 +5932,7 @@
    ],
    "id": "6824d79171b53f33",
    "km": 10000,
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=d4dc5b62-191d-4345-b6ed-6705397aac0d&entity_type=vehicle_monthly_offer",
    "model": "Dacia Spring Extreme 65",
    "months": 36,
@@ -6007,7 +6169,7 @@
    ],
    "id": "6ba34c8bbed5428c",
    "km": 10000,
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-22",
    "link": "https://www.meinauto.de/fahrzeugsuche/detail/982de6b9b70cb04c98d69f0cb7c941ca8a900d28",
    "model": "MG MG4",
    "months": 60,
@@ -6533,7 +6695,7 @@
    ],
    "id": "79a01839f37ac7e0",
    "km": 10000,
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-8b41a60074420f6f42833963b26e2f06-p/?offer_months=48",
    "model": "Dacia Spring Extreme ELECTRIC 65",
    "months": 48,
@@ -6883,7 +7045,7 @@
    ],
    "id": "7d79be7009cf3c03",
    "km": 5000,
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=d51af4a2-8a89-46c7-bd47-b10e11f0389a&entity_type=vehicle_monthly_offer",
    "model": "Dacia SPRING ESSENTIAL ELECTRIC 45",
    "months": 60,
@@ -6892,8 +7054,7 @@
    "rate": 179.0,
    "reason": "Reichweite/PS zu klein",
    "source": "mivodo-elektro",
-   "status": "weg",
-   "status_vor_weg": "raus",
+   "status": "raus",
    "uef": null
   },
   "7dbd5fc51f3492cb": {
@@ -8074,7 +8235,7 @@
    ],
    "id": "90ea657a51c0ef8b",
    "km": 10000,
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-22",
    "link": "https://allane.de/de/liste/citroen-e-c3-486701?customerType=private",
    "model": "Citroën ë-C3 Elektromotor 113 Standard-Range PLUS",
    "months": 30,
@@ -8256,7 +8417,7 @@
    ],
    "id": "934a3a670bff636d",
    "km": 10000,
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=b1860bba-cfa7-43d8-8d62-5eed5ff2b9de&entity_type=vehicle_monthly_offer",
    "model": "Volkswagen ID.4 Pure electric /NAVI/ACC/LED/CARPLAY/AMBIENT",
    "months": 48,
@@ -9158,6 +9319,32 @@
    "status": "raus",
    "uef": 1090.0
   },
+  "a7569bcd9eadadbb": {
+   "eff": null,
+   "fin": {
+    "gesamt": 22810.98,
+    "preis": 20730.0,
+    "schlussrate": 18119.0,
+    "zins": 6.99
+   },
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 196.0
+    }
+   ],
+   "id": "a7569bcd9eadadbb",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/3a92f5a16a015e225add7f15a7b3702ec3ad84c9",
+   "model": "Dacia Spring",
+   "rate": 196.0,
+   "reason": "eff. Zins 6.99 %",
+   "source": "meinauto-elektro-finanzierung",
+   "status": "raus",
+   "typ": "finanzierung"
+  },
   "a82ca302cd501aa2": {
    "alarm": null,
    "down": null,
@@ -9172,7 +9359,7 @@
    ],
    "id": "a82ca302cd501aa2",
    "km": 10000,
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-22",
    "link": "https://www.goleasy.de/inserate?dl=8203f499-fb15-4704-99e0-37aa9488aab3",
    "model": "Dacia Spring Essential 45",
    "months": 36,
@@ -9181,8 +9368,7 @@
    "rate": 209.0,
    "reason": "Reichweite/PS zu klein",
    "source": "goleasy-marke-dacia",
-   "status": "weg",
-   "status_vor_weg": "raus",
+   "status": "raus",
    "uef": null
   },
   "a933ab8bb8a3eb1c": {
@@ -9225,7 +9411,7 @@
    ],
    "id": "a9c16f6fc4facfe8",
    "km": 10000,
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-22",
    "link": "https://www.goleasy.de/inserate?dl=33785b5a-9e99-4355-b099-1451d78fe989",
    "model": "Citroën e-C3",
    "months": 24,
@@ -9234,8 +9420,7 @@
    "rate": 204.0,
    "reason": "unklar: anzahlung, reichweite, ps",
    "source": "goleasy-marke-citroen",
-   "status": "weg",
-   "status_vor_weg": "offen",
+   "status": "offen",
    "uef": null
   },
   "aa2f5f09c28c793a": {
@@ -9498,6 +9683,32 @@
    "status": "raus",
    "uef": 1490.0
   },
+  "af030e241da95d46": {
+   "eff": null,
+   "fin": {
+    "gesamt": 22810.98,
+    "preis": 20730.0,
+    "schlussrate": 18119.0,
+    "zins": 6.99
+   },
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 196.0
+    }
+   ],
+   "id": "af030e241da95d46",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/68301582906936fd79e93d80c14aa49096802f0e",
+   "model": "Dacia Spring",
+   "rate": 196.0,
+   "reason": "eff. Zins 6.99 %",
+   "source": "meinauto-elektro-finanzierung",
+   "status": "raus",
+   "typ": "finanzierung"
+  },
   "af4f26c38648c1a1": {
    "alarm": null,
    "down": null,
@@ -9564,7 +9775,7 @@
    ],
    "id": "b0f161c954f976dd",
    "km": 10000,
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-22",
    "link": "https://www.goleasy.de/inserate?dl=72b37fc6-a4ed-4f54-804b-3f5cbd0d1470",
    "model": "Dacia Spring Essential",
    "months": 36,
@@ -9573,8 +9784,7 @@
    "rate": 209.0,
    "reason": "Reichweite/PS zu klein",
    "source": "goleasy-marke-dacia",
-   "status": "weg",
-   "status_vor_weg": "raus",
+   "status": "raus",
    "uef": null
   },
   "b1ba2c7a1b0b385e": {
@@ -9764,7 +9974,13 @@
   "b684081aa62870cb": {
    "alarm": null,
    "down": 1000,
-   "eff": 222.56,
+   "eff": null,
+   "fin": {
+    "gesamt": 21205.21,
+    "preis": 19490.0,
+    "schlussrate": 17035.0,
+    "zins": 5.99
+   },
    "firstSeen": "2026-12-14",
    "history": [
     {
@@ -9775,16 +9991,17 @@
    ],
    "id": "b684081aa62870cb",
    "km": 10000,
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-22",
    "link": "https://www.meinauto.de/fahrzeugsuche/detail/4f29f7c97744dbd23d8cf7e49f8749ec2db3967a",
-   "model": "Dacia Spring Elektro",
+   "model": "Dacia Spring",
    "months": 18,
    "ps": 102,
    "rangeKm": null,
    "rate": 167.0,
-   "reason": "Finanzierung",
+   "reason": "eff. Zins 5.99 %",
    "source": "meinauto-elektro-finanzierung",
    "status": "raus",
+   "typ": "finanzierung",
    "uef": null
   },
   "b78fc3eb37059201": {
@@ -10308,7 +10525,7 @@
    ],
    "id": "bfab511c7bb3e71a",
    "km": 10000,
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-22",
    "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-e-up-move-61kw-rearviewledklimapdc-1bedf1f8810726bc534710349fceaeef-p/?offer_months=48",
    "model": "Volkswagen e-up! move",
    "months": 48,
@@ -10412,7 +10629,7 @@
    ],
    "id": "c2a7d48d694d36c4",
    "km": 10000,
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=44b077e5-9334-40aa-95e3-e5151dc723fa&entity_type=vehicle_monthly_offer",
    "model": "Dacia Spring Extreme ELECTRIC 65",
    "months": 48,
@@ -10795,7 +11012,7 @@
    ],
    "id": "c87c712d44a231c1",
    "km": 5000,
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=d72ec0f1-f678-4ed3-a00f-380edebc93c7&entity_type=vehicle_monthly_offer",
    "model": "MINI Cooper SE",
    "months": 48,
@@ -10804,8 +11021,7 @@
    "rate": 277.66,
    "reason": "Reichweite/PS zu klein",
    "source": "mivodo-marke-mini",
-   "status": "weg",
-   "status_vor_weg": "raus",
+   "status": "raus",
    "uef": null
   },
   "c94ff1ecec38a6f2": {
@@ -10927,7 +11143,7 @@
    ],
    "id": "ca05971613c93d85",
    "km": 10000,
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-22",
    "link": "https://www.meinauto.de/fahrzeugsuche/detail/d28981237687a961e8f79bfe9b2fc653f06db7a5",
    "model": "Dacia Spring Elektro",
    "months": 60,
@@ -10936,8 +11152,7 @@
    "rate": 258.0,
    "reason": "Foerderung eingerechnet",
    "source": "meinauto-elektro-privat",
-   "status": "weg",
-   "status_vor_weg": "raus",
+   "status": "raus",
    "uef": null
   },
   "ca1c336bd98060a4": {
@@ -10968,7 +11183,10 @@
    "uef": 0.0
   },
   "cb492a5b567b49cb": {
-   "alarm": null,
+   "alarm": "unter 250",
+   "alarme": {
+    "unter 250": 225.0
+   },
    "down": null,
    "eff": 225.0,
    "firstSeen": "2026-12-13",
@@ -10981,7 +11199,7 @@
    ],
    "id": "cb492a5b567b49cb",
    "km": 5000,
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=289753e6-4cee-456c-b0c6-0256648f4166&entity_type=vehicle_monthly_offer",
    "model": "Renault ZOE Paket Evolution 110",
    "months": 60,
@@ -10990,8 +11208,7 @@
    "rate": 225.0,
    "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
    "source": "mivodo-marke-renault",
-   "status": "weg",
-   "status_vor_weg": "anfragen",
+   "status": "anfragen",
    "uef": null
   },
   "cb76535e0995657e": {
@@ -11261,7 +11478,13 @@
   "d0828b2f21dec7e5": {
    "alarm": null,
    "down": 1000,
-   "eff": 243.56,
+   "eff": null,
+   "fin": {
+    "gesamt": 22580.95,
+    "preis": 20640.0,
+    "schlussrate": 18040.0,
+    "zins": 6.49
+   },
    "firstSeen": "2026-12-18",
    "history": [
     {
@@ -11272,16 +11495,17 @@
    ],
    "id": "d0828b2f21dec7e5",
    "km": 10000,
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-22",
    "link": "https://www.meinauto.de/fahrzeugsuche/detail/e3b443d45d1ac2881ec350dcee1b5adc6f20ca89",
-   "model": "Geely E2 Elektro",
+   "model": "Finanzierung inkl. MwSt. Details",
    "months": 18,
    "ps": 82,
    "rangeKm": null,
    "rate": 188.0,
-   "reason": "Finanzierung",
+   "reason": "eff. Zins 6.49 %",
    "source": "meinauto-elektro-finanzierung",
    "status": "raus",
+   "typ": "finanzierung",
    "uef": null
   },
   "d0cbb5b9809ad0f3": {
@@ -11325,7 +11549,7 @@
    ],
    "id": "d1d9714465c773e5",
    "km": 10000,
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-22",
    "link": "https://www.goleasy.de/inserate?dl=fbae95c7-b86b-46a2-b13b-e77a71712ffc",
    "model": "Dacia Spring Extreme Electric 65",
    "months": 48,
@@ -11334,8 +11558,7 @@
    "rate": 199.0,
    "reason": "Reichweite/PS zu klein",
    "source": "goleasy-marke-dacia",
-   "status": "weg",
-   "status_vor_weg": "raus",
+   "status": "raus",
    "uef": null
   },
   "d260c8f83edaf57e": {
@@ -12107,6 +12330,32 @@
    "status_vor_weg": "raus",
    "uef": 1490.0
   },
+  "e056651116073abf": {
+   "eff": null,
+   "fin": {
+    "gesamt": 22580.95,
+    "preis": 20640.0,
+    "schlussrate": 18040.0,
+    "zins": 6.49
+   },
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 188.0
+    }
+   ],
+   "id": "e056651116073abf",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/ab12e1416ccc2d2e22951484f3cccf02ae6207a1",
+   "model": "Finanzierung inkl. MwSt. Details",
+   "rate": 188.0,
+   "reason": "eff. Zins 6.49 %",
+   "source": "meinauto-elektro-finanzierung",
+   "status": "raus",
+   "typ": "finanzierung"
+  },
   "e05faf413089c145": {
    "alarm": null,
    "down": null,
@@ -12214,7 +12463,13 @@
   "e12257557d60f86a": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 243.56,
+   "eff": null,
+   "fin": {
+    "gesamt": 22580.95,
+    "preis": 20640.0,
+    "schlussrate": 18040.0,
+    "zins": 6.49
+   },
    "firstSeen": "2026-12-20",
    "history": [
     {
@@ -12225,16 +12480,17 @@
    ],
    "id": "e12257557d60f86a",
    "km": 10000,
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "link": "https://www.meinauto.de/fahrzeugsuche/detail/5fe6ed20e4d38dd9d7f5ceefa9973bfe5e77f000",
-   "model": "Geely E2",
+   "model": "Finanzierung inkl. MwSt. Details",
    "months": 18,
    "ps": 82,
    "rangeKm": null,
    "rate": 188.0,
-   "reason": "Finanzierung",
+   "reason": "eff. Zins 6.49 %",
    "source": "meinauto-elektro-finanzierung",
    "status": "raus",
+   "typ": "finanzierung",
    "uef": null
   },
   "e30db30188ca45cc": {
@@ -12657,7 +12913,7 @@
    ],
    "id": "eaf285c69724a245",
    "km": 10000,
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "link": "https://allane.de/de/liste/leapmotor-t03-487295?customerType=private",
    "model": "Leapmotor T03 BEV 37kWh Design",
    "months": 30,
@@ -12694,6 +12950,32 @@
    "source": "goleasy-marke-mini",
    "status": "raus",
    "uef": null
+  },
+  "ec0026c8768f2364": {
+   "eff": null,
+   "fin": {
+    "gesamt": 22810.98,
+    "preis": 20730.0,
+    "schlussrate": 18119.0,
+    "zins": 6.99
+   },
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 196.0
+    }
+   ],
+   "id": "ec0026c8768f2364",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/492ed65b4404c5fde782ab6d35babe1f7c355ddf",
+   "model": "Dacia Spring",
+   "rate": 196.0,
+   "reason": "eff. Zins 6.99 %",
+   "source": "meinauto-elektro-finanzierung",
+   "status": "raus",
+   "typ": "finanzierung"
   },
   "ec70a2ecf5e9a381": {
    "alarm": null,
@@ -13226,7 +13508,13 @@
   "f68bd1c42f40ff5f": {
    "alarm": null,
    "down": 1000,
-   "eff": 235.56,
+   "eff": null,
+   "fin": {
+    "gesamt": 21873.8,
+    "preis": 19990.0,
+    "schlussrate": 17472.0,
+    "zins": 6.49
+   },
    "firstSeen": "2026-12-17",
    "history": [
     {
@@ -13237,16 +13525,17 @@
    ],
    "id": "f68bd1c42f40ff5f",
    "km": 10000,
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-22",
    "link": "https://www.meinauto.de/fahrzeugsuche/detail/c966fc71c6836534a9fcf2cd97908ef0a949098b",
-   "model": "Geely E2",
+   "model": "Finanzierung inkl. MwSt. Details",
    "months": 18,
    "ps": 82,
    "rangeKm": null,
    "rate": 180.0,
-   "reason": "Finanzierung",
+   "reason": "eff. Zins 6.49 %",
    "source": "meinauto-elektro-finanzierung",
    "status": "raus",
+   "typ": "finanzierung",
    "uef": null
   },
   "f7dbb3bd009ebc09": {
@@ -13445,7 +13734,7 @@
    ],
    "id": "fab2209be4ab726d",
    "km": 10000,
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=e0be0c54-7cdf-4b46-a823-e0b07c2d6704&entity_type=vehicle_monthly_offer",
    "model": "Dacia Spring Electric 45 Essential",
    "months": 48,
@@ -13893,6 +14182,82 @@
    "reason": "Anzahlung 3000 EUR",
    "source": "hersteller-cupra",
    "status": "raus"
+  },
+  "hersteller-fiat:fiat-500": {
+   "eff": null,
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 149.0
+    }
+   ],
+   "id": "hersteller-fiat:fiat-500",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.fiat.de/aktuelle-angebote",
+   "model": "Fiat 500",
+   "rate": 149.0,
+   "reason": "unklar: km, anzahlung, laufzeit, reichweite, ps, privat",
+   "source": "hersteller-fiat",
+   "status": "offen"
+  },
+  "hersteller-fiat:fiat-600": {
+   "eff": null,
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 199.0
+    }
+   ],
+   "id": "hersteller-fiat:fiat-600",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.fiat.de/aktuelle-angebote",
+   "model": "Fiat 600",
+   "rate": 199.0,
+   "reason": "unklar: km, anzahlung, laufzeit, reichweite, ps, privat",
+   "source": "hersteller-fiat",
+   "status": "offen"
+  },
+  "hersteller-fiat:fiat-grande-panda": {
+   "eff": null,
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 149.0
+    }
+   ],
+   "id": "hersteller-fiat:fiat-grande-panda",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.fiat.de/aktuelle-angebote",
+   "model": "Fiat Grande Panda",
+   "rate": 149.0,
+   "reason": "unklar: km, anzahlung, laufzeit, reichweite, ps, privat",
+   "source": "hersteller-fiat",
+   "status": "offen"
+  },
+  "hersteller-fiat:fiat-qubo-l": {
+   "eff": null,
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": null,
+     "rate": 199.0
+    }
+   ],
+   "id": "hersteller-fiat:fiat-qubo-l",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.fiat.de/aktuelle-angebote",
+   "model": "Fiat Qubo L",
+   "rate": 199.0,
+   "reason": "unklar: km, anzahlung, laufzeit, reichweite, ps, privat",
+   "source": "hersteller-fiat",
+   "status": "offen"
   },
   "hersteller-hyundai:hyundai-inster-select": {
    "eff": 272.33,
@@ -14704,6 +15069,21 @@
     "raus": 355,
     "weg": 127
    }
+  },
+  {
+   "d": "2026-12-22",
+   "fehler": "Gemini fehlgeschlagen: gemini-flash-latest: HTTP Error 429: Too Many Requests | gemini-flash-lite-latest: HTTP Error 503: Service Unavailable",
+   "geprueft": 53,
+   "kandidaten": 327,
+   "modell": null,
+   "offen_rest": 0,
+   "status": {
+    "anfragen": 26,
+    "offen": 61,
+    "passt": 3,
+    "raus": 375,
+    "weg": 114
+   }
   }
  ],
  "seiten": {
@@ -14770,8 +15150,69 @@
    "hash": "e552587faf4e6eba242bca88e41bf5d5d148d450"
   },
   "hersteller-fiat": {
-   "angebote": [],
-   "hash": "37fb1357f0676a58cc01e1a01be26808ec5ab10f"
+   "angebote": [
+    {
+     "anzahlung_eur": null,
+     "bev": true,
+     "einmalkosten_eur": null,
+     "finanzierung": false,
+     "foerderung_eingerechnet": null,
+     "id": "hersteller-fiat",
+     "km_jahr": null,
+     "laufzeit_monate": null,
+     "privat": null,
+     "ps": null,
+     "rate": 149.0,
+     "reichweite_km": null,
+     "variante": "Fiat Grande Panda"
+    },
+    {
+     "anzahlung_eur": null,
+     "bev": true,
+     "einmalkosten_eur": null,
+     "finanzierung": false,
+     "foerderung_eingerechnet": null,
+     "id": "hersteller-fiat",
+     "km_jahr": null,
+     "laufzeit_monate": null,
+     "privat": null,
+     "ps": null,
+     "rate": 149.0,
+     "reichweite_km": null,
+     "variante": "Fiat 500"
+    },
+    {
+     "anzahlung_eur": null,
+     "bev": true,
+     "einmalkosten_eur": null,
+     "finanzierung": false,
+     "foerderung_eingerechnet": null,
+     "id": "hersteller-fiat",
+     "km_jahr": null,
+     "laufzeit_monate": null,
+     "privat": null,
+     "ps": null,
+     "rate": 199.0,
+     "reichweite_km": null,
+     "variante": "Fiat 600"
+    },
+    {
+     "anzahlung_eur": null,
+     "bev": true,
+     "einmalkosten_eur": null,
+     "finanzierung": false,
+     "foerderung_eingerechnet": null,
+     "id": "hersteller-fiat",
+     "km_jahr": null,
+     "laufzeit_monate": null,
+     "privat": null,
+     "ps": null,
+     "rate": 199.0,
+     "reichweite_km": null,
+     "variante": "Fiat Qubo L"
+    }
+   ],
+   "hash": "677580eb0df7f48206347bd12f443d6a6c1d2da3"
   },
   "hersteller-hyundai": {
    "angebote": [
