@@ -12,8 +12,9 @@
   "006620277009ec1f": {
    "alarm": null,
    "down": 0,
-   "eff": 227.0,
+   "eff": 288.0,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -39,8 +40,9 @@
   "0069e3604e0034b4": {
    "alarm": null,
    "down": 0.0,
-   "eff": 216.0,
+   "eff": 277.0,
    "firstSeen": "2026-12-21",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-21",
@@ -116,8 +118,9 @@
   "01a2c6c8d268125e": {
    "alarm": null,
    "down": 1000,
-   "eff": 280.83,
+   "eff": 301.67,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -167,8 +170,9 @@
    "uef": 0
   },
   "02528ff4ed07c4e2": {
-   "eff": null,
+   "eff": 90.84,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [],
    "id": "02528ff4ed07c4e2",
    "lastSeen": "2026-12-22",
@@ -182,8 +186,9 @@
   "02e7c3314ee5fc74": {
    "alarm": null,
    "down": 1000,
-   "eff": 329.56,
+   "eff": 385.11,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -211,34 +216,41 @@
     "unter 250": 248.49
    },
    "down": null,
-   "eff": 248.49,
+   "eff": 259.09,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
      "eff": 248.49,
      "rate": 248.49
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 259.09,
+     "rate": 242.42
     }
    ],
    "id": "02ff86e5de408cea",
    "km": 5000,
    "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=0b22e0b3-a3e9-4b0f-8d8a-2c370112a720&entity_type=vehicle_monthly_offer",
-   "model": "Renault Megane E-Tech EV40 130 Equilibre Boost Charge",
+   "model": "Renault Megane E-Tech EV40 Equilibre Boost Charge",
    "months": 60,
    "ps": 130,
    "rangeKm": null,
-   "rate": 248.49,
+   "rate": 242.42,
    "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
    "source": "mivodo-marke-renault",
    "status": "anfragen",
-   "uef": 0
+   "uef": null
   },
   "0308001e544305f3": {
    "alarm": null,
    "down": null,
-   "eff": 189.0,
+   "eff": 216.78,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -341,8 +353,9 @@
   "03a68b4230ae1b75": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 206.78,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -367,8 +380,9 @@
   "03c6deec6f748d9a": {
    "alarm": null,
    "down": 1000,
-   "eff": 314.67,
+   "eff": 331.33,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -393,8 +407,9 @@
   "04e524c762651831": {
    "alarm": null,
    "down": null,
-   "eff": 139.0,
+   "eff": 166.78,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -417,11 +432,40 @@
    "status_vor_weg": "raus",
    "uef": null
   },
+  "04f004e0a21092b1": {
+   "alarm": null,
+   "alarme": null,
+   "down": 1000.0,
+   "eff": 329.33,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 329.33,
+     "rate": 296.0
+    }
+   ],
+   "id": "04f004e0a21092b1",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/ba3e668b09f61b3ca0a69598d96dd1ce2a4dd5a1",
+   "model": "Renault Twingo Elektro",
+   "months": 60,
+   "ps": 82,
+   "rangeKm": null,
+   "rate": 296.0,
+   "reason": "Foerderung eingerechnet",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
   "05ef2d09d885e78d": {
    "alarm": null,
    "down": 1000,
-   "eff": 222.56,
+   "eff": 278.11,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -473,8 +517,9 @@
   "07362416ddb4bc54": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 206.78,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -525,8 +570,9 @@
   "08d4600f6816f107": {
    "alarm": null,
    "down": 0,
-   "eff": 222.0,
+   "eff": 283.0,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -552,8 +598,9 @@
   "08eec60c36aded6f": {
    "alarm": null,
    "down": null,
-   "eff": 149.0,
+   "eff": 169.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -604,8 +651,9 @@
   "0af9362dd82d2d16": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 228.52,
+   "eff": 247.04,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -656,8 +704,9 @@
   "0b997c61247c5508": {
    "alarm": null,
    "down": null,
-   "eff": 199.0,
+   "eff": 219.83,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -760,8 +809,9 @@
   "0ce9fba3e2e14e07": {
    "alarm": null,
    "down": null,
-   "eff": 149.0,
+   "eff": 169.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -813,8 +863,9 @@
   "0ddb64ec1958e2c7": {
    "alarm": null,
    "down": null,
-   "eff": 288.0,
+   "eff": 308.83,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -840,8 +891,9 @@
   "0e2264a8cd192fa8": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 249.67,
+   "eff": 266.33,
    "firstSeen": "2026-12-21",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-21",
@@ -866,8 +918,9 @@
   "0f9f45e6f0743a1f": {
    "alarm": null,
    "down": 1000,
-   "eff": 244.67,
+   "eff": 261.33,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -877,7 +930,7 @@
    ],
    "id": "0f9f45e6f0743a1f",
    "km": 10000,
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-22",
    "link": "https://www.meinauto.de/fahrzeugsuche/detail/9e862bf49172abfc5906c976c846e09901603948",
    "model": "Geely E2",
    "months": 60,
@@ -886,8 +939,7 @@
    "rate": 228.0,
    "reason": "Foerderung eingerechnet",
    "source": "meinauto-elektro-privat",
-   "status": "weg",
-   "status_vor_weg": "raus",
+   "status": "raus",
    "uef": null
   },
   "0ff38996c186d8cc": {
@@ -1081,9 +1133,38 @@
    "typ": "finanzierung",
    "uef": null
   },
+  "11a9336bb484aa97": {
+   "alarm": null,
+   "alarme": null,
+   "down": 0,
+   "eff": 273.0,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 273.0,
+     "rate": 212.0
+    }
+   ],
+   "id": "11a9336bb484aa97",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://allane.de/de/liste/leapmotor-t03-487285?customerType=private",
+   "model": "Leapmotor T03 BEV Design",
+   "months": 30,
+   "ps": 95,
+   "rangeKm": null,
+   "rate": 212.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "allane-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
   "11fb6d925355f31d": {
-   "eff": null,
+   "eff": 112.33,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [],
    "id": "11fb6d925355f31d",
    "lastSeen": "2026-12-22",
@@ -1097,8 +1178,9 @@
   "12714895ee4daed7": {
    "alarm": null,
    "down": 0.0,
-   "eff": 227.0,
+   "eff": 288.0,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -1176,8 +1258,9 @@
   "12ad598dfad69e8e": {
    "alarm": null,
    "down": null,
-   "eff": 248.71,
+   "eff": 276.49,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -1202,8 +1285,9 @@
   "13c9727f903ce9bc": {
    "alarm": null,
    "down": null,
-   "eff": 209.0,
+   "eff": 236.78,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -1435,8 +1519,9 @@
    "uef": 0
   },
   "1806a7813b0a9c85": {
-   "eff": null,
+   "eff": 100.21,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [],
    "id": "1806a7813b0a9c85",
    "lastSeen": "2026-12-22",
@@ -1504,8 +1589,9 @@
   "19ad44951b602392": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 282.67,
+   "eff": 299.33,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -1530,8 +1616,9 @@
   "19e93b47a8149fda": {
    "alarm": null,
    "down": null,
-   "eff": 199.0,
+   "eff": 215.67,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -1608,8 +1695,9 @@
   "1cc67744742401a8": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 296.33,
+   "eff": 379.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -1634,8 +1722,9 @@
   "1cd6806df7927693": {
    "alarm": null,
    "down": 1000,
-   "eff": 328.56,
+   "eff": 384.11,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -1660,8 +1749,9 @@
   "1cebabc5e8fce500": {
    "alarm": null,
    "down": 1000,
-   "eff": 172.52,
+   "eff": 191.04,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -1712,8 +1802,9 @@
   "1e1a3a60c4f88d2b": {
    "alarm": null,
    "down": 0.0,
-   "eff": 216.0,
+   "eff": 277.0,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -1764,8 +1855,9 @@
   "1e8ff959712eb62c": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 287.67,
+   "eff": 304.33,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -1787,11 +1879,40 @@
    "status": "raus",
    "uef": null
   },
+  "1ec6cb73c634ae61": {
+   "alarm": null,
+   "alarme": null,
+   "down": 0,
+   "eff": 309.31,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 309.31,
+     "rate": 299.0
+    }
+   ],
+   "id": "1ec6cb73c634ae61",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/skoda-enyaq-iv-50-loft-klima-pdc-kamera-led-navi-f26935adfb117564ba32f7a0322d0538-p/?offer_months=48",
+   "model": "Skoda Enyaq iV 50 Loft",
+   "months": 48,
+   "ps": 148,
+   "rangeKm": null,
+   "rate": 299.0,
+   "reason": "zu teuer (eff 309.31)",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 495.0
+  },
   "2074b84984f2778b": {
    "alarm": null,
    "down": null,
-   "eff": 295.0,
+   "eff": 315.83,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -1920,8 +2041,9 @@
   "248d1df1718381ac": {
    "alarm": null,
    "down": 1000,
-   "eff": 249.67,
+   "eff": 266.33,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -1947,8 +2069,9 @@
   "24bacef3a24fe690": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 287.67,
+   "eff": 304.33,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -1973,8 +2096,9 @@
   "24d3ac2d83e0d849": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 252.67,
+   "eff": 269.33,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -1999,8 +2123,9 @@
   "253709a18bb37c1c": {
    "alarm": null,
    "down": null,
-   "eff": 292.0,
+   "eff": 312.83,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -2103,8 +2228,9 @@
   "26b98b92af4a5b3a": {
    "alarm": null,
    "down": null,
-   "eff": 289.0,
+   "eff": 309.83,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -2130,8 +2256,9 @@
   "26bc8fdf893f34ef": {
    "alarm": null,
    "down": null,
-   "eff": 289.99,
+   "eff": 310.82,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -2182,8 +2309,9 @@
   "26feb3f6245bc169": {
    "alarm": null,
    "down": null,
-   "eff": 169.0,
+   "eff": 189.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -2209,8 +2337,9 @@
   "27425c360cd3c7ad": {
    "alarm": null,
    "down": null,
-   "eff": 298.0,
+   "eff": 318.83,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -2235,8 +2364,9 @@
   "2834b3519a93600a": {
    "alarm": null,
    "down": 1000,
-   "eff": 310.67,
+   "eff": 327.33,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -2261,8 +2391,9 @@
   "2865383475c9aa3d": {
    "alarm": null,
    "down": null,
-   "eff": 159.0,
+   "eff": 179.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -2288,8 +2419,9 @@
   "287cbd68f1d77bec": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 249.67,
+   "eff": 266.33,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -2315,8 +2447,9 @@
   "295ab8abf31695c1": {
    "alarm": null,
    "down": 1000,
-   "eff": 290.67,
+   "eff": 307.33,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -2340,33 +2473,41 @@
   },
   "2a07cf448b87cb7e": {
    "alarm": null,
+   "alarme": null,
    "down": 0,
-   "eff": 316.13,
+   "eff": 323.0,
    "firstSeen": "2026-12-16",
+   "geschaetzt": false,
    "history": [
     {
      "d": "2026-12-16",
      "eff": 316.13,
      "rate": 280.3
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 323.0,
+     "rate": 287.17
     }
    ],
    "id": "2a07cf448b87cb7e",
    "km": 5000,
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-inster-49-kwh-navi-pdc-acc-kam-klimaauto-carplay-leasing-privat-16421b55a8b1728b64e6c214b2f3ca73-p/?offer_months=36",
-   "model": "Hyundai Inster",
+   "model": "Hyundai Inster 49 kWh",
    "months": 36,
    "ps": 115,
    "rangeKm": null,
-   "rate": 280.3,
-   "reason": "zu teuer (eff 316.13)",
+   "rate": 287.17,
+   "reason": "zu teuer (eff 323.0)",
    "source": "lkc-ohne-anzahlung-privat",
    "status": "raus",
-   "uef": 1290
+   "uef": 1290.0
   },
   "2aea0db395c60be3": {
-   "eff": null,
+   "eff": 90.84,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [],
    "id": "2aea0db395c60be3",
    "lastSeen": "2026-12-22",
@@ -2378,8 +2519,9 @@
    "status": "raus"
   },
   "2bc3f877fb12bc2f": {
-   "eff": null,
+   "eff": 112.33,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [],
    "id": "2bc3f877fb12bc2f",
    "lastSeen": "2026-12-22",
@@ -2419,14 +2561,21 @@
   },
   "2c2088ae122aacd4": {
    "alarm": null,
+   "alarme": null,
    "down": null,
-   "eff": 268.0,
+   "eff": 286.83,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
      "eff": 268.0,
      "rate": 268.0
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 286.83,
+     "rate": 266.0
     }
    ],
    "id": "2c2088ae122aacd4",
@@ -2437,7 +2586,7 @@
    "months": 48,
    "ps": 184,
    "rangeKm": 300,
-   "rate": 268.0,
+   "rate": 266.0,
    "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
    "source": "mivodo-marke-mini",
    "status": "raus",
@@ -2446,8 +2595,9 @@
   "2c2135683d7ea8ad": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 206.78,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -2471,29 +2621,64 @@
   },
   "2c736582bbea5b48": {
    "alarm": null,
+   "alarme": null,
    "down": null,
-   "eff": 271.22,
+   "eff": 270.01,
    "firstSeen": "2026-12-14",
+   "geschaetzt": false,
    "history": [
     {
      "d": "2026-12-14",
      "eff": 271.22,
      "rate": 249.72
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 270.01,
+     "rate": 248.51
     }
    ],
    "id": "2c736582bbea5b48",
    "km": 5000,
    "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=320dccec-a7a4-49fd-8276-9dc264c3d030&entity_type=vehicle_monthly_offer",
-   "model": "Opel Frontera 44 kWh",
+   "model": "Opel Frontera",
    "months": 60,
    "ps": 112,
    "rangeKm": 308,
-   "rate": 249.72,
+   "rate": 248.51,
    "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
    "source": "mivodo-marke-opel",
    "status": "anfragen",
    "uef": 1290.0
+  },
+  "2c7a665e8449ac22": {
+   "alarm": null,
+   "alarme": null,
+   "down": 1000.0,
+   "eff": 330.33,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 330.33,
+     "rate": 297.0
+    }
+   ],
+   "id": "2c7a665e8449ac22",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/e4a9495e0001a98da8cd95c511ab857cd5e67bf2",
+   "model": "Renault Twingo Elektro",
+   "months": 60,
+   "ps": 82,
+   "rangeKm": null,
+   "rate": 297.0,
+   "reason": "Foerderung eingerechnet",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
   },
   "2c804b57af372b34": {
    "eff": null,
@@ -2600,6 +2785,34 @@
    "status": "raus",
    "uef": 1490.0
   },
+  "2dce7da688865c69": {
+   "alarm": null,
+   "alarme": null,
+   "down": 1000,
+   "eff": 300.33,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 300.33,
+     "rate": 267.0
+    }
+   ],
+   "id": "2dce7da688865c69",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/69693667c94a19f826cd96cc6867ec1eb706d448",
+   "model": "MG MG4 Elektro",
+   "months": 60,
+   "ps": 160,
+   "rangeKm": null,
+   "rate": 267.0,
+   "reason": "Foerderung eingerechnet",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
   "2e2e2c45433e0a6b": {
    "alarm": null,
    "down": null,
@@ -2683,8 +2896,9 @@
   "2ef1e9a1ba0fa117": {
    "alarm": null,
    "down": null,
-   "eff": 287.0,
+   "eff": 307.83,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -2762,8 +2976,9 @@
   "2f73af32dc0dbceb": {
    "alarm": null,
    "down": 1000,
-   "eff": 267.67,
+   "eff": 284.33,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -2815,8 +3030,9 @@
   "308ed0494e5d0e92": {
    "alarm": null,
    "down": null,
-   "eff": 169.0,
+   "eff": 189.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -2842,8 +3058,9 @@
   "30cf8f16a4261fc1": {
    "alarm": null,
    "down": 2000.0,
-   "eff": 485.62,
+   "eff": 610.62,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -2866,11 +3083,40 @@
    "status_vor_weg": "raus",
    "uef": null
   },
+  "30ec45abd49ddda6": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 299.62,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 299.62,
+     "rate": 279.0
+    }
+   ],
+   "id": "30ec45abd49ddda6",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=f088034b-b953-498d-bdd0-6594b54dc425&entity_type=vehicle_monthly_offer",
+   "model": "Cupra Born",
+   "months": 48,
+   "ps": 204,
+   "rangeKm": 409,
+   "rate": 279.0,
+   "reason": "unklar: anzahlung",
+   "source": "mivodo-marke-cupra",
+   "status": "offen",
+   "uef": 990
+  },
   "311b9cb7fe170b93": {
    "alarm": null,
    "down": 1000,
-   "eff": 278.67,
+   "eff": 295.33,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -2895,8 +3141,9 @@
   "31e5687d8b4a9be9": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 255.52,
+   "eff": 274.04,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -2953,8 +3200,9 @@
   "32de41ef4d5f41f3": {
    "alarm": null,
    "down": null,
-   "eff": 298.0,
+   "eff": 321.81,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -3005,8 +3253,9 @@
   "33227975475946eb": {
    "alarm": null,
    "down": 1000,
-   "eff": 294.67,
+   "eff": 311.33,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -3031,8 +3280,9 @@
   "33bea0fab9b5452a": {
    "alarm": null,
    "down": null,
-   "eff": 264.18,
+   "eff": 291.96,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -3189,8 +3439,9 @@
   "35235ac528903d56": {
    "alarm": null,
    "down": 0,
-   "eff": 209.0,
+   "eff": 270.0,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -3215,8 +3466,9 @@
   "36578a18ee68897b": {
    "alarm": null,
    "down": 1000,
-   "eff": 261.67,
+   "eff": 278.33,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -3293,8 +3545,9 @@
   "371da3b0b699117d": {
    "alarm": null,
    "down": null,
-   "eff": 291.0,
+   "eff": 311.83,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -3372,8 +3625,9 @@
   "39489dbe8c9e496d": {
    "alarm": null,
    "down": 0.0,
-   "eff": 227.0,
+   "eff": 288.0,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -3425,8 +3679,9 @@
   "39f3ff3e42e76883": {
    "alarm": null,
    "down": 1000,
-   "eff": 326.56,
+   "eff": 382.11,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -3447,6 +3702,34 @@
    "source": "meinauto-elektro-finanzierung",
    "status": "raus",
    "uef": null
+  },
+  "3af04915b3a601ba": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 337.67,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 337.67,
+     "rate": 296.14
+    }
+   ],
+   "id": "3af04915b3a601ba",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://www.goleasy.de/inserate?dl=67156d74-f8a1-4d9c-a4d4-534bc0b77fdb",
+   "model": "Opel Corsa-e Electric 100KW Elegance",
+   "months": 36,
+   "ps": 136,
+   "rangeKm": null,
+   "rate": 296.14,
+   "reason": "zu teuer (eff 337.67)",
+   "source": "goleasy-marke-opel",
+   "status": "raus",
+   "uef": 1495.0
   },
   "3b35f712de783f03": {
    "alarm": null,
@@ -3504,8 +3787,9 @@
   "3b7f72f304418db9": {
    "alarm": null,
    "down": null,
-   "eff": 290.0,
+   "eff": 310.83,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -3530,8 +3814,9 @@
   "3b828e3bc8c9b8d7": {
    "alarm": null,
    "down": 0.0,
-   "eff": 209.0,
+   "eff": 270.0,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -3557,8 +3842,9 @@
   "3b9df27e4574a6e5": {
    "alarm": null,
    "down": 1000,
-   "eff": 332.56,
+   "eff": 388.11,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -3583,8 +3869,9 @@
   "3c02dd0bbc2d1d95": {
    "alarm": null,
    "down": 1000,
-   "eff": 335.56,
+   "eff": 391.11,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -3661,8 +3948,9 @@
   "3d6b99068912c6e6": {
    "alarm": null,
    "down": 0,
-   "eff": 216.0,
+   "eff": 277.0,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -3713,8 +4001,9 @@
   "3f5e9f215026c6b0": {
    "alarm": null,
    "down": null,
-   "eff": 293.0,
+   "eff": 316.81,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -3739,8 +4028,9 @@
   "3f6a95a057f30ad5": {
    "alarm": null,
    "down": null,
-   "eff": 40.0,
+   "eff": 81.67,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -3765,8 +4055,9 @@
   "3fb0bbd309f58350": {
    "alarm": null,
    "down": 1000,
-   "eff": 303.67,
+   "eff": 320.33,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -3874,8 +4165,9 @@
   "406d295dbad0a641": {
    "alarm": null,
    "down": 1000,
-   "eff": 318.56,
+   "eff": 374.11,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -3900,8 +4192,9 @@
   "406ffb345150f351": {
    "alarm": null,
    "down": 0,
-   "eff": 199.0,
+   "eff": 226.78,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -3929,28 +4222,34 @@
     "unter 250": 237.57
    },
    "down": null,
-   "eff": 237.57,
+   "eff": 250.6,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
      "eff": 237.57,
      "rate": 237.57
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 250.6,
+     "rate": 233.93
     }
    ],
    "id": "409bc0d7fb801d36",
    "km": 5000,
    "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=d081d4d4-a10c-4fae-bcb5-b34cce6a5def&entity_type=vehicle_monthly_offer",
-   "model": "Renault Megane E-Tech EV40 130 Equilibre",
+   "model": "Renault Megane E-Tech EV40 Equilibre",
    "months": 60,
    "ps": 130,
    "rangeKm": null,
-   "rate": 237.57,
+   "rate": 233.93,
    "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
    "source": "mivodo-marke-renault",
    "status": "anfragen",
-   "uef": 0.0
+   "uef": null
   },
   "40f9af2334e29cb5": {
    "alarm": null,
@@ -3981,8 +4280,9 @@
   "40fa1b2f30b25300": {
    "alarm": null,
    "down": null,
-   "eff": 273.0,
+   "eff": 293.83,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -4005,11 +4305,40 @@
    "status_vor_weg": "offen",
    "uef": null
   },
+  "43075995407bb645": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 284.83,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 284.83,
+     "rate": 264.0
+    }
+   ],
+   "id": "43075995407bb645",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=0b04b430-443d-44c4-96d5-5a620b25666f&entity_type=vehicle_monthly_offer",
+   "model": "Volkswagen e-up! move up!",
+   "months": 48,
+   "ps": 83,
+   "rangeKm": null,
+   "rate": 264.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-vw",
+   "status": "raus",
+   "uef": null
+  },
   "43d1e28240878f0b": {
    "alarm": null,
    "down": null,
-   "eff": 199.0,
+   "eff": 215.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -4032,11 +4361,40 @@
    "status_vor_weg": "raus",
    "uef": null
   },
+  "44884faf405722be": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 470.76,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 470.76,
+     "rate": 295.76
+    }
+   ],
+   "id": "44884faf405722be",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://www.goleasy.de/inserate?dl=9795717d-0ad6-477b-8d02-8bebed87d475",
+   "model": "Volkswagen e-Transporter 70,9kWh",
+   "months": 12,
+   "ps": 136,
+   "rangeKm": null,
+   "rate": 295.76,
+   "reason": "zu teuer (eff 470.76)",
+   "source": "goleasy-marke-volkswagen",
+   "status": "raus",
+   "uef": 2100.0
+  },
   "4499c292b71c9349": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 277.52,
+   "eff": 296.04,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -4060,14 +4418,21 @@
   },
   "44f4006e29a8d9ac": {
    "alarm": null,
+   "alarme": null,
    "down": null,
-   "eff": 284.0,
+   "eff": 302.83,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
      "eff": 284.0,
      "rate": 284.0
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 302.83,
+     "rate": 282.0
     }
    ],
    "id": "44f4006e29a8d9ac",
@@ -4078,8 +4443,8 @@
    "months": 48,
    "ps": 184,
    "rangeKm": 300,
-   "rate": 284.0,
-   "reason": "zu teuer (eff 284.0)",
+   "rate": 282.0,
+   "reason": "zu teuer (eff 302.83)",
    "source": "mivodo-marke-mini",
    "status": "raus",
    "uef": null
@@ -4169,8 +4534,9 @@
   "453548f63af22f21": {
    "alarm": null,
    "down": null,
-   "eff": 199.0,
+   "eff": 219.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -4195,8 +4561,9 @@
   "45aca207546ef228": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 195.67,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -4221,8 +4588,9 @@
   "460f907369869445": {
    "alarm": null,
    "down": 1000,
-   "eff": 236.67,
+   "eff": 253.33,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -4354,8 +4722,9 @@
   "4998925be5b2db26": {
    "alarm": null,
    "down": 0.0,
-   "eff": 225.0,
+   "eff": 286.0,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -4430,11 +4799,42 @@
    "status": "raus",
    "uef": 1290
   },
+  "4a13fc6025bc5777": {
+   "alarm": null,
+   "alarme": null,
+   "detail": true,
+   "down": 0,
+   "eff": 296.33,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 286.0,
+     "rate": 225.0
+    }
+   ],
+   "id": "4a13fc6025bc5777",
+   "karte": 225.0,
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://allane.de/de/liste/citroen-e-c3-486690?customerType=private",
+   "model": "Citroën ë-C3 Standard-Range PLUS",
+   "months": 30,
+   "ps": 113,
+   "rangeKm": null,
+   "rate": 225.0,
+   "reason": "unklar: reichweite",
+   "source": "allane-elektro-privat",
+   "status": "offen",
+   "uef": 2140
+  },
   "4a49d6dbf4d4f62d": {
    "alarm": null,
    "down": null,
-   "eff": 269.0,
+   "eff": 289.83,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -4486,8 +4886,9 @@
   "4a96a7156340d3c3": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 292.83,
+   "eff": 313.67,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -4596,8 +4997,9 @@
   "4c819bd703f2321a": {
    "alarm": null,
    "down": 1000,
-   "eff": 297.67,
+   "eff": 314.33,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -4675,8 +5077,9 @@
   "4d5af061fa93fca8": {
    "alarm": null,
    "down": null,
-   "eff": 290.0,
+   "eff": 310.83,
    "firstSeen": "2026-12-21",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-21",
@@ -4727,8 +5130,9 @@
   "4db6ed22be8312c9": {
    "alarm": null,
    "down": 0,
-   "eff": 216.0,
+   "eff": 277.0,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -4754,8 +5158,9 @@
   "4e962e6ab8698a83": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 195.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -4781,8 +5186,9 @@
   "4ec94b6d438219c0": {
    "alarm": null,
    "down": 0.0,
-   "eff": 212.0,
+   "eff": 273.0,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -4808,8 +5214,9 @@
   "4ef2233647a9f7f2": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 280.67,
+   "eff": 297.33,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -4860,8 +5267,9 @@
   "4fa07262296dc7ae": {
    "alarm": null,
    "down": null,
-   "eff": 225.0,
+   "eff": 241.67,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -4940,8 +5348,9 @@
   "50b4264ccf36c215": {
    "alarm": null,
    "down": 1000,
-   "eff": 316.56,
+   "eff": 372.11,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -4966,8 +5375,9 @@
   "523f1096ccc568d9": {
    "alarm": null,
    "down": 1000,
-   "eff": 316.52,
+   "eff": 335.04,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -5071,8 +5481,9 @@
   "539e8dd398f2e7c9": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 206.78,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -5097,8 +5508,9 @@
   "53b464e05ee3d4a5": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 317.52,
+   "eff": 336.04,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -5123,8 +5535,9 @@
   "53eba672146d48cf": {
    "alarm": null,
    "down": null,
-   "eff": 264.0,
+   "eff": 284.83,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -5149,8 +5562,9 @@
   "54c85e1234ef4a4d": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 233.67,
+   "eff": 250.33,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -5203,8 +5617,9 @@
   "560055692eafdfad": {
    "alarm": null,
    "down": 0,
-   "eff": 227.0,
+   "eff": 288.0,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -5230,8 +5645,9 @@
   "5603257dac05815f": {
    "alarm": null,
    "down": 1000,
-   "eff": 306.67,
+   "eff": 323.33,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -5310,8 +5726,9 @@
   "56f7e52c237cc72d": {
    "alarm": null,
    "down": 1000,
-   "eff": 175.52,
+   "eff": 194.04,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -5363,8 +5780,9 @@
   "5766b3b335280173": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 325.56,
+   "eff": 381.11,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -5389,8 +5807,9 @@
   "57b04bbd574fddd2": {
    "alarm": null,
    "down": null,
-   "eff": 209.0,
+   "eff": 236.78,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -5416,8 +5835,9 @@
   "57f817e796bccdbc": {
    "alarm": null,
    "down": null,
-   "eff": 149.0,
+   "eff": 169.83,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -5469,8 +5889,9 @@
   "58d62f7eebaf6492": {
    "alarm": null,
    "down": 0.0,
-   "eff": 225.0,
+   "eff": 286.0,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -5493,11 +5914,40 @@
    "status_vor_weg": "offen",
    "uef": null
   },
+  "5a8931a42ef97da1": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 215.67,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 215.67,
+     "rate": 199.0
+    }
+   ],
+   "id": "5a8931a42ef97da1",
+   "km": 5000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=74756213-d01d-4745-93c0-e9d68a02bf08&entity_type=vehicle_monthly_offer",
+   "model": "Renault Kangoo E-Tech Van Start L1",
+   "months": 60,
+   "ps": 122,
+   "rangeKm": 287,
+   "rate": 199.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-renault",
+   "status": "raus",
+   "uef": null
+  },
   "5adacd740d722077": {
    "alarm": null,
    "down": null,
-   "eff": 129.0,
+   "eff": 149.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -5578,8 +6028,9 @@
   "5c8f8bb840e5f888": {
    "alarm": null,
    "down": 1000,
-   "eff": 326.56,
+   "eff": 382.11,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -5713,28 +6164,34 @@
     "unter 250": 221.8
    },
    "down": null,
-   "eff": 221.8,
+   "eff": 234.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
      "eff": 221.8,
      "rate": 221.8
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 234.83,
+     "rate": 218.16
     }
    ],
    "id": "60cf0d37c7431f98",
    "km": 5000,
    "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=462e7bc1-7131-499d-a632-dffc67e7283d&entity_type=vehicle_monthly_offer",
-   "model": "Renault Megane E-Tech EV40 130 Equilibre",
+   "model": "Renault Megane E-Tech EV40 Equilibre",
    "months": 60,
    "ps": 130,
    "rangeKm": null,
-   "rate": 221.8,
+   "rate": 218.16,
    "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
    "source": "mivodo-marke-renault",
    "status": "anfragen",
-   "uef": 0.0
+   "uef": null
   },
   "60f89eec39c3d350": {
    "alarm": null,
@@ -5791,8 +6248,9 @@
   "647c6f6d8bd7c28f": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 206.78,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -5813,6 +6271,34 @@
    "source": "goleasy-marke-dacia",
    "status": "raus",
    "uef": null
+  },
+  "64d611085731e2f0": {
+   "alarm": null,
+   "alarme": null,
+   "down": 0,
+   "eff": 269.0,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 269.0,
+     "rate": 269.0
+    }
+   ],
+   "id": "64d611085731e2f0",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/renault-megane-e-tech-07c9234a093be74144702fa15212d55b-p/?offer_months=48",
+   "model": "Renault Megane E-Tech",
+   "months": 48,
+   "ps": 131,
+   "rangeKm": null,
+   "rate": 269.0,
+   "reason": "unklar: reichweite",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "offen",
+   "uef": 0
   },
   "6552cc44969933bd": {
    "alarm": null,
@@ -5869,8 +6355,9 @@
   "67015f58f58766ea": {
    "alarm": null,
    "down": null,
-   "eff": 283.73,
+   "eff": 304.56,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -5944,6 +6431,34 @@
    "status": "raus",
    "uef": 0
   },
+  "68594c629c774b46": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 289.0,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 289.0,
+     "rate": 289.0
+    }
+   ],
+   "id": "68594c629c774b46",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=43dc97ae-2079-41b5-84b8-721ee38367bd&entity_type=vehicle_monthly_offer",
+   "model": "Cupra Born 204PS 62kWh",
+   "months": 60,
+   "ps": 204,
+   "rangeKm": 418,
+   "rate": 289.0,
+   "reason": "zu teuer (eff 289.0)",
+   "source": "mivodo-marke-cupra",
+   "status": "raus",
+   "uef": 0.0
+  },
   "685fee8f0717eb54": {
    "alarm": null,
    "down": 0,
@@ -5999,8 +6514,9 @@
   "693cbc26e50277d9": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 206.78,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -6026,8 +6542,9 @@
   "6960e3463553cff1": {
    "alarm": null,
    "down": 7460.0,
-   "eff": 443.88,
+   "eff": 464.71,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -6131,8 +6648,9 @@
   "6af2cac3a05dd96c": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 234.56,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -6157,14 +6675,21 @@
   },
   "6ba34c8bbed5428c": {
    "alarm": null,
-   "down": 1000.0,
-   "eff": 252.67,
+   "alarme": null,
+   "down": 1000,
+   "eff": 277.33,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
      "eff": 252.67,
      "rate": 236.0
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 277.33,
+     "rate": 244.0
     }
    ],
    "id": "6ba34c8bbed5428c",
@@ -6175,8 +6700,8 @@
    "months": 60,
    "ps": 150,
    "rangeKm": null,
-   "rate": 236.0,
-   "reason": "Anzahlung 1000 EUR",
+   "rate": 244.0,
+   "reason": "Foerderung eingerechnet",
    "source": "meinauto-elektro-privat",
    "status": "raus",
    "uef": null
@@ -6184,8 +6709,9 @@
   "6beac5414f1a625a": {
    "alarm": null,
    "down": 0,
-   "eff": 216.0,
+   "eff": 277.0,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -6264,8 +6790,9 @@
   "6e42804420ddd074": {
    "alarm": null,
    "down": null,
-   "eff": 239.0,
+   "eff": 255.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -6291,8 +6818,9 @@
   "6e4c9fd558d15093": {
    "alarm": null,
    "down": 0.0,
-   "eff": 212.0,
+   "eff": 273.0,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -6317,8 +6845,9 @@
   "6ec53be27e7ad88b": {
    "alarm": null,
    "down": 1000,
-   "eff": 328.56,
+   "eff": 384.11,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -6367,11 +6896,40 @@
    "status_vor_weg": "raus",
    "uef": 1290.0
   },
+  "705aa2bd328675e7": {
+   "alarm": null,
+   "alarme": null,
+   "down": 1000.0,
+   "eff": 325.33,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 325.33,
+     "rate": 292.0
+    }
+   ],
+   "id": "705aa2bd328675e7",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/12bb362d3151b6b24ed9fe59ca8c92f08d5167ca",
+   "model": "Renault Twingo Elektro",
+   "months": 60,
+   "ps": 82,
+   "rangeKm": null,
+   "rate": 292.0,
+   "reason": "Foerderung eingerechnet",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
   "70660ef3fda38f22": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 315.67,
+   "eff": 332.33,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -6419,6 +6977,34 @@
    "status": "raus",
    "uef": 1499.0
   },
+  "71723b1a70eb2e66": {
+   "alarm": null,
+   "alarme": null,
+   "down": 1000,
+   "eff": 316.33,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 316.33,
+     "rate": 283.0
+    }
+   ],
+   "id": "71723b1a70eb2e66",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/92047309e169299e7688ef929e6995c1b3b43ef2",
+   "model": "Opel Frontera Edition Elektro",
+   "months": 60,
+   "ps": 113,
+   "rangeKm": null,
+   "rate": 283.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
   "717864e5e86f257a": {
    "alarm": null,
    "down": null,
@@ -6445,16 +7031,51 @@
    "status": "raus",
    "uef": 1178.1
   },
+  "71bd2da8fc42403d": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 195.67,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 195.67,
+     "rate": 179.0
+    }
+   ],
+   "id": "71bd2da8fc42403d",
+   "km": 5000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=f6c0c3e1-b2c6-46bb-826f-320bb624210b&entity_type=vehicle_monthly_offer",
+   "model": "Dacia Spring ESSENTIAL ELECTRIC 45",
+   "months": 60,
+   "ps": 45,
+   "rangeKm": 230,
+   "rate": 179.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": null
+  },
   "73aef0d840d7ae0a": {
    "alarm": null,
-   "down": 1000.0,
-   "eff": 250.67,
+   "alarme": null,
+   "down": 1000,
+   "eff": 254.33,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
      "eff": 250.67,
      "rate": 234.0
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 254.33,
+     "rate": 221.0
     }
    ],
    "id": "73aef0d840d7ae0a",
@@ -6465,8 +7086,8 @@
    "months": 60,
    "ps": 82,
    "rangeKm": null,
-   "rate": 234.0,
-   "reason": "Anzahlung 1000 EUR",
+   "rate": 221.0,
+   "reason": "Foerderung eingerechnet",
    "source": "meinauto-elektro-privat",
    "status": "raus",
    "uef": null
@@ -6500,8 +7121,9 @@
   "76155d9f032148a3": {
    "alarm": null,
    "down": 1000,
-   "eff": 262.52,
+   "eff": 281.04,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -6527,8 +7149,9 @@
   "76253308692b21f1": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 249.83,
+   "eff": 270.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -6553,8 +7176,9 @@
   "76574e5a4327e3ed": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 249.67,
+   "eff": 266.33,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -6605,8 +7229,9 @@
   "7797336bb3dfde5c": {
    "alarm": null,
    "down": 1000,
-   "eff": 261.67,
+   "eff": 278.33,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -6658,8 +7283,9 @@
   "78791cc1b766e0c7": {
    "alarm": null,
    "down": 1000,
-   "eff": 284.67,
+   "eff": 301.33,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -6710,8 +7336,9 @@
   "7a061f430e4f7498": {
    "alarm": null,
    "down": null,
-   "eff": 287.11,
+   "eff": 307.94,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -6736,8 +7363,9 @@
   "7a69abb7bfdf7664": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 250.67,
+   "eff": 267.33,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -6762,8 +7390,9 @@
   "7af9f0b25c9d2614": {
    "alarm": null,
    "down": null,
-   "eff": 149.0,
+   "eff": 165.67,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -6788,8 +7417,9 @@
   "7b48459646b11462": {
    "alarm": null,
    "down": 0,
-   "eff": 212.0,
+   "eff": 273.0,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -6815,8 +7445,9 @@
   "7b557e5f9c5a45f3": {
    "alarm": null,
    "down": 1000,
-   "eff": 249.67,
+   "eff": 266.33,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -6841,8 +7472,9 @@
   "7bc95325bcc7da2c": {
    "alarm": null,
    "down": 1000,
-   "eff": 296.67,
+   "eff": 313.33,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -6893,8 +7525,9 @@
   "7bd67b93d80b7f85": {
    "alarm": null,
    "down": null,
-   "eff": null,
+   "eff": 299.83,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -6955,8 +7588,9 @@
   "7c36e9385dac5bbf": {
    "alarm": null,
    "down": null,
-   "eff": 229.0,
+   "eff": 249.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -7008,8 +7642,9 @@
   "7d62d6809c360e75": {
    "alarm": null,
    "down": null,
-   "eff": 279.0,
+   "eff": 302.81,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -7026,16 +7661,17 @@
    "ps": 204,
    "rangeKm": 350,
    "rate": 279.0,
-   "reason": "unklar: anzahlung",
+   "reason": "zu teuer (eff 302.81, Einmalkosten geschaetzt)",
    "source": "goleasy-marke-volkswagen",
-   "status": "offen",
+   "status": "raus",
    "uef": null
   },
   "7d79be7009cf3c03": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 195.67,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -7136,8 +7772,9 @@
    "uef": 1000.0
   },
   "7eeea82797122a98": {
-   "eff": null,
+   "eff": 149.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [],
    "id": "7eeea82797122a98",
    "lastSeen": "2026-12-22",
@@ -7177,8 +7814,9 @@
   "80ba29e283da012d": {
    "alarm": null,
    "down": null,
-   "eff": 279.01,
+   "eff": 304.01,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -7195,16 +7833,17 @@
    "ps": 272,
    "rangeKm": 310,
    "rate": 279.01,
-   "reason": "unklar: km, anzahlung",
+   "reason": "zu teuer (eff 304.01, Einmalkosten geschaetzt)",
    "source": "leasingmarkt-uebernahme-e-auto-privat",
-   "status": "offen",
+   "status": "raus",
    "uef": null
   },
   "816c18e1bda6b853": {
    "alarm": null,
    "down": null,
-   "eff": 297.0,
+   "eff": 317.83,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -7256,8 +7895,9 @@
   "81f906c7794c6396": {
    "alarm": null,
    "down": 1000,
-   "eff": 290.56,
+   "eff": 346.11,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -7308,8 +7948,9 @@
   "821fbbdc5a50af30": {
    "alarm": null,
    "down": 1000,
-   "eff": 329.56,
+   "eff": 385.11,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -7360,8 +8001,9 @@
   "82b8e71fcb3bc0c1": {
    "alarm": null,
    "down": null,
-   "eff": 149.0,
+   "eff": 165.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -7412,8 +8054,9 @@
   "84f1b3e014019e79": {
    "alarm": null,
    "down": null,
-   "eff": 278.0,
+   "eff": 298.83,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -7438,8 +8081,9 @@
   "8549f0295d27af0b": {
    "alarm": null,
    "down": 1000,
-   "eff": 294.67,
+   "eff": 311.33,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -7491,8 +8135,9 @@
   "862166fa193fa519": {
    "alarm": null,
    "down": null,
-   "eff": 259.0,
+   "eff": 286.78,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -7514,11 +8159,40 @@
    "status": "offen",
    "uef": null
   },
+  "86486a82d3653c21": {
+   "alarm": null,
+   "alarme": null,
+   "down": 0,
+   "eff": 219.0,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 219.0,
+     "rate": 219.0
+    }
+   ],
+   "id": "86486a82d3653c21",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-kona-elektro-trend-100kw-392kwh-sitzheizung-car-7351bb528965a76999345ae1e2f1107e-p/?offer_months=48",
+   "model": "Hyundai KONA Elektro Trend",
+   "months": 48,
+   "ps": 136,
+   "rangeKm": null,
+   "rate": 219.0,
+   "reason": "unklar: reichweite",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "offen",
+   "uef": 0
+  },
   "8652e11427f8c8fa": {
    "alarm": null,
    "down": 1000,
-   "eff": 277.52,
+   "eff": 296.04,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -7544,8 +8218,9 @@
   "86744eceff448211": {
    "alarm": null,
    "down": null,
-   "eff": null,
+   "eff": 319.83,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -7570,8 +8245,9 @@
   "8684fa869c9bde57": {
    "alarm": null,
    "down": null,
-   "eff": 299.0,
+   "eff": 322.81,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -7596,8 +8272,9 @@
   "87bb7fa648b8eeb8": {
    "alarm": null,
    "down": null,
-   "eff": 199.0,
+   "eff": 240.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -7674,8 +8351,9 @@
   "8919c070a74b4586": {
    "alarm": null,
    "down": 0,
-   "eff": 225.0,
+   "eff": 286.0,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -7700,8 +8378,9 @@
   "89258a64a75d52b2": {
    "alarm": null,
    "down": 1000,
-   "eff": 271.67,
+   "eff": 288.33,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -7779,8 +8458,9 @@
   "8a868ebbef51a2a5": {
    "alarm": null,
    "down": null,
-   "eff": 269.0,
+   "eff": 289.83,
    "firstSeen": "2026-12-21",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-21",
@@ -7805,8 +8485,9 @@
   "8a8aa80d474e7901": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 225.67,
+   "eff": 242.33,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -7936,8 +8617,9 @@
   "8ce760f7ff99398a": {
    "alarm": null,
    "down": 1000,
-   "eff": 291.67,
+   "eff": 308.33,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -7962,8 +8644,9 @@
   "8cf6c19ddbb1e59d": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 283.67,
+   "eff": 300.33,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -7988,8 +8671,9 @@
   "8dfecd2ea5201afd": {
    "alarm": null,
    "down": null,
-   "eff": 169.0,
+   "eff": 185.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -8014,8 +8698,9 @@
   "8e7977107b2d0bcc": {
    "alarm": null,
    "down": null,
-   "eff": 159.0,
+   "eff": 179.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -8041,8 +8726,9 @@
   "8e9a8bf807a732aa": {
    "alarm": null,
    "down": null,
-   "eff": 189.0,
+   "eff": 216.78,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -8119,8 +8805,9 @@
   "90b47173e03c4359": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 347.33,
+   "eff": 430.67,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -8145,8 +8832,9 @@
   "90c4f5597b22f404": {
    "alarm": null,
    "down": 1000,
-   "eff": 287.67,
+   "eff": 304.33,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -8172,8 +8860,9 @@
   "90c5f325e8db29a7": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 320.56,
+   "eff": 376.11,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -8224,8 +8913,9 @@
   "90ea657a51c0ef8b": {
    "alarm": null,
    "down": 0.0,
-   "eff": 222.0,
+   "eff": 283.0,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -8247,11 +8937,40 @@
    "status": "offen",
    "uef": null
   },
+  "90f98bfae81a59d7": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 185.67,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 185.67,
+     "rate": 169.0
+    }
+   ],
+   "id": "90f98bfae81a59d7",
+   "km": 5000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=d92c7c00-b72d-47d4-ac96-e844333fb38c&entity_type=vehicle_monthly_offer",
+   "model": "Dacia Spring ESSENTIAL 45",
+   "months": 60,
+   "ps": 45,
+   "rangeKm": 230,
+   "rate": 169.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-elektro",
+   "status": "raus",
+   "uef": null
+  },
   "912c83ac46394b75": {
    "alarm": null,
    "down": 0,
-   "eff": 227.0,
+   "eff": 288.0,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -8276,8 +8995,9 @@
   "9132f07e87fa873a": {
    "alarm": null,
    "down": null,
-   "eff": 297.0,
+   "eff": 317.83,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -8352,10 +9072,15 @@
    "uef": 0.0
   },
   "9270670f0cf5bb03": {
-   "alarm": null,
-   "down": null,
-   "eff": 237.21,
+   "alarm": "unter 250",
+   "alarme": {
+    "unter 250": 239.07
+   },
+   "detail": true,
+   "down": 0.0,
+   "eff": 239.07,
    "firstSeen": "2026-12-13",
+   "geschaetzt": false,
    "history": [
     {
      "d": "2026-12-13",
@@ -8364,6 +9089,7 @@
     }
    ],
    "id": "9270670f0cf5bb03",
+   "karte": 220.68,
    "km": 10000,
    "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=f2cc57ed-e38b-491a-bd16-dca922b98014&entity_type=vehicle_monthly_offer",
@@ -8372,10 +9098,10 @@
    "ps": 113,
    "rangeKm": 308,
    "rate": 220.68,
-   "reason": "unklar: anzahlung",
+   "reason": "10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Detailseite)",
    "source": "mivodo-marke-opel",
-   "status": "offen",
-   "uef": 892.5
+   "status": "passt",
+   "uef": 993
   },
   "929c5e08665d042b": {
    "alarm": null,
@@ -8431,36 +9157,43 @@
   },
   "93eb43d52828d081": {
    "alarm": null,
+   "alarme": null,
    "down": 0,
-   "eff": 251.43,
+   "eff": 247.3,
    "firstSeen": "2026-12-14",
+   "geschaetzt": false,
    "history": [
     {
      "d": "2026-12-14",
      "eff": 251.43,
      "rate": 251.43
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 247.3,
+     "rate": 247.3
     }
    ],
    "id": "93eb43d52828d081",
    "km": 5000,
-   "lastSeen": "2026-12-18",
+   "lastSeen": "2026-12-22",
    "link": "http://www.leasingkostencheck.de/leasingangebot/renault-megane-e-tech-ev40-130-equilibre-40kwh-leasing-privat-d98c49393f8358346043de8585a2d882-p/?offer_months=36",
-   "model": "Renault Megane E Tech EV40 130 Equilibre",
+   "model": "Renault Megane E-Tech EV40 Equilibre",
    "months": 36,
    "ps": 130,
    "rangeKm": null,
-   "rate": 251.43,
+   "rate": 247.3,
    "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
    "source": "lkc-ohne-anzahlung-privat",
-   "status": "weg",
-   "status_vor_weg": "anfragen",
+   "status": "anfragen",
    "uef": 0
   },
   "93fa00ccf6efad92": {
    "alarm": null,
    "down": null,
-   "eff": 285.0,
+   "eff": 301.67,
    "firstSeen": "2026-12-21",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-21",
@@ -8485,8 +9218,9 @@
   "94ce063c062ed268": {
    "alarm": null,
    "down": 1000,
-   "eff": 293.67,
+   "eff": 310.33,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -8533,6 +9267,36 @@
    "source": "mivodo-marke-nissan",
    "status": "offen",
    "uef": 1225.7
+  },
+  "96e747f88682da2a": {
+   "alarm": "unter 250",
+   "alarme": {
+    "unter 250": 199.0
+   },
+   "down": 0,
+   "eff": 199.0,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 199.0,
+     "rate": 199.0
+    }
+   ],
+   "id": "96e747f88682da2a",
+   "km": 5000,
+   "lastSeen": "2026-12-22",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/renault-kangoo-b5e602488b88f6fbf17501db8e848dd0-p/?offer_months=60",
+   "model": "Renault Kangoo E-Tech Van Start L1",
+   "months": 60,
+   "ps": 122,
+   "rangeKm": null,
+   "rate": 199.0,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "anfragen",
+   "uef": 0
   },
   "9726fba54f0cc892": {
    "alarm": null,
@@ -8615,8 +9379,9 @@
   "97a2b3b168c60a07": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 332.56,
+   "eff": 388.11,
    "firstSeen": "2026-12-21",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-21",
@@ -8641,8 +9406,9 @@
   "989d74b229239999": {
    "alarm": null,
    "down": null,
-   "eff": 284.0,
+   "eff": 304.83,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -8667,8 +9433,9 @@
   "98df34609d8cc9f9": {
    "alarm": null,
    "down": null,
-   "eff": 299.0,
+   "eff": 319.83,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -8688,6 +9455,34 @@
    "reason": "zu teuer (eff 299.0)",
    "source": "goleasy-marke-cupra",
    "status": "raus",
+   "uef": null
+  },
+  "994a5bf659302c97": {
+   "alarm": null,
+   "alarme": null,
+   "down": 0,
+   "eff": 288.0,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 288.0,
+     "rate": 227.0
+    }
+   ],
+   "id": "994a5bf659302c97",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://allane.de/de/liste/citroen-e-c3-486686?customerType=private",
+   "model": "Citroën ë-C3 Standard-Range PLUS",
+   "months": 30,
+   "ps": 113,
+   "rangeKm": null,
+   "rate": 227.0,
+   "reason": "unklar: reichweite",
+   "source": "allane-elektro-privat",
+   "status": "offen",
    "uef": null
   },
   "994f90e06991c188": {
@@ -8797,8 +9592,9 @@
   "9baf3bf3f04cdd15": {
    "alarm": null,
    "down": null,
-   "eff": 287.0,
+   "eff": 307.83,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -8850,8 +9646,9 @@
   "9cd21a39fd5eb978": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 206.78,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -8875,14 +9672,21 @@
   },
   "9d8274963b28e004": {
    "alarm": null,
+   "alarme": null,
    "down": null,
-   "eff": 318.62,
+   "eff": 316.62,
    "firstSeen": "2026-12-19",
+   "geschaetzt": false,
    "history": [
     {
      "d": "2026-12-19",
      "eff": 318.62,
      "rate": 298.0
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 316.62,
+     "rate": 296.0
     }
    ],
    "id": "9d8274963b28e004",
@@ -8893,8 +9697,8 @@
    "months": 48,
    "ps": 204,
    "rangeKm": 559,
-   "rate": 298.0,
-   "reason": "zu teuer (eff 318.62)",
+   "rate": 296.0,
+   "reason": "zu teuer (eff 316.62)",
    "source": "mivodo-marke-vw",
    "status": "raus",
    "uef": 990.0
@@ -8928,8 +9732,9 @@
   "9ddd0358b8883f0b": {
    "alarm": null,
    "down": null,
-   "eff": 169.0,
+   "eff": 185.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -9031,6 +9836,34 @@
    "status_vor_weg": "raus",
    "uef": 0
   },
+  "a07b44e85288581b": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 265.47,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 265.47,
+     "rate": 265.47
+    }
+   ],
+   "id": "a07b44e85288581b",
+   "km": 5000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=22139062-913c-45d8-9144-e8a8c4544d21&entity_type=vehicle_monthly_offer",
+   "model": "Opel Frontera-e 44kWh",
+   "months": 60,
+   "ps": 112,
+   "rangeKm": 308,
+   "rate": 265.47,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "mivodo-marke-opel",
+   "status": "raus",
+   "uef": 0
+  },
   "a0c64cfa6422e29f": {
    "alarm": null,
    "down": 0.0,
@@ -9085,10 +9918,15 @@
    "uef": 0
   },
   "a1ae6f68345a7649": {
-   "alarm": null,
-   "down": null,
-   "eff": null,
+   "alarm": "unter 250",
+   "alarme": {
+    "unter 250": 227.0
+   },
+   "detail": true,
+   "down": 0.0,
+   "eff": 227.0,
    "firstSeen": "2026-12-13",
+   "geschaetzt": false,
    "history": [
     {
      "d": "2026-12-13",
@@ -9097,24 +9935,26 @@
     }
    ],
    "id": "a1ae6f68345a7649",
+   "karte": 210.25,
    "km": 10000,
    "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=5b8e0636-d049-4b2a-a747-8dd51bebc0e6&entity_type=vehicle_monthly_offer",
    "model": "Citroën ë-C3 Aircross Elektromotor 113 Standard-Range YOU",
-   "months": null,
+   "months": 60,
    "ps": 113,
    "rangeKm": 307,
    "rate": 210.25,
-   "reason": "unklar: anzahlung, laufzeit",
+   "reason": "10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Detailseite)",
    "source": "mivodo-marke-citroen",
-   "status": "offen",
-   "uef": 892.5
+   "status": "passt",
+   "uef": 1005
   },
   "a1d34533a6e4b77b": {
    "alarm": null,
    "down": null,
-   "eff": 287.0,
+   "eff": 307.83,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -9139,8 +9979,9 @@
   "a26a6713e66cc219": {
    "alarm": null,
    "down": 1000,
-   "eff": 311.67,
+   "eff": 328.33,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -9240,11 +10081,40 @@
    "status": "raus",
    "uef": 1100.0
   },
+  "a58c12750b629d0f": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 314.92,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 314.92,
+     "rate": 298.46
+    }
+   ],
+   "id": "a58c12750b629d0f",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=9a60b407-e903-49ce-a0f1-11a98a158d50&entity_type=vehicle_monthly_offer",
+   "model": "Fiat 500 Elektro Icon 3+1",
+   "months": 60,
+   "ps": 118,
+   "rangeKm": 322,
+   "rate": 298.46,
+   "reason": "zu teuer (eff 314.92)",
+   "source": "mivodo-marke-fiat",
+   "status": "raus",
+   "uef": 987.7
+  },
   "a5a844d2e5088be2": {
    "alarm": null,
    "down": null,
-   "eff": 288.0,
+   "eff": 308.83,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -9269,8 +10139,9 @@
   "a5bd22a2a09505f3": {
    "alarm": null,
    "down": null,
-   "eff": 189.0,
+   "eff": 209.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -9348,8 +10219,9 @@
   "a82ca302cd501aa2": {
    "alarm": null,
    "down": null,
-   "eff": 209.0,
+   "eff": 236.78,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -9400,8 +10272,9 @@
   "a9c16f6fc4facfe8": {
    "alarm": null,
    "down": null,
-   "eff": 204.0,
+   "eff": 245.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -9420,6 +10293,34 @@
    "rate": 204.0,
    "reason": "unklar: anzahlung, reichweite, ps",
    "source": "goleasy-marke-citroen",
+   "status": "offen",
+   "uef": null
+  },
+  "a9c50ea6865cd43f": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 292.83,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 292.83,
+     "rate": 272.0
+    }
+   ],
+   "id": "a9c50ea6865cd43f",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=176e00e3-46fb-4814-bae0-1c5c5c7e572d&entity_type=vehicle_monthly_offer",
+   "model": "Volkswagen ID.3 Pure Performance",
+   "months": 48,
+   "ps": 150,
+   "rangeKm": null,
+   "rate": 272.0,
+   "reason": "unklar: anzahlung",
+   "source": "mivodo-marke-vw",
    "status": "offen",
    "uef": null
   },
@@ -9451,25 +10352,32 @@
   },
   "aa5a30352e8574c0": {
    "alarm": null,
+   "alarme": null,
    "down": null,
-   "eff": 313.5,
+   "eff": 312.5,
    "firstSeen": "2026-12-21",
+   "geschaetzt": false,
    "history": [
     {
      "d": "2026-12-21",
      "eff": 313.5,
      "rate": 286.0
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 312.5,
+     "rate": 285.0
     }
    ],
    "id": "aa5a30352e8574c0",
    "km": 10000,
    "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=15507799-54c3-4596-b380-f5ba033b3ce2&entity_type=vehicle_monthly_offer",
-   "model": "Volkswagen e-up! MOVE UP! KAMERA SITZHZG KLIMA PDC",
+   "model": "Volkswagen e-up! MOVE UP!",
    "months": 36,
    "ps": 83,
    "rangeKm": 258,
-   "rate": 286.0,
+   "rate": 285.0,
    "reason": "Reichweite/PS zu klein",
    "source": "mivodo-marke-vw",
    "status": "raus",
@@ -9478,8 +10386,9 @@
   "aaabff2a55fbf81c": {
    "alarm": null,
    "down": null,
-   "eff": 149.0,
+   "eff": 169.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -9582,8 +10491,9 @@
   "ac79edab2d8b60c5": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 243.67,
+   "eff": 260.33,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -9608,8 +10518,9 @@
   "ace86f7d8feb0a99": {
    "alarm": null,
    "down": null,
-   "eff": 289.0,
+   "eff": 305.67,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -9764,8 +10675,9 @@
   "b0f161c954f976dd": {
    "alarm": null,
    "down": null,
-   "eff": 209.0,
+   "eff": 236.78,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -9816,8 +10728,9 @@
   "b289d80903042c9c": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 195.67,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -9895,8 +10808,9 @@
   "b61a8e51e3b6b43b": {
    "alarm": null,
    "down": 0,
-   "eff": 225.0,
+   "eff": 286.0,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -10007,8 +10921,9 @@
   "b78fc3eb37059201": {
    "alarm": null,
    "down": null,
-   "eff": 295.0,
+   "eff": 315.83,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -10033,8 +10948,9 @@
   "b95321a561fe6deb": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 247.67,
+   "eff": 264.33,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -10053,6 +10969,34 @@
    "rate": 231.0,
    "reason": "Anzahlung 1000 EUR",
    "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
+  "b9710e0cc3c686f2": {
+   "alarm": null,
+   "alarme": null,
+   "down": 0,
+   "eff": 176.67,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 176.67,
+     "rate": 135.0
+    }
+   ],
+   "id": "b9710e0cc3c686f2",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://www.mydealz.de/deals/privatleasing-fiat-600-street-edition-100-ps-neuwagen-fur-135-eur-mtl-24-monate-10000-kmjahr-0-eur-anzahlung-effektiv-22308-eur-mtl-2899706?utm_source=rss&utm_medium=rss&utm_campaign=group-privat-leasing&utm_content=privatleasing-fiat-600-street-edition-100-ps-neuwagen-fur-135-eur-mtl-24-monate-10000-kmjahr-0-eur-anzahlung-effektiv-22308-eur-mtl-2899706",
+   "model": "Fiat 600 Street Edition",
+   "months": 24,
+   "ps": 100,
+   "rangeKm": null,
+   "rate": 135.0,
+   "reason": "kein BEV",
+   "source": "mydealz-rss-privat-leasing",
    "status": "raus",
    "uef": null
   },
@@ -10137,8 +11081,9 @@
   "ba1f531852d93cbc": {
    "alarm": null,
    "down": null,
-   "eff": 299.0,
+   "eff": 315.67,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -10161,8 +11106,9 @@
    "uef": null
   },
   "ba96e9441a044d7c": {
-   "eff": null,
+   "eff": 100.21,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [],
    "id": "ba96e9441a044d7c",
    "lastSeen": "2026-12-22",
@@ -10202,8 +11148,9 @@
   "bb2897df3ffad85a": {
    "alarm": null,
    "down": 1000,
-   "eff": 290.56,
+   "eff": 346.11,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -10251,6 +11198,34 @@
    "status": "anfragen",
    "uef": 1290.0
   },
+  "bbe8e4ea524a1306": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 304.83,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 304.83,
+     "rate": 284.0
+    }
+   ],
+   "id": "bbe8e4ea524a1306",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=ba59fcff-38f9-4fe5-aa46-c235eb7edbe1&entity_type=vehicle_monthly_offer",
+   "model": "Cupra Born",
+   "months": 48,
+   "ps": 204,
+   "rangeKm": 396,
+   "rate": 284.0,
+   "reason": "zu teuer (eff 304.83)",
+   "source": "mivodo-marke-cupra",
+   "status": "raus",
+   "uef": null
+  },
   "bc5235e84b85537b": {
    "alarm": null,
    "down": 0.0,
@@ -10276,6 +11251,34 @@
    "source": "lkc-ohne-anzahlung-privat",
    "status": "raus",
    "uef": 1290.0
+  },
+  "bc5bea9651643ed4": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 290.62,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 290.62,
+     "rate": 269.12
+    }
+   ],
+   "id": "bc5bea9651643ed4",
+   "km": 5000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=805a29ca-68d2-4d17-83c2-49b5d29a587f&entity_type=vehicle_monthly_offer",
+   "model": "Hyundai Inster 49 kWh",
+   "months": 60,
+   "ps": 115,
+   "rangeKm": null,
+   "rate": 269.12,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "mivodo-marke-hyundai",
+   "status": "raus",
+   "uef": 1290
   },
   "bc64625823b6232f": {
    "alarm": null,
@@ -10332,8 +11335,9 @@
   "bdab04f24352275c": {
    "alarm": null,
    "down": 1000,
-   "eff": 332.56,
+   "eff": 388.11,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -10355,11 +11359,40 @@
    "status": "raus",
    "uef": null
   },
+  "bdfe971132476c40": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 296.69,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 296.69,
+     "rate": 275.19
+    }
+   ],
+   "id": "bdfe971132476c40",
+   "km": 5000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=9c097439-bcb0-4708-9a7d-de7bc1314423&entity_type=vehicle_monthly_offer",
+   "model": "Hyundai Inster 49 kWh",
+   "months": 60,
+   "ps": 115,
+   "rangeKm": null,
+   "rate": 275.19,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "mivodo-marke-hyundai",
+   "status": "raus",
+   "uef": 1290
+  },
   "be4bf2d5f37ba61b": {
    "alarm": null,
    "down": null,
-   "eff": 159.0,
+   "eff": 179.83,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -10395,7 +11428,7 @@
    ],
    "id": "bed6a98e46c0d001",
    "km": 10000,
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=8c83d30a-4fe2-4a7b-8d7e-4845f9a5220b&entity_type=vehicle_monthly_offer",
    "model": "Dacia Spring ELECTRIC EXTREME 65",
    "months": 36,
@@ -10447,7 +11480,7 @@
    ],
    "id": "bf1553ad7dcfe716",
    "km": 5000,
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=694de285-85ad-4e39-b0b9-5ce38d14cb49&entity_type=vehicle_monthly_offer",
    "model": "Dacia Spring EXPRESSION ELECTRIC 70",
    "months": 60,
@@ -10488,8 +11521,9 @@
   "bf99a8850ce10c67": {
    "alarm": null,
    "down": 1000,
-   "eff": 265.52,
+   "eff": 284.04,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -10537,6 +11571,62 @@
    "status": "raus",
    "uef": 0
   },
+  "c0ff3f99f81b4766": {
+   "alarm": null,
+   "alarme": null,
+   "down": 0,
+   "eff": 299.0,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 299.0,
+     "rate": 299.0
+    }
+   ],
+   "id": "c0ff3f99f81b4766",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-ioniq-5-dynamiq-paket-elektro-217ps-navi-carplay-c6d2217ef8d9c30b5568fa6040cae4e9-p/?offer_months=48",
+   "model": "Hyundai IONIQ 5 Dynamiq-Paket",
+   "months": 48,
+   "ps": 218,
+   "rangeKm": null,
+   "rate": 299.0,
+   "reason": "zu teuer (eff 299.0)",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 0.0
+  },
+  "c10b0739fb71e16c": {
+   "alarm": null,
+   "alarme": null,
+   "down": 1000.0,
+   "eff": 328.33,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 328.33,
+     "rate": 295.0
+    }
+   ],
+   "id": "c10b0739fb71e16c",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/310b4deceae342bee82c8dcd584dffb7fdb3a038",
+   "model": "Renault Twingo Elektro",
+   "months": 60,
+   "ps": 82,
+   "rangeKm": null,
+   "rate": 295.0,
+   "reason": "Foerderung eingerechnet",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
   "c23821bd26144268": {
    "alarm": null,
    "down": 0,
@@ -10566,8 +11656,9 @@
   "c24f71e5619e5db3": {
    "alarm": null,
    "down": null,
-   "eff": 250.0,
+   "eff": 270.83,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -10588,6 +11679,62 @@
    "source": "leasingmarkt-e-auto-gebraucht",
    "status": "raus",
    "uef": null
+  },
+  "c26d26ce65714776": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 304.09,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 304.09,
+     "rate": 283.26
+    }
+   ],
+   "id": "c26d26ce65714776",
+   "km": 5000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=8014c451-701d-4ab8-9d42-2d679d186fe8&entity_type=vehicle_monthly_offer",
+   "model": "MINI Cooper SE 3-Türer",
+   "months": 48,
+   "ps": 184,
+   "rangeKm": 233,
+   "rate": 283.26,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-mini",
+   "status": "raus",
+   "uef": null
+  },
+  "c2791c866e503395": {
+   "alarm": null,
+   "alarme": null,
+   "down": 0,
+   "eff": 320.62,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 320.62,
+     "rate": 279.0
+    }
+   ],
+   "id": "c2791c866e503395",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/volvo-ex30-core-accledkessycarplayshzeinparkhilfe-852d8ded1eb3616b718d6274cf6e0f60-p/?offer_months=24",
+   "model": "Volvo EX30 Core",
+   "months": 24,
+   "ps": 272,
+   "rangeKm": null,
+   "rate": 279.0,
+   "reason": "zu teuer (eff 320.62)",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 999
   },
   "c28062a1028c1e7c": {
    "alarm": null,
@@ -10671,8 +11818,9 @@
   "c2d29fcfa1a2860f": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 257.67,
+   "eff": 274.33,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -10865,8 +12013,9 @@
   "c5d7a1b51f9736cc": {
    "alarm": null,
    "down": null,
-   "eff": 279.0,
+   "eff": 302.81,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -10892,8 +12041,9 @@
   "c686a6ad552dd9a9": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 311.67,
+   "eff": 328.33,
    "firstSeen": "2026-12-21",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-21",
@@ -10975,8 +12125,9 @@
   "c8512779144343fb": {
    "alarm": null,
    "down": null,
-   "eff": 139.0,
+   "eff": 166.78,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -11001,8 +12152,9 @@
   "c87c712d44a231c1": {
    "alarm": null,
    "down": null,
-   "eff": 277.66,
+   "eff": 298.49,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -11079,8 +12231,9 @@
   "c9abd4561949860f": {
    "alarm": null,
    "down": null,
-   "eff": 268.0,
+   "eff": 288.83,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -11106,8 +12259,9 @@
   "c9f485981439ba53": {
    "alarm": null,
    "down": 0,
-   "eff": 212.0,
+   "eff": 273.0,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -11132,8 +12286,9 @@
   "ca05971613c93d85": {
    "alarm": null,
    "down": 1000,
-   "eff": 274.67,
+   "eff": 291.33,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -11188,8 +12343,9 @@
     "unter 250": 225.0
    },
    "down": null,
-   "eff": 225.0,
+   "eff": 241.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -11240,35 +12396,43 @@
   },
   "cbebcf236568338e": {
    "alarm": null,
+   "alarme": null,
    "down": null,
-   "eff": 284.0,
+   "eff": 294.83,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
      "eff": 284.0,
      "rate": 284.0
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 294.83,
+     "rate": 274.0
     }
    ],
    "id": "cbebcf236568338e",
    "km": 10000,
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-22",
    "link": "https://redirect.mivodo.com/?entity_id=b2b2d0a2-ce4c-470a-9bc4-7168cfe0080d&entity_type=vehicle_monthly_offer",
-   "model": "Volkswagen ID.3 electric 107kW Pro",
+   "model": "Volkswagen ID.3 electric",
    "months": 48,
    "ps": 145,
    "rangeKm": null,
-   "rate": 284.0,
-   "reason": "zu teuer (eff 284.0)",
+   "rate": 274.0,
+   "reason": "unklar: anzahlung",
    "source": "mivodo-marke-vw",
-   "status": "raus",
+   "status": "offen",
    "uef": null
   },
   "cc35300955d907d7": {
    "alarm": null,
    "down": null,
-   "eff": null,
+   "eff": 50.83,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -11293,8 +12457,9 @@
   "cc357d098d2295bf": {
    "alarm": null,
    "down": 1000,
-   "eff": 287.67,
+   "eff": 304.33,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -11346,8 +12511,9 @@
   "ccdbe486c5bb2e68": {
    "alarm": null,
    "down": 0,
-   "eff": 212.0,
+   "eff": 273.0,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -11426,8 +12592,9 @@
   "ce88f3882f16d682": {
    "alarm": null,
    "down": 1000,
-   "eff": 335.56,
+   "eff": 391.11,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -11451,14 +12618,21 @@
   },
   "cfbf494e6d9145f2": {
    "alarm": null,
-   "down": 0.0,
-   "eff": 267.72,
+   "alarme": null,
+   "down": 0,
+   "eff": 265.88,
    "firstSeen": "2026-12-15",
+   "geschaetzt": false,
    "history": [
     {
      "d": "2026-12-15",
      "eff": 267.72,
      "rate": 267.72
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 265.88,
+     "rate": 265.88
     }
    ],
    "id": "cfbf494e6d9145f2",
@@ -11469,11 +12643,11 @@
    "months": 48,
    "ps": 184,
    "rangeKm": null,
-   "rate": 267.72,
+   "rate": 265.88,
    "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
    "source": "lkc-ohne-anzahlung-privat",
    "status": "raus",
-   "uef": 0.0
+   "uef": 0
   },
   "d0828b2f21dec7e5": {
    "alarm": null,
@@ -11511,8 +12685,9 @@
   "d0cbb5b9809ad0f3": {
    "alarm": null,
    "down": null,
-   "eff": 259.52,
+   "eff": 280.35,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -11538,8 +12713,9 @@
   "d1d9714465c773e5": {
    "alarm": null,
    "down": null,
-   "eff": 199.0,
+   "eff": 219.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -11564,8 +12740,9 @@
   "d260c8f83edaf57e": {
    "alarm": null,
    "down": null,
-   "eff": 129.0,
+   "eff": 149.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -11643,8 +12820,9 @@
   "d2e9edbd3284904b": {
    "alarm": null,
    "down": 1000,
-   "eff": 283.56,
+   "eff": 339.11,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -11669,8 +12847,9 @@
   "d311ed6f9c3f588f": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 287.67,
+   "eff": 304.33,
    "firstSeen": "2026-12-21",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-21",
@@ -11748,8 +12927,9 @@
   "d425618065d946eb": {
    "alarm": null,
    "down": null,
-   "eff": 263.0,
+   "eff": 283.83,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -11803,8 +12983,9 @@
   "d5230a026954ad5e": {
    "alarm": null,
    "down": null,
-   "eff": 220.0,
+   "eff": 303.33,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -11830,8 +13011,9 @@
   "d5a037e062c12d1f": {
    "alarm": null,
    "down": null,
-   "eff": 267.83,
+   "eff": 288.66,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -11856,8 +13038,9 @@
   "d647f7c3a0815346": {
    "alarm": null,
    "down": null,
-   "eff": 199.0,
+   "eff": 219.83,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -11909,8 +13092,9 @@
   "d75126f1fa64b6c8": {
    "alarm": null,
    "down": null,
-   "eff": 229.0,
+   "eff": 256.78,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -12120,8 +13304,9 @@
   "dc70952a3cf3838c": {
    "alarm": null,
    "down": null,
-   "eff": 284.0,
+   "eff": 307.81,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -12146,8 +13331,9 @@
   "dc9e2b2eccc63055": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 199.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -12254,8 +13440,9 @@
     "unter 250": 180.0
    },
    "down": null,
-   "eff": 180.0,
+   "eff": 200.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -12280,8 +13467,9 @@
   "df3dc14111110dd3": {
    "alarm": null,
    "down": null,
-   "eff": 197.0,
+   "eff": 238.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -12359,8 +13547,9 @@
   "e05faf413089c145": {
    "alarm": null,
    "down": null,
-   "eff": 283.27,
+   "eff": 304.1,
    "firstSeen": "2026-12-16",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-16",
@@ -12385,8 +13574,9 @@
   "e06feda1d668e51e": {
    "alarm": null,
    "down": null,
-   "eff": 149.0,
+   "eff": 169.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -12411,8 +13601,9 @@
   "e0e64293a6552d0e": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 195.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -12437,8 +13628,9 @@
   "e118ffda9240b4af": {
    "alarm": null,
    "down": 0.0,
-   "eff": 216.0,
+   "eff": 277.0,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -12493,6 +13685,34 @@
    "typ": "finanzierung",
    "uef": null
   },
+  "e27bf793ad5eeff3": {
+   "alarm": null,
+   "alarme": null,
+   "down": 1000,
+   "eff": 287.33,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 287.33,
+     "rate": 254.0
+    }
+   ],
+   "id": "e27bf793ad5eeff3",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8897156&conditionType=private&evaModelId=3236&financeProduct=leasing&conditionId=136877-12248-438351&term=60&deposit=1000&mileage=10000",
+   "model": "Peugeot e-208 Edition",
+   "months": 60,
+   "ps": null,
+   "rangeKm": null,
+   "rate": 254.0,
+   "reason": "Anzahlung 1000 EUR",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
   "e30db30188ca45cc": {
    "alarm": null,
    "down": null,
@@ -12522,8 +13742,9 @@
   "e3c0502d400ef5f4": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 282.52,
+   "eff": 301.04,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -12542,6 +13763,34 @@
    "rate": 264.0,
    "reason": "Anzahlung 1000 EUR",
    "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
+  },
+  "e486fa2c64254a03": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 304.83,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 304.83,
+     "rate": 284.0
+    }
+   ],
+   "id": "e486fa2c64254a03",
+   "km": 5000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=3174773a-945d-484c-83e3-6113878d0ad1&entity_type=vehicle_monthly_offer",
+   "model": "MINI Cooper SE 3-Türer",
+   "months": 48,
+   "ps": 184,
+   "rangeKm": 300,
+   "rate": 284.0,
+   "reason": "zu teuer (eff 304.83)",
+   "source": "mivodo-marke-mini",
    "status": "raus",
    "uef": null
   },
@@ -12584,6 +13833,34 @@
    "status": "anfragen",
    "uef": 0
   },
+  "e4f27078f05ac44f": {
+   "alarm": null,
+   "alarme": null,
+   "down": 0,
+   "eff": 283.0,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 283.0,
+     "rate": 222.0
+    }
+   ],
+   "id": "e4f27078f05ac44f",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://allane.de/de/liste/citroen-e-c3-488367?customerType=private",
+   "model": "Citroën ë-C3 Standard-Range PLUS",
+   "months": 30,
+   "ps": 113,
+   "rangeKm": null,
+   "rate": 222.0,
+   "reason": "unklar: reichweite",
+   "source": "allane-elektro-privat",
+   "status": "offen",
+   "uef": null
+  },
   "e51b70ce5f0d3408": {
    "alarm": null,
    "down": 0,
@@ -12610,6 +13887,34 @@
    "status": "weg",
    "status_vor_weg": "raus",
    "uef": 1490
+  },
+  "e6a4659dd4d3da1c": {
+   "alarm": null,
+   "alarme": null,
+   "down": 1000,
+   "eff": 309.33,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 309.33,
+     "rate": 276.0
+    }
+   ],
+   "id": "e6a4659dd4d3da1c",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://www.meinauto.de/fahrzeugsuche/detail/86b12a244038aa81f5eebb5c01b10d9a9bd1340c",
+   "model": "MG MG4 Elektro",
+   "months": 60,
+   "ps": 160,
+   "rangeKm": null,
+   "rate": 276.0,
+   "reason": "Foerderung eingerechnet",
+   "source": "meinauto-elektro-privat",
+   "status": "raus",
+   "uef": null
   },
   "e7c507f0ae5b988e": {
    "alarm": null,
@@ -12690,11 +13995,40 @@
    "status": "raus",
    "uef": 987.7
   },
+  "e848c7705e09e66b": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 319.83,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 319.83,
+     "rate": 299.0
+    }
+   ],
+   "id": "e848c7705e09e66b",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=4b8eaa86-2162-409a-83e9-2e611da5d904&entity_type=vehicle_monthly_offer",
+   "model": "Cupra Born 150 kW",
+   "months": 48,
+   "ps": 204,
+   "rangeKm": 378,
+   "rate": 299.0,
+   "reason": "zu teuer (eff 319.83)",
+   "source": "mivodo-marke-cupra",
+   "status": "raus",
+   "uef": null
+  },
   "e87927c7e8ebb7cc": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 254.52,
+   "eff": 273.04,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -12716,11 +14050,40 @@
    "status": "raus",
    "uef": null
   },
+  "e8bef29399379047": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 209.83,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 209.83,
+     "rate": 189.0
+    }
+   ],
+   "id": "e8bef29399379047",
+   "km": 15000,
+   "lastSeen": "2026-12-22",
+   "link": "https://www.goleasy.de/inserate?dl=73b1be87-468b-48cf-ac42-56e18a248707",
+   "model": "Renault Twingo E-Tech Electric Techno",
+   "months": 48,
+   "ps": 81,
+   "rangeKm": null,
+   "rate": 189.0,
+   "reason": "Reichweite/PS zu klein",
+   "source": "goleasy-marke-renault",
+   "status": "raus",
+   "uef": null
+  },
   "e9ec0c850654fa9c": {
    "alarm": null,
    "down": null,
-   "eff": 239.0,
+   "eff": 259.83,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -12771,8 +14134,9 @@
   "ea3b6d0401dc7067": {
    "alarm": null,
    "down": null,
-   "eff": null,
+   "eff": 269.83,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -12876,8 +14240,9 @@
   "ead8307dbcf70d07": {
    "alarm": null,
    "down": null,
-   "eff": 299.0,
+   "eff": 319.83,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -12902,8 +14267,9 @@
   "eaf285c69724a245": {
    "alarm": null,
    "down": 0,
-   "eff": 209.0,
+   "eff": 270.0,
    "firstSeen": "2026-12-17",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-17",
@@ -12925,11 +14291,40 @@
    "status": "raus",
    "uef": null
   },
+  "eb8a4184c2156c01": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 307.94,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 307.94,
+     "rate": 287.11
+    }
+   ],
+   "id": "eb8a4184c2156c01",
+   "km": 5000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=87ab56cf-134e-4ec3-9c19-acbfb9322829&entity_type=vehicle_monthly_offer",
+   "model": "MINI Cooper SE",
+   "months": 48,
+   "ps": 184,
+   "rangeKm": 233,
+   "rate": 287.11,
+   "reason": "Reichweite/PS zu klein",
+   "source": "mivodo-marke-mini",
+   "status": "raus",
+   "uef": null
+  },
   "ebb298401f234573": {
    "alarm": null,
    "down": null,
-   "eff": 277.66,
+   "eff": 298.49,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -13005,14 +14400,21 @@
   },
   "ecd1728d60ecd870": {
    "alarm": null,
-   "down": 1000.0,
-   "eff": 259.67,
+   "alarme": null,
+   "down": 1000,
+   "eff": 263.33,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
      "eff": 259.67,
      "rate": 243.0
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 263.33,
+     "rate": 230.0
     }
    ],
    "id": "ecd1728d60ecd870",
@@ -13023,8 +14425,8 @@
    "months": 60,
    "ps": 48,
    "rangeKm": null,
-   "rate": 243.0,
-   "reason": "Anzahlung 1000 EUR",
+   "rate": 230.0,
+   "reason": "Foerderung eingerechnet",
    "source": "meinauto-elektro-privat",
    "status": "raus",
    "uef": null
@@ -13112,8 +14514,9 @@
   "ee6a157fca012d68": {
    "alarm": null,
    "down": null,
-   "eff": 272.0,
+   "eff": 292.83,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -13138,8 +14541,9 @@
   "ee78ac03a1c26061": {
    "alarm": null,
    "down": null,
-   "eff": 179.0,
+   "eff": 195.67,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -13242,8 +14646,9 @@
    "uef": 0
   },
   "f18b2a8c2b90b01b": {
-   "eff": null,
+   "eff": 100.04,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [],
    "id": "f18b2a8c2b90b01b",
    "lastSeen": "2026-12-22",
@@ -13256,35 +14661,43 @@
   },
   "f1dc50956a658f78": {
    "alarm": null,
-   "down": 0.0,
-   "eff": 269.3,
+   "alarme": null,
+   "down": 0,
+   "eff": 265.18,
    "firstSeen": "2026-12-15",
+   "geschaetzt": false,
    "history": [
     {
      "d": "2026-12-15",
      "eff": 269.3,
      "rate": 269.3
+    },
+    {
+     "d": "2026-12-22",
+     "eff": 265.18,
+     "rate": 265.18
     }
    ],
    "id": "f1dc50956a658f78",
    "km": 5000,
    "lastSeen": "2026-12-22",
    "link": "http://www.leasingkostencheck.de/leasingangebot/renault-megane-e-tech-ev40-130-equilibre-led-komfp-cityp-leasing-privat-a691638ab1fc5001ada26fd7352bcf22-p/?offer_months=36",
-   "model": "Renault Megane E Tech EV40 Equilibre",
+   "model": "Renault Megane E Tech EV40",
    "months": 36,
    "ps": 130,
    "rangeKm": null,
-   "rate": 269.3,
+   "rate": 265.18,
    "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
    "source": "lkc-ohne-anzahlung-privat",
    "status": "raus",
-   "uef": 0.0
+   "uef": 0
   },
   "f2383e299c3260bd": {
    "alarm": null,
    "down": 0.0,
-   "eff": 222.0,
+   "eff": 283.0,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -13307,8 +14720,9 @@
    "uef": null
   },
   "f24b45d4bfe1a99d": {
-   "eff": null,
+   "eff": 100.04,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [],
    "id": "f24b45d4bfe1a99d",
    "lastSeen": "2026-12-22",
@@ -13348,8 +14762,9 @@
   "f31d727aa768b63f": {
    "alarm": null,
    "down": null,
-   "eff": 292.0,
+   "eff": 312.83,
    "firstSeen": "2026-12-19",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-19",
@@ -13370,6 +14785,34 @@
    "source": "leasingmarkt-e-auto-gebraucht",
    "status": "raus",
    "uef": null
+  },
+  "f3d0684b965e40c1": {
+   "alarm": null,
+   "alarme": null,
+   "down": 0,
+   "eff": 281.9,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 281.9,
+     "rate": 281.9
+    }
+   ],
+   "id": "f3d0684b965e40c1",
+   "km": 5000,
+   "lastSeen": "2026-12-22",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/mini-mini-cooper-se-3096bcc8cf70349854391d5136a44be8-p/?offer_months=48",
+   "model": "MINI Cooper SE",
+   "months": 48,
+   "ps": 184,
+   "rangeKm": null,
+   "rate": 281.9,
+   "reason": "zu teuer (eff 281.9)",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 0
   },
   "f3de68e389982ebe": {
    "alarm": "unter 250",
@@ -13430,8 +14873,9 @@
   "f51bf1f26266b0c9": {
    "alarm": null,
    "down": null,
-   "eff": 267.71,
+   "eff": 288.54,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -13456,8 +14900,9 @@
   "f51d24c9f56b4583": {
    "alarm": null,
    "down": 0.0,
-   "eff": 212.0,
+   "eff": 273.0,
    "firstSeen": "2026-12-21",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-21",
@@ -13482,8 +14927,9 @@
   "f68993baa0931609": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 315.67,
+   "eff": 332.33,
    "firstSeen": "2026-12-20",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-20",
@@ -13567,8 +15013,9 @@
   "f836ea4b8b71f4a4": {
    "alarm": null,
    "down": 0.0,
-   "eff": 209.0,
+   "eff": 270.0,
    "firstSeen": "2026-12-21",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-21",
@@ -13593,8 +15040,9 @@
   "f8a8b26a12550b05": {
    "alarm": null,
    "down": 1000,
-   "eff": 221.52,
+   "eff": 240.04,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -13645,8 +15093,9 @@
   "f964efb4a2971c4d": {
    "alarm": null,
    "down": null,
-   "eff": 199.0,
+   "eff": 219.83,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -13697,8 +15146,9 @@
   "f99969b574484161": {
    "alarm": null,
    "down": 1000,
-   "eff": 274.67,
+   "eff": 291.33,
    "firstSeen": "2026-12-14",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-14",
@@ -13719,6 +15169,34 @@
    "source": "meinauto-elektro-privat",
    "status": "raus",
    "uef": null
+  },
+  "fa5b6205c3032d13": {
+   "alarm": null,
+   "alarme": null,
+   "down": null,
+   "eff": 245.63,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 245.63,
+     "rate": 219.0
+    }
+   ],
+   "id": "fa5b6205c3032d13",
+   "km": 5000,
+   "lastSeen": "2026-12-22",
+   "link": "https://redirect.mivodo.com/?entity_id=a590f798-9bbe-4c65-a97d-23ae1cec621e&entity_type=vehicle_monthly_offer",
+   "model": "Fiat Grande Panda -e LA PRIMA",
+   "months": 60,
+   "ps": 113,
+   "rangeKm": 316,
+   "rate": 219.0,
+   "reason": "Rate gilt fuer 5000 km, 10.000 km erfragen",
+   "source": "mivodo-marke-fiat",
+   "status": "anfragen",
+   "uef": 1598.0
   },
   "fab2209be4ab726d": {
    "alarm": null,
@@ -13810,8 +15288,9 @@
   "fb389983a7d3e974": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 248.67,
+   "eff": 265.33,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -13836,8 +15315,9 @@
   "fbaeb3590ed1eddc": {
    "alarm": null,
    "down": 1000,
-   "eff": 211.52,
+   "eff": 230.04,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -13862,8 +15342,9 @@
   "fbccbb9600a9686a": {
    "alarm": null,
    "down": null,
-   "eff": 149.0,
+   "eff": 169.83,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -13964,11 +15445,40 @@
    "status": "offen",
    "uef": 892.5
   },
+  "fcf720c7bbd4ef2b": {
+   "alarm": null,
+   "alarme": null,
+   "down": 0,
+   "eff": 306.33,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": false,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 306.33,
+     "rate": 289.0
+    }
+   ],
+   "id": "fcf720c7bbd4ef2b",
+   "km": 10000,
+   "lastSeen": "2026-12-22",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id3-pro-performance-navirfkpdcaccshz-navir-8eb7286d7fd4d043ac61126c87957f98-p/?offer_months=48",
+   "model": "Volkswagen ID.3 Pro Performance",
+   "months": 48,
+   "ps": 204,
+   "rangeKm": null,
+   "rate": 289.0,
+   "reason": "zu teuer (eff 306.33)",
+   "source": "lkc-ohne-anzahlung-privat",
+   "status": "raus",
+   "uef": 832.0
+  },
   "fd30751231716ffb": {
    "alarm": null,
    "down": 1000,
-   "eff": 244.67,
+   "eff": 261.33,
    "firstSeen": "2026-12-18",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-18",
@@ -13993,8 +15503,9 @@
   "fdf47813de819cdf": {
    "alarm": null,
    "down": null,
-   "eff": null,
+   "eff": 309.83,
    "firstSeen": "2026-12-15",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-15",
@@ -14051,8 +15562,9 @@
   "fe7ce10f42978502": {
    "alarm": null,
    "down": 1000.0,
-   "eff": 254.67,
+   "eff": 271.33,
    "firstSeen": "2026-12-13",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-13",
@@ -14127,8 +15639,9 @@
    "uef": 1499.0
   },
   "hersteller-cupra:cupra-born": {
-   "eff": 417.5,
+   "eff": 438.33,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14146,8 +15659,9 @@
    "status": "raus"
   },
   "hersteller-cupra:cupra-raval-plus": {
-   "eff": 311.5,
+   "eff": 332.33,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14165,8 +15679,9 @@
    "status": "raus"
   },
   "hersteller-cupra:cupra-tavascan": {
-   "eff": 401.5,
+   "eff": 422.33,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14184,8 +15699,9 @@
    "status": "raus"
   },
   "hersteller-fiat:fiat-500": {
-   "eff": null,
+   "eff": 169.83,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14202,9 +15718,30 @@
    "source": "hersteller-fiat",
    "status": "offen"
   },
-  "hersteller-fiat:fiat-600": {
-   "eff": null,
+  "hersteller-fiat:fiat-500-elektro": {
+   "eff": 169.83,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 169.83,
+     "rate": 149
+    }
+   ],
+   "id": "hersteller-fiat:fiat-500-elektro",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.fiat.de/aktuelle-angebote",
+   "model": "Fiat 500 Elektro",
+   "rate": 149,
+   "reason": "unklar: km, anzahlung, laufzeit, reichweite, ps, privat",
+   "source": "hersteller-fiat",
+   "status": "offen"
+  },
+  "hersteller-fiat:fiat-600": {
+   "eff": 219.83,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14221,9 +15758,30 @@
    "source": "hersteller-fiat",
    "status": "offen"
   },
-  "hersteller-fiat:fiat-grande-panda": {
-   "eff": null,
+  "hersteller-fiat:fiat-600-elektro": {
+   "eff": 219.83,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 219.83,
+     "rate": 199
+    }
+   ],
+   "id": "hersteller-fiat:fiat-600-elektro",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.fiat.de/aktuelle-angebote",
+   "model": "Fiat 600 Elektro",
+   "rate": 199,
+   "reason": "unklar: km, anzahlung, laufzeit, reichweite, ps, privat",
+   "source": "hersteller-fiat",
+   "status": "offen"
+  },
+  "hersteller-fiat:fiat-grande-panda": {
+   "eff": 169.83,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14240,9 +15798,30 @@
    "source": "hersteller-fiat",
    "status": "offen"
   },
-  "hersteller-fiat:fiat-qubo-l": {
-   "eff": null,
+  "hersteller-fiat:fiat-grande-panda-elektro": {
+   "eff": 169.83,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 169.83,
+     "rate": 149
+    }
+   ],
+   "id": "hersteller-fiat:fiat-grande-panda-elektro",
+   "lastSeen": "2026-12-22",
+   "link": "https://www.fiat.de/aktuelle-angebote",
+   "model": "Fiat Grande Panda Elektro",
+   "rate": 149,
+   "reason": "unklar: km, anzahlung, laufzeit, reichweite, ps, privat",
+   "source": "hersteller-fiat",
+   "status": "offen"
+  },
+  "hersteller-fiat:fiat-qubo-l": {
+   "eff": 219.83,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14260,8 +15839,9 @@
    "status": "offen"
   },
   "hersteller-hyundai:hyundai-inster-select": {
-   "eff": 272.33,
+   "eff": 293.17,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14279,8 +15859,9 @@
    "status": "raus"
   },
   "hersteller-hyundai:hyundai-ioniq-3-trend": {
-   "eff": 292.33,
+   "eff": 313.17,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14298,8 +15879,9 @@
    "status": "raus"
   },
   "hersteller-hyundai:hyundai-ioniq-5-basis": {
-   "eff": 482.33,
+   "eff": 503.17,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14317,8 +15899,9 @@
    "status": "raus"
   },
   "hersteller-hyundai:hyundai-ioniq-5-n": {
-   "eff": 705.04,
+   "eff": 725.88,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14336,8 +15919,9 @@
    "status": "raus"
   },
   "hersteller-hyundai:hyundai-ioniq-6-n": {
-   "eff": 748.38,
+   "eff": 769.21,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14355,8 +15939,9 @@
    "status": "raus"
   },
   "hersteller-hyundai:hyundai-ioniq-6-select": {
-   "eff": 502.33,
+   "eff": 523.17,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14374,8 +15959,9 @@
    "status": "raus"
   },
   "hersteller-hyundai:hyundai-ioniq-9": {
-   "eff": 818.79,
+   "eff": 839.62,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14393,8 +15979,9 @@
    "status": "raus"
   },
   "hersteller-hyundai:hyundai-kona-elektro-select": {
-   "eff": 372.33,
+   "eff": 393.17,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14412,8 +15999,9 @@
    "status": "raus"
   },
   "hersteller-hyundai:hyundai-staria-elektro-trend": {
-   "eff": 603.38,
+   "eff": 624.21,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14431,8 +16019,9 @@
    "status": "raus"
   },
   "hersteller-jeep:jeep-avenger-85th-anniversary": {
-   "eff": null,
+   "eff": 329.17,
    "firstSeen": "2026-12-22",
+   "geschaetzt": false,
    "history": [
     {
      "d": "2026-12-22",
@@ -14450,8 +16039,9 @@
    "status": "raus"
   },
   "hersteller-jeep:jeep-avenger-elektro": {
-   "eff": null,
+   "eff": 391.67,
    "firstSeen": "2026-12-22",
+   "geschaetzt": false,
    "history": [
     {
      "d": "2026-12-22",
@@ -14469,8 +16059,9 @@
    "status": "raus"
   },
   "hersteller-kia:kia-ev2-air": {
-   "eff": 282.97,
+   "eff": 303.8,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14488,8 +16079,9 @@
    "status": "raus"
   },
   "hersteller-leapmotor:leapmotor-b03": {
-   "eff": 257.06,
+   "eff": 284.83,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14507,8 +16099,9 @@
    "status": "raus"
   },
   "hersteller-leapmotor:leapmotor-b03x": {
-   "eff": 282.06,
+   "eff": 309.83,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14526,8 +16119,9 @@
    "status": "raus"
   },
   "hersteller-leapmotor:leapmotor-b05": {
-   "eff": 315.39,
+   "eff": 343.17,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14545,8 +16139,9 @@
    "status": "raus"
   },
   "hersteller-leapmotor:leapmotor-b10-bev": {
-   "eff": 345.67,
+   "eff": 373.44,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14564,8 +16159,9 @@
    "status": "raus"
   },
   "hersteller-leapmotor:leapmotor-c10-bev": {
-   "eff": 395.64,
+   "eff": 423.42,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14583,8 +16179,9 @@
    "status": "raus"
   },
   "hersteller-leapmotor:leapmotor-c10-bev-awd": {
-   "eff": 446.5,
+   "eff": 474.28,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14602,8 +16199,9 @@
    "status": "raus"
   },
   "hersteller-leapmotor:leapmotor-t03": {
-   "eff": 182.33,
+   "eff": 210.11,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14621,8 +16219,9 @@
    "status": "raus"
   },
   "hersteller-mg:mg4-ev-64-kwh-premium": {
-   "eff": 299.0,
+   "eff": 315.67,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14640,8 +16239,9 @@
    "status": "raus"
   },
   "hersteller-mg:mgs5-ev-comfort-standard-range": {
-   "eff": 259.0,
+   "eff": 275.67,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14659,8 +16259,9 @@
    "status": "raus"
   },
   "hersteller-mg:mgs6-ev-77-kwh-luxury": {
-   "eff": 399.0,
+   "eff": 415.67,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14678,8 +16279,9 @@
    "status": "raus"
   },
   "hersteller-mini:mini-aceman-e": {
-   "eff": 353.24,
+   "eff": 381.02,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14697,8 +16299,9 @@
    "status": "raus"
   },
   "hersteller-mini:mini-countryman-e": {
-   "eff": 371.34,
+   "eff": 399.11,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14715,9 +16318,70 @@
    "source": "hersteller-mini",
    "status": "raus"
   },
-  "hersteller-opel:opel-astra-sports-tourer-start": {
-   "eff": 371.61,
+  "hersteller-opel:astra-sports-tourer-start-elektromotor": {
+   "eff": 399.39,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 399.39,
+     "rate": 218.83
+    }
+   ],
+   "id": "hersteller-opel:astra-sports-tourer-start-elektromotor",
+   "lastSeen": "2026-12-22",
+   "link": "https://store.opel.de/offers",
+   "model": "Astra Sports Tourer Start Elektromotor",
+   "rate": 218.83,
+   "reason": "Foerderung eingerechnet",
+   "source": "hersteller-opel",
+   "status": "raus"
+  },
+  "hersteller-opel:corsa-yes-elektromotor": {
+   "eff": 373.3,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 373.3,
+     "rate": 192.74
+    }
+   ],
+   "id": "hersteller-opel:corsa-yes-elektromotor",
+   "lastSeen": "2026-12-22",
+   "link": "https://store.opel.de/offers",
+   "model": "Corsa YES Elektromotor",
+   "rate": 192.74,
+   "reason": "Foerderung eingerechnet",
+   "source": "hersteller-opel",
+   "status": "raus"
+  },
+  "hersteller-opel:mokka-gse-electric": {
+   "eff": 494.98,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
+   "history": [
+    {
+     "d": "2026-12-22",
+     "eff": 494.98,
+     "rate": 314.42
+    }
+   ],
+   "id": "hersteller-opel:mokka-gse-electric",
+   "lastSeen": "2026-12-22",
+   "link": "https://store.opel.de/offers",
+   "model": "Mokka GSE Electric",
+   "rate": 314.42,
+   "reason": "Foerderung eingerechnet",
+   "source": "hersteller-opel",
+   "status": "raus"
+  },
+  "hersteller-opel:opel-astra-sports-tourer-start": {
+   "eff": 239.66,
+   "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14735,8 +16399,9 @@
    "status": "raus"
   },
   "hersteller-opel:opel-corsa-yes": {
-   "eff": 345.52,
+   "eff": 213.57,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14754,8 +16419,9 @@
    "status": "raus"
   },
   "hersteller-opel:opel-mokka-gse": {
-   "eff": 467.2,
+   "eff": 335.25,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14773,8 +16439,9 @@
    "status": "raus"
   },
   "hersteller-peugeot:peugeot-e-208-gti": {
-   "eff": null,
+   "eff": 305.83,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14787,13 +16454,14 @@
    "link": "https://www.peugeot.de/kaufen/aktuelle-angebote/leasing-angebote.html",
    "model": "PEUGEOT E-208 GTi",
    "rate": 285.0,
-   "reason": "zu teuer (eff 285.0)",
+   "reason": "zu teuer (eff 305.83)",
    "source": "hersteller-peugeot",
    "status": "raus"
   },
   "hersteller-peugeot:peugeot-e-3008": {
-   "eff": null,
+   "eff": 425.83,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14806,13 +16474,14 @@
    "link": "https://www.peugeot.de/kaufen/aktuelle-angebote/leasing-angebote.html",
    "model": "PEUGEOT E-3008",
    "rate": 405.0,
-   "reason": "zu teuer (eff 405.0)",
+   "reason": "zu teuer (eff 425.83)",
    "source": "hersteller-peugeot",
    "status": "raus"
   },
   "hersteller-peugeot:peugeot-e-308": {
-   "eff": null,
+   "eff": 465.83,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14825,13 +16494,14 @@
    "link": "https://www.peugeot.de/kaufen/aktuelle-angebote/leasing-angebote.html",
    "model": "PEUGEOT E-308",
    "rate": 445.0,
-   "reason": "zu teuer (eff 445.0)",
+   "reason": "zu teuer (eff 465.83)",
    "source": "hersteller-peugeot",
    "status": "raus"
   },
   "hersteller-peugeot:peugeot-e-308-sw": {
-   "eff": null,
+   "eff": 485.83,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14844,13 +16514,14 @@
    "link": "https://www.peugeot.de/kaufen/aktuelle-angebote/leasing-angebote.html",
    "model": "PEUGEOT E-308 SW",
    "rate": 465.0,
-   "reason": "zu teuer (eff 465.0)",
+   "reason": "zu teuer (eff 485.83)",
    "source": "hersteller-peugeot",
    "status": "raus"
   },
   "hersteller-peugeot:peugeot-e-5008": {
-   "eff": null,
+   "eff": 475.83,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14863,13 +16534,14 @@
    "link": "https://www.peugeot.de/kaufen/aktuelle-angebote/leasing-angebote.html",
    "model": "PEUGEOT E-5008",
    "rate": 455.0,
-   "reason": "zu teuer (eff 455.0)",
+   "reason": "zu teuer (eff 475.83)",
    "source": "hersteller-peugeot",
    "status": "raus"
   },
   "hersteller-peugeot:peugeot-e-rifter-l1": {
-   "eff": null,
+   "eff": 285.83,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -14887,8 +16559,9 @@
    "status": "offen"
   },
   "hersteller-peugeot:peugeot-e-traveller-l2": {
-   "eff": null,
+   "eff": 559.83,
    "firstSeen": "2026-12-22",
+   "geschaetzt": true,
    "history": [
     {
      "d": "2026-12-22",
@@ -15084,6 +16757,21 @@
     "raus": 375,
     "weg": 114
    }
+  },
+  {
+   "d": "2026-12-22",
+   "fehler": null,
+   "geprueft": 57,
+   "kandidaten": 328,
+   "modell": "gemini-flash-lite-latest",
+   "offen_rest": 0,
+   "status": {
+    "anfragen": 29,
+    "offen": 68,
+    "passt": 5,
+    "raus": 412,
+    "weg": 112
+   }
   }
  ],
  "seiten": {
@@ -15162,9 +16850,9 @@
      "laufzeit_monate": null,
      "privat": null,
      "ps": null,
-     "rate": 149.0,
+     "rate": 149,
      "reichweite_km": null,
-     "variante": "Fiat Grande Panda"
+     "variante": "Fiat Grande Panda Elektro"
     },
     {
      "anzahlung_eur": null,
@@ -15177,9 +16865,9 @@
      "laufzeit_monate": null,
      "privat": null,
      "ps": null,
-     "rate": 149.0,
+     "rate": 149,
      "reichweite_km": null,
-     "variante": "Fiat 500"
+     "variante": "Fiat 500 Elektro"
     },
     {
      "anzahlung_eur": null,
@@ -15192,27 +16880,12 @@
      "laufzeit_monate": null,
      "privat": null,
      "ps": null,
-     "rate": 199.0,
+     "rate": 199,
      "reichweite_km": null,
-     "variante": "Fiat 600"
-    },
-    {
-     "anzahlung_eur": null,
-     "bev": true,
-     "einmalkosten_eur": null,
-     "finanzierung": false,
-     "foerderung_eingerechnet": null,
-     "id": "hersteller-fiat",
-     "km_jahr": null,
-     "laufzeit_monate": null,
-     "privat": null,
-     "ps": null,
-     "rate": 199.0,
-     "reichweite_km": null,
-     "variante": "Fiat Qubo L"
+     "variante": "Fiat 600 Elektro"
     }
    ],
-   "hash": "677580eb0df7f48206347bd12f443d6a6c1d2da3"
+   "hash": "0559edc0108884fd8c6ac513cf05caf89183a411"
   },
   "hersteller-hyundai": {
    "angebote": [
@@ -15611,7 +17284,7 @@
   "hersteller-opel": {
    "angebote": [
     {
-     "anzahlung_eur": 5500.0,
+     "anzahlung_eur": 5500,
      "bev": true,
      "einmalkosten_eur": null,
      "finanzierung": false,
@@ -15623,10 +17296,10 @@
      "ps": 136,
      "rate": 192.74,
      "reichweite_km": null,
-     "variante": "Opel Corsa YES"
+     "variante": "Corsa YES Elektromotor"
     },
     {
-     "anzahlung_eur": 5500.0,
+     "anzahlung_eur": 5500,
      "bev": true,
      "einmalkosten_eur": null,
      "finanzierung": false,
@@ -15638,10 +17311,10 @@
      "ps": 156,
      "rate": 218.83,
      "reichweite_km": null,
-     "variante": "Opel Astra Sports Tourer Start"
+     "variante": "Astra Sports Tourer Start Elektromotor"
     },
     {
-     "anzahlung_eur": 5500.0,
+     "anzahlung_eur": 5500,
      "bev": true,
      "einmalkosten_eur": null,
      "finanzierung": false,
@@ -15653,10 +17326,10 @@
      "ps": 281,
      "rate": 314.42,
      "reichweite_km": null,
-     "variante": "Opel Mokka GSE"
+     "variante": "Mokka GSE Electric"
     }
    ],
-   "hash": "2b3be4b1fc58431b43f540c54e6bf49933e2773b"
+   "hash": "3ca209dc8babe3063f85f05240abfd32151f0488"
   },
   "hersteller-peugeot": {
    "angebote": [
@@ -15774,7 +17447,7 @@
   },
   "hersteller-skoda": {
    "angebote": [],
-   "hash": "6923d3e04c8ead5480ee3a915219b0ecd0393584"
+   "hash": "8c3436a0f46b794c04a0df26b677b465c14fe4aa"
   },
   "hersteller-smart": {
    "angebote": [],
