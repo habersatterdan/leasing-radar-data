@@ -1,5 +1,13 @@
 {
- "alarms": [],
+ "alarms": [
+  {
+   "active": true,
+   "label": "unter 250",
+   "max_eff": 250,
+   "muster": "*",
+   "require_passt": false
+  }
+ ],
  "deals": {
   "006620277009ec1f": {
    "alarm": null,
