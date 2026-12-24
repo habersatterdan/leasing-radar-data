@@ -2,6 +2,13 @@
  "alarms": [
   {
    "active": true,
+   "label": "Cupra",
+   "max_eff": 300,
+   "muster": "cupra",
+   "require_passt": false
+  },
+  {
+   "active": true,
    "label": "unter 250",
    "max_eff": 250,
    "muster": "*",
