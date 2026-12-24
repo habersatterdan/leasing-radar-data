@@ -16,20 +16,20 @@
   "last_rate": 179.0
  },
  {
+  "id": "a2bcd4f9964b994f",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-grande-panda-elektro-113-ps-iconallwetterreifen-3715feb4f7d88d43c36e45fd3ec13560-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 197.0
+ },
+ {
   "id": "a15241da6474cb16",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/citroen-c3-bf0c18841402a28c894d4f6eac75af52-p/?offer_months=48",
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 220.0
- },
- {
-  "id": "cf6a258dd70a6ca4",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/nissan-pixo-engage-27-kwh-60-kw-82-ps-259-km-reich-71ebe32eadbdff1562b681c290e3ffd6-p/?offer_months=48",
-  "first_seen": "2026-11-29T18:47:17",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 220.08
  },
  {
   "id": "7dd1aa6e2094ca43",
@@ -46,6 +46,14 @@
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 238.0
+ },
+ {
+  "id": "1d22e04fbb90b7bd",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-inster-select-i-49-kwh-i-navi-i-rckfahrkamera-i-9710b58dd88555f8725c817cbf43d7ea-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 241.18
  },
  {
   "id": "4e442ec8aceb2c83",
@@ -70,6 +78,14 @@
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 263.55
+ },
+ {
+  "id": "17028ea1db5ec5ed",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-e-up-edition-ccsrfkephshzalu-14ba7c45c518668b104e2f66827ede01-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 263.0
  },
  {
   "id": "43d6d72e8b4deadb",
@@ -120,20 +136,20 @@
   "last_rate": 287.0
  },
  {
+  "id": "b745eed8aae0efb8",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-5-roland-garros-150-comfort-range-leasing-privat-1ce3df6e67452343f9f5855ab81b2b8d-p/?offer_months=36",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 289.38
+ },
+ {
   "id": "a34ea1660a8e609c",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/kia-ev2-b6a5048a57fdd01de0c0a849e3e80758-p/?offer_months=48",
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 294.12
- },
- {
-  "id": "1cf2e33b25217fcf",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-r-5-evolution-120-urban-r-gjrshzsofort-c6d5c0dfc7eb219e89adec26f7ec5cc9-p/?offer_months=60",
-  "first_seen": "2026-11-29T18:47:17",
-  "last_seen": "2026-12-18T10:30:04",
-  "last_rate": 299.0
  },
  {
   "id": "fcd36b23fa558523",
@@ -184,6 +200,14 @@
   "last_rate": 307.8
  },
  {
+  "id": "4ebc4cb5f723d7ff",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-r5-34cd34fdf3bdaef49c8d5c900822c17b-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 316.3
+ },
+ {
   "id": "fed2cc47e3838202",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id3-pro-62kwhledccse-soundapp-connect-a20fea113c2be4fc220c16ac8a65c920-p/?offer_months=48",
@@ -198,6 +222,14 @@
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 239.0
+ },
+ {
+  "id": "2c2cfc5a0def408d",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/mazda-cx-6e-a4227e123abfb5950402dcc9c7830ba9-p/?offer_months=60",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 399.88
  },
  {
   "id": "d7cfe2bac940cb67",
@@ -248,12 +280,44 @@
   "last_rate": 599.0
  },
  {
+  "id": "7cc34cee5facf7a5",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-s6-e-tron-69adafc798ff235ef07bb74eb5962cf4-p/?offer_months=24",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 616.0
+ },
+ {
+  "id": "63d464cea43ab481",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-s6-e-tron-36308df84fe377d7318eeb758bec5b68-p/?offer_months=24",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 638.0
+ },
+ {
+  "id": "3a4981c07db18483",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-ioniq-9-ff0579c77a5f67ccd4d04dae581464e5-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 789.0
+ },
+ {
   "id": "b93070fa9aa48d7c",
   "source": "lkc-gebraucht",
   "link": "http://www.leasingkostencheck.de/leasingangebot/kia-ev9-gt-line-awd-panoramaglasdach-head-up-display-3e2505b812f6169465566271710988b6-p/?offer_months=60",
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 939.0
+ },
+ {
+  "id": "c0470c431aaac97d",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/bmw-ix-eaa41dbe044ab1fc336f95486c7d98e2-p/?offer_months=48",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 1049.0
  },
  {
   "id": "a7629f326d4a599b",
@@ -296,12 +360,20 @@
   "last_rate": 340.0
  },
  {
-  "id": "31c7049b1e0e6400",
+  "id": "27b48df4e734bf69",
   "source": "leasingmarkt-e-auto-gebraucht",
-  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-r4/12186333?adVariant=34425162&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1935%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A65%257D",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_4/13362012?adVariant=40228490&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1871%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A61%257D",
   "first_seen": "2026-11-29T18:47:17",
-  "last_seen": "2026-12-17T10:30:05",
-  "last_rate": 394.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 358.0
+ },
+ {
+  "id": "a551882b6cf846e8",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13308825?adVariant=38337924&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1871%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A59%257D",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 354.0
  },
  {
   "id": "9867fe05b9d833b9",
@@ -310,14 +382,6 @@
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 396.0
- },
- {
-  "id": "189e80357cc4d79e",
-  "source": "leasingmarkt-e-auto-gebraucht",
-  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_5/13261904?adVariant=36752690&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1890%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A75%257D",
-  "first_seen": "2026-11-29T18:47:17",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 393.0
  },
  {
   "id": "695bbfcda58c5252",
@@ -344,12 +408,60 @@
   "last_rate": 399.0
  },
  {
-  "id": "7cef8418282c01b3",
-  "source": "goleasy-abo-e-auto",
-  "link": "https://www.goleasy.de/inserate?dl=c6ca19f3-b47e-4f46-98c5-740156cdf16b",
+  "id": "3d878cc7cef0ac75",
+  "source": "goleasy-privat-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=d36759eb-e988-4db7-b374-f8fc49e9e30d",
   "first_seen": "2026-11-29T18:47:17",
-  "last_seen": "2026-12-18T10:30:04",
-  "last_rate": 383.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 89.0
+ },
+ {
+  "id": "c54272e9675ef86e",
+  "source": "goleasy-privat-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=2398a09e-4bd9-44b3-8bf7-ee9ec0ec4857",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 80.66
+ },
+ {
+  "id": "4bcba8ce2edaa5ff",
+  "source": "goleasy-privat-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=afb510c4-4adc-4698-8a7b-ecbc53b72e4d",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 105.86
+ },
+ {
+  "id": "8881dfe7bd5ac45c",
+  "source": "goleasy-privat-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=b487078d-1de1-4e96-b680-503c29228fd7",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 139.0
+ },
+ {
+  "id": "9cdf171363b324f2",
+  "source": "goleasy-privat-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=ec7b8445-10f5-4df0-96c0-6492cb27f0c8",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 139.0
+ },
+ {
+  "id": "29e216b07928047e",
+  "source": "goleasy-privat-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=2ff588d3-6176-41c9-942a-bd45be90a030",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 156.13
+ },
+ {
+  "id": "25abe4906a32ae30",
+  "source": "goleasy-privat-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=48b025c0-b811-4905-91a7-971825fec1d4",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 160.97
  },
  {
   "id": "c29c3619694e8030",
@@ -368,6 +480,14 @@
   "last_rate": 620.0
  },
  {
+  "id": "c765adf3c5c563d3",
+  "source": "goleasy-abo-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=a75f3f07-ac14-423d-b968-685ae4c57511",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 757.0
+ },
+ {
   "id": "c15f51bc249c41c7",
   "source": "goleasy-abo-e-auto",
   "link": "https://www.goleasy.de/inserate?dl=6c2976c0-6eb3-4166-b55d-aa5b4df36667",
@@ -381,6 +501,14 @@
   "link": "https://www.goleasy.de/inserate?dl=d3081f17-5504-438c-b36d-8c2905d54d71",
   "first_seen": "2026-11-29T18:47:17",
   "last_seen": "2026-12-18T10:30:04",
+  "last_rate": 829.0
+ },
+ {
+  "id": "538fd6a65559bb0d",
+  "source": "goleasy-abo-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=b3adec5a-f50c-4c88-9d44-b35efa83d76f",
+  "first_seen": "2026-11-29T18:47:17",
+  "last_seen": "2026-12-23T10:30:05",
   "last_rate": 829.0
  },
  {
@@ -400,12 +528,12 @@
   "last_rate": 739.0
  },
  {
-  "id": "ef22093e23708053",
-  "source": "finn-elektro",
-  "link": "https://www.finn.com/de-DE/models/byd/dolphin?fuels=Elektro",
-  "first_seen": "2026-11-29T18:47:17",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 309.0
+  "id": "71c5a7bb93eef202",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/mg-s5-49-kwh-comfort-standard-range-5dc2b3f6bade075004a34227571c7309-p/?offer_months=60",
+  "first_seen": "2026-11-29T19:10:15",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 259.0
  },
  {
   "id": "0a2b0d912fb5cab6",
@@ -432,12 +560,12 @@
   "last_rate": 169.0
  },
  {
-  "id": "e3bd99d1760a6958",
+  "id": "5c8ea6c8b91eff6d",
   "source": "leasingmarkt-e-auto-neu-privat",
-  "link": "https://www.leasingmarkt.de/leasing/pkw/fiat-grande_panda/13326154?adVariant=38624452&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3040%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A14%257D",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/citroen-e_c3/13386648?adVariant=40322287&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2980%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A8%257D",
   "first_seen": "2026-11-29T19:10:15",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 229.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 189.0
  },
  {
   "id": "3f6a472ffc46071a",
@@ -446,14 +574,6 @@
   "first_seen": "2026-11-29T19:10:15",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 238.0
- },
- {
-  "id": "e64f3a36a64189b2",
-  "source": "leasingmarkt-e-auto-neu-privat",
-  "link": "https://www.leasingmarkt.de/leasing/pkw/fiat-grande_panda/13353831?adVariant=39643338&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3036%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A16%257D",
-  "first_seen": "2026-11-29T19:10:15",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 239.0
  },
  {
   "id": "fc309a68b9c1a09f",
@@ -520,12 +640,36 @@
   "last_rate": 239.0
  },
  {
+  "id": "d22bda460c15f1ac",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/cupra-tavascan-4d7e33aad109f348092d355bfd4f150d-p/?offer_months=48",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 449.0
+ },
+ {
+  "id": "1ee30ccf80db294a",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/skoda-enyaq-8c0d3529810a84e087e2a4d90ac74f21-p/?offer_months=48",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 598.0
+ },
+ {
   "id": "fe0ff662f3c51c96",
   "source": "leasingmarkt-e-auto-gebraucht",
   "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13413521?adVariant=41333370&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1890%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A37%257D",
   "first_seen": "2026-11-30T15:50:03",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": 301.0
+ },
+ {
+  "id": "bde4d66fba6c367a",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13030146?adVariant=35878159&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1871%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A42%257D",
+  "first_seen": "2026-11-30T15:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 329.0
  },
  {
   "id": "b3e2860b5cfb4a82",
@@ -542,14 +686,6 @@
   "first_seen": "2026-11-30T15:50:03",
   "last_seen": "2026-12-19T10:30:05",
   "last_rate": 245.0
- },
- {
-  "id": "e048e9b006115f5e",
-  "source": "goleasy-privat-e-auto",
-  "link": "https://www.goleasy.de/inserate?dl=ec5bf228-981e-4b22-8396-ec7b85d60d1b",
-  "first_seen": "2026-11-30T15:50:03",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 210.32
  },
  {
   "id": "47538e38632a2bc8",
@@ -616,14 +752,6 @@
   "last_rate": 309.0
  },
  {
-  "id": "b74f45e99ca372a1",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-r5-8c70287d92e524c8ee66a50dac82576b-p/?offer_months=60",
-  "first_seen": "2026-12-01T04:50:03",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 315.0
- },
- {
   "id": "6b357dd1675c10dc",
   "source": "lkc-gebraucht",
   "link": "http://www.leasingkostencheck.de/leasingangebot/renault-twingo-29c993c8d418eabb45b46eb2f2e3ca0a-p/?offer_months=60",
@@ -632,20 +760,12 @@
   "last_rate": 285.0
  },
  {
-  "id": "e4c56523dc18612d",
+  "id": "66b2dece0ac69db0",
   "source": "lkc-gebraucht",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/bmw-ix2-39077a0b085c5f494e3e879ff6b819da-p/?offer_months=48",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-q4-e-tron-73cea31919610d50796bb7ec17e0003e-p/?offer_months=48",
   "first_seen": "2026-12-01T04:50:03",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 499.0
- },
- {
-  "id": "4a1b80b75ac8c49f",
-  "source": "lkc-gebraucht",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/bmw-i5-79f39733ea2d616ff0bd56d8027ed3b4-p/?offer_months=48",
-  "first_seen": "2026-12-01T04:50:03",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 689.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 429.0
  },
  {
   "id": "5fcdc0b3ce518e32",
@@ -664,12 +784,12 @@
   "last_rate": 285.0
  },
  {
-  "id": "556e3b9877886cb6",
+  "id": "52601d59ca8500b8",
   "source": "leasingmarkt-e-auto-neu-privat",
-  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_3/13296803?adVariant=37756055&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3168%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A61%257D",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_3/13414472?adVariant=41332952&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2965%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A49%257D",
   "first_seen": "2026-12-01T04:50:03",
-  "last_seen": "2026-12-17T10:30:05",
-  "last_rate": 265.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 266.0
  },
  {
   "id": "c3611804758a5b8f",
@@ -694,6 +814,14 @@
   "first_seen": "2026-12-01T15:50:03",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 269.0
+ },
+ {
+  "id": "e49aa21557050f13",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-ioniq-3-trend-i-sitzheizung-i-regensensor-i-led-8c8898600f42863412ba7a31f79543fd-p/?offer_months=48",
+  "first_seen": "2026-12-01T15:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 275.63
  },
  {
   "id": "538ad714ce5f0036",
@@ -728,6 +856,14 @@
   "last_rate": 269.0
  },
  {
+  "id": "0dcc2fca0f1e5e33",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-inster/13410469?adVariant=41423243&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2965%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A17%257D",
+  "first_seen": "2026-12-01T15:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 228.03
+ },
+ {
   "id": "19f3ec9e01545a05",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id3-pro-electric-107kw-lednaviklimapdc-9dde7ba5539e0167a07e2387823db9a7-p/?offer_months=48",
@@ -758,14 +894,6 @@
   "first_seen": "2026-12-02T04:50:03",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 79.38
- },
- {
-  "id": "8e3fad5b0f2a780e",
-  "source": "lkc-gebraucht",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-sq6-e-tron-7a217fabe29699137fe71448826017fd-p/?offer_months=36",
-  "first_seen": "2026-12-02T15:50:03",
-  "last_seen": "2026-12-22T10:30:04",
-  "last_rate": 813.0
  },
  {
   "id": "08ba6884335b4ac3",
@@ -824,6 +952,14 @@
   "last_rate": 299.0
  },
  {
+  "id": "c87207bfd9f65ed3",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/nissan-pixo-engage-27-kwh-60-kw-82-ps-259-km-reich-cc561512e4940dbffd6d492c7a42fdcc-p/?offer_months=48",
+  "first_seen": "2026-12-03T15:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 220.08
+ },
+ {
   "id": "eac0f815f502509e",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/vw-idpolo-badc82261c1c8dbf63644c73032bed10-p/?offer_months=48",
@@ -848,6 +984,38 @@
   "last_rate": 788.0
  },
  {
+  "id": "64d611085731e2f0",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-megane-e-tech-07c9234a093be74144702fa15212d55b-p/?offer_months=48",
+  "first_seen": "2026-12-04T04:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 269.0
+ },
+ {
+  "id": "1530bdf3485415d7",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/citroen-c3-aircross-ab6bd4cb77806f80843a9591e5a2df65-p/?offer_months=60",
+  "first_seen": "2026-12-04T04:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 296.57
+ },
+ {
+  "id": "553572f23145a789",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-megane_e_tech/13426424?adVariant=41621643&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1871%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A26%257D",
+  "first_seen": "2026-12-04T04:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 269.0
+ },
+ {
+  "id": "8eb66210fd9f7a9a",
+  "source": "goleasy-privat-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=ea517f85-f9e6-46a8-938c-83212d44e9d1",
+  "first_seen": "2026-12-04T04:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 169.0
+ },
+ {
   "id": "553302552fdd29ee",
   "source": "goleasy-privat-e-auto",
   "link": "https://www.goleasy.de/inserate?dl=2fde03bc-9048-4d9c-8113-0b4a497c6d32",
@@ -856,12 +1024,28 @@
   "last_rate": 385.0
  },
  {
+  "id": "51e88566c459c2ea",
+  "source": "goleasy-privat-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=5f01282c-bd12-4f26-b30d-499f91f47b3e",
+  "first_seen": "2026-12-04T04:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 142.91
+ },
+ {
   "id": "6ff7c87e80810387",
   "source": "goleasy-abo-e-auto",
   "link": "https://www.goleasy.de/inserate?dl=60cc0668-a4c9-4897-a37e-99d1ddeeacef",
   "first_seen": "2026-12-04T04:50:03",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": 365.0
+ },
+ {
+  "id": "4c4bfacd38085258",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-megane-e-tech-equilibre-ev40-ccs-acc-kamera-efe431b48ee493b8d60a2c41af97ab2d-p/?offer_months=48",
+  "first_seen": "2026-12-04T15:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 269.0
  },
  {
   "id": "bc5235e84b85537b",
@@ -894,6 +1078,14 @@
   "first_seen": "2026-12-04T15:50:03",
   "last_seen": "2026-12-20T10:30:04",
   "last_rate": 196.46
+ },
+ {
+  "id": "d3269a2062abc2e6",
+  "source": "goleasy-privat-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=db5b11b1-a2e0-4c43-8aa2-bdf78100ce19",
+  "first_seen": "2026-12-04T15:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 129.0
  },
  {
   "id": "767563e5b6dd8473",
@@ -984,6 +1176,14 @@
   "last_rate": 284.42
  },
  {
+  "id": "06502256c8a5a16f",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-expression-electric-70-pdcklimaleddab-04a0470c45a081936aba509e555e2442-p/?offer_months=60",
+  "first_seen": "2026-12-06T04:50:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 219.0
+ },
+ {
   "id": "6e1a77c1cfa9c9fd",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/cupra-born-360-navi-sitzlenkhzg-dda0fb9d7261df5c75fb2c20e29d6003-p/?offer_months=48",
@@ -1048,6 +1248,46 @@
   "last_rate": null
  },
  {
+  "id": "298a2ebd663c0638",
+  "source": "goleasy-marke-byd",
+  "link": "https://www.goleasy.de/inserate?dl=743327ce-2128-47df-a353-cbffe5a1488b",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 159.0
+ },
+ {
+  "id": "db334710ef88e780",
+  "source": "goleasy-marke-byd",
+  "link": "https://www.goleasy.de/inserate?dl=1d9a9315-c355-4f88-a3c6-b74f11bba3f7",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 265.5
+ },
+ {
+  "id": "6ed490848f619e36",
+  "source": "goleasy-marke-byd",
+  "link": "https://www.goleasy.de/inserate?dl=a5920e45-4289-4070-95b9-6b2cd03a41a6",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 266.0
+ },
+ {
+  "id": "81f3a29ff49cefaf",
+  "source": "goleasy-marke-byd",
+  "link": "https://www.goleasy.de/inserate?dl=95351c3a-15ff-45de-b17c-5d63eb94d7bb",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 297.05
+ },
+ {
+  "id": "ff672efb23ffa561",
+  "source": "goleasy-marke-byd",
+  "link": "https://www.goleasy.de/inserate?dl=e4e09965-0fa2-420e-8f8e-1e02dda669e4",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 302.58
+ },
+ {
   "id": "218f0b86447b4c9d",
   "source": "goleasy-marke-byd",
   "link": "https://www.goleasy.de/inserate?dl=85db7cfd-5005-4b19-9fc5-d2b4a4073bf6",
@@ -1062,6 +1302,30 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 335.67
+ },
+ {
+  "id": "314127ad82a35f4e",
+  "source": "goleasy-marke-byd",
+  "link": "https://www.goleasy.de/inserate?dl=f073e1b3-67ec-48ab-8ad5-a981e4f1ba33",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 376.77
+ },
+ {
+  "id": "a063634bd40845c6",
+  "source": "goleasy-marke-byd",
+  "link": "https://www.goleasy.de/inserate?dl=6a6799da-7e23-4562-9e5d-564e30445240",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 381.03
+ },
+ {
+  "id": "08b18ff601294667",
+  "source": "goleasy-marke-byd",
+  "link": "https://www.goleasy.de/inserate?dl=d63ec3d7-5771-4284-8800-f27fc05d6a76",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 382.5
  },
  {
   "id": "54bea228d20ba7c3",
@@ -1088,28 +1352,12 @@
   "last_rate": 209.0
  },
  {
-  "id": "8c1867deaf7159ee",
-  "source": "goleasy-marke-fiat",
-  "link": "https://www.goleasy.de/inserate?dl=54384ea3-83fe-4bce-88a5-68b3637c3b7a",
-  "first_seen": "2026-12-06T10:35:58",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 212.34
- },
- {
   "id": "9ad193269eae4d79",
   "source": "goleasy-marke-fiat",
   "link": "https://www.goleasy.de/inserate?dl=d1b74386-b287-4c4c-b870-176bc9795eb8",
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 213.0
- },
- {
-  "id": "6a0cea1f13998e71",
-  "source": "goleasy-marke-fiat",
-  "link": "https://www.goleasy.de/inserate?dl=e8bbc121-095c-4ff0-814a-4b2aca8030af",
-  "first_seen": "2026-12-06T10:35:58",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 214.0
  },
  {
   "id": "626ff07c2922ca80",
@@ -1152,6 +1400,38 @@
   "last_rate": 91.5
  },
  {
+  "id": "0a3987312673ff89",
+  "source": "goleasy-marke-citroen",
+  "link": "https://www.goleasy.de/inserate?dl=3b1e0e50-4ed5-4797-aed1-df8984ba0b6d",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 137.0
+ },
+ {
+  "id": "f9343f7956ed0bbd",
+  "source": "goleasy-marke-citroen",
+  "link": "https://www.goleasy.de/inserate?dl=f20440a4-52ad-48fa-ba92-b22d9b2eb5e8",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 145.97
+ },
+ {
+  "id": "89328f2ece4e3db5",
+  "source": "goleasy-marke-citroen",
+  "link": "https://www.goleasy.de/inserate?dl=b9d4e590-36f2-41b0-8777-70a043ba5218",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 165.72
+ },
+ {
+  "id": "4aced8a14367124f",
+  "source": "goleasy-marke-citroen",
+  "link": "https://www.goleasy.de/inserate?dl=8b9423f3-04f2-41d3-bdbf-d0f4ba94f166",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 168.11
+ },
+ {
   "id": "d1824a493ace27dc",
   "source": "goleasy-marke-citroen",
   "link": "https://www.goleasy.de/inserate?dl=20dd2bf9-fefb-4c6d-bb21-9a8fbd581629",
@@ -1192,12 +1472,28 @@
   "last_rate": 196.22
  },
  {
-  "id": "aaef610167cd2986",
-  "source": "goleasy-marke-opel",
-  "link": "https://www.goleasy.de/inserate?dl=1442776f-8874-4897-bf06-13a00e2497ec",
+  "id": "acbc4f7c23b81c6e",
+  "source": "goleasy-marke-citroen",
+  "link": "https://www.goleasy.de/inserate?dl=f3e48e5a-34a4-492b-a2ec-97b0cb94a129",
   "first_seen": "2026-12-06T10:35:58",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 248.89
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 202.09
+ },
+ {
+  "id": "fd02a3e1b462101e",
+  "source": "goleasy-marke-citroen",
+  "link": "https://www.goleasy.de/inserate?dl=a446418b-59b0-4f7f-995a-53395230aecf",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 202.51
+ },
+ {
+  "id": "792fc882905f67b2",
+  "source": "goleasy-marke-citroen",
+  "link": "https://www.goleasy.de/inserate?dl=86c280e1-690f-44e7-a0c1-2f4a3b73fa6e",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 205.0
  },
  {
   "id": "877c986e7fc5980e",
@@ -1214,6 +1510,14 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 281.49
+ },
+ {
+  "id": "8f5b0bc818d38b6a",
+  "source": "goleasy-marke-opel",
+  "link": "https://www.goleasy.de/inserate?dl=ca18f74d-a3ec-4675-a689-92fa2e6564ba",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 285.67
  },
  {
   "id": "6bf7e11c7b6908c1",
@@ -1344,20 +1648,12 @@
   "last_rate": 499.0
  },
  {
-  "id": "740777bbfc6daba7",
+  "id": "aaabff2a55fbf81c",
   "source": "goleasy-marke-renault",
-  "link": "https://www.goleasy.de/inserate?dl=97de2575-23a8-4ab3-ac0e-2d3c43fbbb41",
+  "link": "https://www.goleasy.de/inserate?dl=9fe5c53e-0ecb-4cbd-a9aa-811acc8c82cf",
   "first_seen": "2026-12-06T10:35:58",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 165.2
- },
- {
-  "id": "a2280c2d30d59f94",
-  "source": "goleasy-marke-renault",
-  "link": "https://www.goleasy.de/inserate?dl=b62a804b-7afe-4606-adee-878a1308b1bc",
-  "first_seen": "2026-12-06T10:35:58",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 168.68
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 149.0
  },
  {
   "id": "058d5e7ffa7d4110",
@@ -1432,6 +1728,14 @@
   "last_rate": 199.0
  },
  {
+  "id": "b0f161c954f976dd",
+  "source": "goleasy-marke-dacia",
+  "link": "https://www.goleasy.de/inserate?dl=72b37fc6-a4ed-4f54-804b-3f5cbd0d1470",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 209.0
+ },
+ {
   "id": "df427880cf8fa23f",
   "source": "goleasy-marke-dacia",
   "link": "https://www.goleasy.de/inserate?dl=4c35b8cf-7580-4e3a-a05e-6023e78e306a",
@@ -1470,6 +1774,22 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 259.0
+ },
+ {
+  "id": "34154c2e7671a3b8",
+  "source": "goleasy-marke-hyundai",
+  "link": "https://www.goleasy.de/inserate?dl=4a674f59-8577-445c-91a9-43e3bdfc5e0e",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 178.0
+ },
+ {
+  "id": "57bcf5af78a94f69",
+  "source": "goleasy-marke-hyundai",
+  "link": "https://www.goleasy.de/inserate?dl=c088f2cc-f647-4881-892c-3daa8dd6a8ac",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 181.37
  },
  {
   "id": "06911692a06adb28",
@@ -1518,22 +1838,6 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 230.9
- },
- {
-  "id": "af6ee5df36b84890",
-  "source": "goleasy-marke-hyundai",
-  "link": "https://www.goleasy.de/inserate?dl=a09dbebb-8acd-4816-8376-78e3402d3602",
-  "first_seen": "2026-12-06T10:35:58",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 249.79
- },
- {
-  "id": "5c6ebbb81e1c594e",
-  "source": "goleasy-marke-hyundai",
-  "link": "https://www.goleasy.de/inserate?dl=739237b6-23da-47ac-83bc-6516ab60c50d",
-  "first_seen": "2026-12-06T10:35:58",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 253.51
  },
  {
   "id": "035e94129ca2973d",
@@ -1648,6 +1952,14 @@
   "last_rate": 219.01
  },
  {
+  "id": "cc5cef803eaec98a",
+  "source": "goleasy-marke-mg",
+  "link": "https://www.goleasy.de/inserate?dl=eefa4910-4afd-4a55-a315-1c9f6819cc09",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 242.9
+ },
+ {
   "id": "d797981b50d7efd6",
   "source": "goleasy-marke-mg",
   "link": "https://www.goleasy.de/inserate?dl=8e198f44-b94f-4815-88ef-d9701b9e3d55",
@@ -1686,6 +1998,14 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 250.0
+ },
+ {
+  "id": "bdc63eb36e75c928",
+  "source": "goleasy-marke-mg",
+  "link": "https://www.goleasy.de/inserate?dl=1a9824d2-ba05-4a19-8e79-5f681ef7d567",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 243.3
  },
  {
   "id": "fa6174eb0145dc3b",
@@ -1782,6 +2102,14 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 318.0
+ },
+ {
+  "id": "bdd64e1a7c67d9c7",
+  "source": "goleasy-marke-skoda",
+  "link": "https://www.goleasy.de/inserate?dl=62727c34-55d3-455c-b4a2-37388a406d14",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 142.0
  },
  {
   "id": "96f4d1d051476d31",
@@ -1910,6 +2238,14 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 272.0
+ },
+ {
+  "id": "ab9bebb61be5d0d7",
+  "source": "goleasy-marke-cupra",
+  "link": "https://www.goleasy.de/inserate?dl=f5a12dc2-f8a9-4398-8921-a7235c822787",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 264.0
  },
  {
   "id": "76ca393bbb6e955b",
@@ -2230,6 +2566,14 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 340.87
+ },
+ {
+  "id": "3c49d0e0f3336b6c",
+  "source": "goleasy-marke-ford",
+  "link": "https://www.goleasy.de/inserate?dl=7eb63f11-fd78-4fea-92f6-891682f64f3d",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 346.51
  },
  {
   "id": "952ecb37e7444b27",
@@ -2744,12 +3088,68 @@
   "last_rate": 195.0
  },
  {
+  "id": "5fc57071774d65c9",
+  "source": "mivodo-elektro",
+  "link": "https://redirect.mivodo.com/?entity_id=64e069cc-cfa6-480a-9501-3cf41cb4f8d0&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 197.0
+ },
+ {
   "id": "561299258dbbf680",
   "source": "mivodo-elektro",
   "link": "https://redirect.mivodo.com/?entity_id=926fd5bf-4c6d-4e93-89e6-99b59557bffe&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-22T10:30:04",
   "last_rate": 255.0
+ },
+ {
+  "id": "fe72944aa31871ff",
+  "source": "mivodo-elektro",
+  "link": "https://redirect.mivodo.com/?entity_id=3d761058-2f3a-4a68-8aa2-a254e5b3ec44&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 205.0
+ },
+ {
+  "id": "da17f38e5facfd9b",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=12b77234-529d-4b89-8cea-a09fa1041fd2&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 265.5
+ },
+ {
+  "id": "b4b8393be7b4f5a0",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=6630458a-3bb8-435b-be90-e2881c38ead5&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 284.0
+ },
+ {
+  "id": "909f78f2b7f78d5a",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=e750c17d-ed65-49d1-8ef7-85d45833d045&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 286.9
+ },
+ {
+  "id": "1299afaf88949367",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=c36a8d26-6a97-4f6a-ba5e-84d09964bccf&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 297.05
+ },
+ {
+  "id": "fd6dae4946c168fc",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=b3169150-d5ad-4e0f-b215-c0b8270b9764&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 302.58
  },
  {
   "id": "5132e5951b6af93e",
@@ -2768,6 +3168,54 @@
   "last_rate": 364.0
  },
  {
+  "id": "f534c52d9cd5e46c",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=2de1d44d-d0dc-4a3c-9206-1ae95cc1b30d&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 376.77
+ },
+ {
+  "id": "53666b4bbf1c8170",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=df80a3b2-fdc4-4ebe-922e-7d1e9f63e9e6&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 381.03
+ },
+ {
+  "id": "495e3977dbf27418",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=449087a9-2639-411d-b4cf-dcd71284e079&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 382.5
+ },
+ {
+  "id": "bc913247d8e6a776",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=9b168a21-058f-47aa-9610-f9678797cb81&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 391.0
+ },
+ {
+  "id": "6675579f92f53959",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=32c6c520-c32f-4616-a4f3-771d53e718d0&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 400.84
+ },
+ {
+  "id": "f84647844dbcfaeb",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=a33ff81b-dd2f-4b2b-9aba-171b96f0ffc5&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 423.5
+ },
+ {
   "id": "1ade3982f0452129",
   "source": "mivodo-marke-byd",
   "link": "https://redirect.mivodo.com/?entity_id=ccade705-b258-4657-b02c-f9f87d16b25a&entity_type=vehicle_monthly_offer",
@@ -2776,12 +3224,28 @@
   "last_rate": 441.76
  },
  {
-  "id": "c641fcb726e56140",
+  "id": "88b7b88e1fb3babc",
   "source": "mivodo-marke-byd",
-  "link": "https://redirect.mivodo.com/?entity_id=19d64f2b-9529-44d9-ab6a-d43cb8ecf40f&entity_type=vehicle_monthly_offer",
+  "link": "https://redirect.mivodo.com/?entity_id=8fb5a471-8dfd-4285-8f88-6025dbe766fd&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-06T10:35:58",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 376.5
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 439.73
+ },
+ {
+  "id": "5becb503bb2061c9",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=0dcdfb60-7d4b-4967-bf00-28cf29270e6a&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 455.8
+ },
+ {
+  "id": "1e6f4c72eb7a45a4",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=45909e6f-533f-475f-b542-685927444744&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 465.04
  },
  {
   "id": "67446ce8f9a40d4d",
@@ -2790,6 +3254,14 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 476.07
+ },
+ {
+  "id": "720a0cd77fdbb9a4",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=d73a4b78-808d-44b7-9090-ef3d8dd0c4ac&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 490.12
  },
  {
   "id": "05eff9598ab38f06",
@@ -2816,6 +3288,14 @@
   "last_rate": 505.34
  },
  {
+  "id": "cdd852e79f377c15",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=6b8ab51b-4e05-4dff-8eba-54ac068fd49c&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 506.0
+ },
+ {
   "id": "351eee53ab02199b",
   "source": "mivodo-marke-byd",
   "link": "https://redirect.mivodo.com/?entity_id=c918c18e-8f7e-4f5a-aeb4-d0405cde2a4b&entity_type=vehicle_monthly_offer",
@@ -2830,6 +3310,14 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": 509.26
+ },
+ {
+  "id": "e4c10aa537af8dbf",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=c4b1b94c-e23f-492f-8e96-ac60090a8a5a&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 513.64
  },
  {
   "id": "1ec4426284d9c526",
@@ -2880,12 +3368,28 @@
   "last_rate": 239.0
  },
  {
+  "id": "d03df600b3960726",
+  "source": "mivodo-marke-fiat",
+  "link": "https://redirect.mivodo.com/?entity_id=ebdcfea0-8ed2-482d-b2af-51b5264f406b&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 238.0
+ },
+ {
   "id": "fbd1dbcb8f474f26",
   "source": "mivodo-marke-fiat",
   "link": "https://redirect.mivodo.com/?entity_id=5a657fab-3914-4857-8517-3dcd8d0f2868&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 256.0
+ },
+ {
+  "id": "3bceafaf925c07d2",
+  "source": "mivodo-marke-fiat",
+  "link": "https://redirect.mivodo.com/?entity_id=e0ca0588-f575-4368-b530-975d4eeef659&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 272.0
  },
  {
   "id": "49e1f570c4dcd33a",
@@ -2896,12 +3400,28 @@
   "last_rate": 220.0
  },
  {
-  "id": "2e22969dff3a228b",
+  "id": "1d2debeb4ea1c7dc",
   "source": "mivodo-marke-citroen",
-  "link": "https://redirect.mivodo.com/?entity_id=a7924365-6846-4a67-9c41-145b1beb1b20&entity_type=vehicle_monthly_offer",
+  "link": "https://redirect.mivodo.com/?entity_id=3d1e41b7-87a6-4e0f-96f1-545315a0f2ea&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-06T10:35:58",
-  "last_seen": "2026-12-17T10:30:05",
-  "last_rate": 283.56
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 230.1
+ },
+ {
+  "id": "9c407769641c5819",
+  "source": "mivodo-marke-citroen",
+  "link": "https://redirect.mivodo.com/?entity_id=1bd1d696-7f76-47be-ba29-6520b6cf75e6&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 253.85
+ },
+ {
+  "id": "e76e86ac3233dde0",
+  "source": "mivodo-marke-citroen",
+  "link": "https://redirect.mivodo.com/?entity_id=a33b19ce-e9cb-4f9f-ad28-222c38073342&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 257.76
  },
  {
   "id": "e980fd8d54baf7ed",
@@ -2910,6 +3430,22 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-22T10:30:04",
   "last_rate": 275.89
+ },
+ {
+  "id": "b11371c622ea2dfe",
+  "source": "mivodo-marke-citroen",
+  "link": "https://redirect.mivodo.com/?entity_id=e3454a43-bd6a-4dfd-837b-2ead20713868&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 279.02
+ },
+ {
+  "id": "beead768e1bb1dcb",
+  "source": "mivodo-marke-citroen",
+  "link": "https://redirect.mivodo.com/?entity_id=0e808b0a-7ee9-4c0c-9bd6-1096c188cea6&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 281.52
  },
  {
   "id": "9ca814c1aaef7863",
@@ -2974,6 +3510,14 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 295.67
+ },
+ {
+  "id": "112498c20a87f10a",
+  "source": "mivodo-marke-opel",
+  "link": "https://redirect.mivodo.com/?entity_id=caa049c9-68a9-4019-a60c-eee171c1956b&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 306.59
  },
  {
   "id": "bddc2ae71e7bff34",
@@ -3096,12 +3640,36 @@
   "last_rate": 452.0
  },
  {
+  "id": "d65d8b34288dd2d8",
+  "source": "mivodo-marke-renault",
+  "link": "https://redirect.mivodo.com/?entity_id=12388359-e0ce-479b-8da2-6069e2f58f86&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 231.49
+ },
+ {
   "id": "bd1bc3af678f51ea",
   "source": "mivodo-marke-renault",
   "link": "https://redirect.mivodo.com/?entity_id=c6ecb9b1-9729-4d37-8eaa-f531a9a7b274&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": 240.62
+ },
+ {
+  "id": "de5a29784abbe718",
+  "source": "mivodo-marke-renault",
+  "link": "https://redirect.mivodo.com/?entity_id=5555a6b1-492a-45cc-b534-995c32b3fa10&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 241.18
+ },
+ {
+  "id": "f08e78e794b05e48",
+  "source": "mivodo-marke-renault",
+  "link": "https://redirect.mivodo.com/?entity_id=d80731c6-1021-4863-9a10-223050b8926a&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 249.0
  },
  {
   "id": "b6f8b10d78571313",
@@ -3144,6 +3712,14 @@
   "last_rate": 341.53
  },
  {
+  "id": "d706954468ffd9d9",
+  "source": "mivodo-marke-dacia",
+  "link": "https://redirect.mivodo.com/?entity_id=896cecd1-408f-4e21-982a-1011a7918538&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 343.86
+ },
+ {
   "id": "95cbb52ce1378fef",
   "source": "mivodo-marke-dacia",
   "link": "https://redirect.mivodo.com/?entity_id=aad35e44-efe0-4220-86b9-40c2179fde68&entity_type=vehicle_monthly_offer",
@@ -3160,12 +3736,36 @@
   "last_rate": 221.85
  },
  {
+  "id": "6496398280a5450f",
+  "source": "mivodo-marke-hyundai",
+  "link": "https://redirect.mivodo.com/?entity_id=423866e2-0492-4cb7-86fa-1973608950b1&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 227.35
+ },
+ {
   "id": "ed4c44b8b156702d",
   "source": "mivodo-marke-hyundai",
   "link": "https://redirect.mivodo.com/?entity_id=7ae0ce1a-ffa4-4e01-8443-c1be84e9ad34&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 239.0
+ },
+ {
+  "id": "ac99bf23a61251e0",
+  "source": "mivodo-marke-hyundai",
+  "link": "https://redirect.mivodo.com/?entity_id=a4d03079-e14b-4023-a087-de2e78502aaa&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 241.18
+ },
+ {
+  "id": "5b3f05f1c5ed5e81",
+  "source": "mivodo-marke-hyundai",
+  "link": "https://redirect.mivodo.com/?entity_id=77cd71d5-8c56-43ba-8198-e3842e7dc230&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 228.03
  },
  {
   "id": "80476ec8a14ca0a5",
@@ -3176,12 +3776,28 @@
   "last_rate": 243.81
  },
  {
+  "id": "1a57cbf829775f20",
+  "source": "mivodo-marke-hyundai",
+  "link": "https://redirect.mivodo.com/?entity_id=9e57fb31-bfb3-4cc7-bfde-4734db8c44cd&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 256.04
+ },
+ {
   "id": "25978bc8e773f57d",
   "source": "mivodo-marke-hyundai",
   "link": "https://redirect.mivodo.com/?entity_id=a2710bdf-68aa-4281-b88a-37389ddf395b&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-20T10:30:04",
   "last_rate": 263.06
+ },
+ {
+  "id": "05a4e9ba39447ce0",
+  "source": "mivodo-marke-hyundai",
+  "link": "https://redirect.mivodo.com/?entity_id=2d040f04-bb3b-4ec5-b0b8-a77d54eebca8&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 264.4
  },
  {
   "id": "954e261f20c924ea",
@@ -3192,12 +3808,12 @@
   "last_rate": 264.7
  },
  {
-  "id": "2e42d18b356085ed",
+  "id": "c5e8324d7c62926f",
   "source": "mivodo-marke-hyundai",
-  "link": "https://redirect.mivodo.com/?entity_id=797884fb-a4c1-4c4a-b58f-351e80b47bd3&entity_type=vehicle_monthly_offer",
+  "link": "https://redirect.mivodo.com/?entity_id=5c0d1b36-c3e9-4c11-a384-4599e28d92f2&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-06T10:35:58",
-  "last_seen": "2026-12-17T10:30:05",
-  "last_rate": 265.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 266.0
  },
  {
   "id": "d6b1d7e892a49d13",
@@ -3206,6 +3822,38 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 267.12
+ },
+ {
+  "id": "c26c068b91859e3e",
+  "source": "mivodo-marke-hyundai",
+  "link": "https://redirect.mivodo.com/?entity_id=28fb1b82-8d05-4f52-96fa-211dddacdbe8&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 269.31
+ },
+ {
+  "id": "55e816d3e4096c27",
+  "source": "mivodo-marke-hyundai",
+  "link": "https://redirect.mivodo.com/?entity_id=31ecf198-1041-4dc0-992f-febc08d2a12c&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 261.17
+ },
+ {
+  "id": "2c5c780d1b05dab9",
+  "source": "mivodo-marke-hyundai",
+  "link": "https://redirect.mivodo.com/?entity_id=5814084d-3098-4cce-a072-f74ca523ca46&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 273.0
+ },
+ {
+  "id": "99847458de050a25",
+  "source": "mivodo-marke-hyundai",
+  "link": "https://redirect.mivodo.com/?entity_id=6ce9b3ad-9471-489d-b2cc-020618ea31a3&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 264.73
  },
  {
   "id": "86d826b9d3d8a9c7",
@@ -3416,6 +4064,14 @@
   "last_rate": 288.0
  },
  {
+  "id": "e99ea38d6c653fed",
+  "source": "mivodo-marke-cupra",
+  "link": "https://redirect.mivodo.com/?entity_id=a9ed5eec-ff7b-4056-84dc-d878b9323a28&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 326.5
+ },
+ {
   "id": "a97a2d39fce75c80",
   "source": "mivodo-marke-cupra",
   "link": "https://redirect.mivodo.com/?entity_id=377e1b5e-cec1-44dd-8abb-ea8acc464f1c&entity_type=vehicle_monthly_offer",
@@ -3512,6 +4168,14 @@
   "last_rate": 328.0
  },
  {
+  "id": "d11e7575a35ad490",
+  "source": "mivodo-marke-cupra",
+  "link": "https://redirect.mivodo.com/?entity_id=f8120386-f79b-4f6b-931b-d198f53dc30b&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 341.5
+ },
+ {
   "id": "b05d797d2238c63e",
   "source": "mivodo-marke-cupra",
   "link": "https://redirect.mivodo.com/?entity_id=c22e7b80-5f7e-450d-abaf-b73792b61cd7&entity_type=vehicle_monthly_offer",
@@ -3552,12 +4216,20 @@
   "last_rate": 389.0
  },
  {
-  "id": "94414d253a1842e2",
+  "id": "9d210d09f563fd59",
   "source": "mivodo-marke-toyota",
-  "link": "https://redirect.mivodo.com/?entity_id=caf9cc53-eece-418b-87b4-e2f818621147&entity_type=vehicle_monthly_offer",
+  "link": "https://redirect.mivodo.com/?entity_id=d072bd56-e06d-45c0-9e74-77d5408aca54&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-06T10:35:58",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 414.7
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 399.0
+ },
+ {
+  "id": "4392b5a2ea40e612",
+  "source": "mivodo-marke-toyota",
+  "link": "https://redirect.mivodo.com/?entity_id=2b664a69-a2c4-4fa8-a662-986f9ee6aaaa&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 419.0
  },
  {
   "id": "98e80b1134a15b9a",
@@ -3592,6 +4264,14 @@
   "last_rate": 284.41
  },
  {
+  "id": "9e583be030d19a99",
+  "source": "mivodo-marke-ford",
+  "link": "https://redirect.mivodo.com/?entity_id=76b597e3-b648-42c9-a646-0c02f4f26c8c&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 295.56
+ },
+ {
   "id": "64174ba81e339127",
   "source": "mivodo-marke-ford",
   "link": "https://redirect.mivodo.com/?entity_id=dc87d359-3f3f-4172-9765-3d1cb76c0261&entity_type=vehicle_monthly_offer",
@@ -3606,6 +4286,22 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 319.0
+ },
+ {
+  "id": "c21e5ea02bc1de1d",
+  "source": "mivodo-marke-ford",
+  "link": "https://redirect.mivodo.com/?entity_id=1ce85895-91f2-4e54-966f-1fcbb1baea64&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 324.56
+ },
+ {
+  "id": "7429188119f9d318",
+  "source": "mivodo-marke-ford",
+  "link": "https://redirect.mivodo.com/?entity_id=25628997-1b01-42fa-93d4-c724e70ad118&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 334.56
  },
  {
   "id": "924a6b9def3b4695",
@@ -3688,6 +4384,14 @@
   "last_rate": 399.0
  },
  {
+  "id": "171d19518b65d4ef",
+  "source": "mivodo-marke-tesla",
+  "link": "https://redirect.mivodo.com/?entity_id=c791d4cc-e6f7-4129-99a4-24cae618670d&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 585.48
+ },
+ {
   "id": "b1dfaa05fc18c70f",
   "source": "mivodo-marke-tesla",
   "link": "https://redirect.mivodo.com/?entity_id=466c18d8-66c9-484e-b72e-abed6714fb7a&entity_type=vehicle_monthly_offer",
@@ -3758,6 +4462,14 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 278.0
+ },
+ {
+  "id": "5825deedd8ad416e",
+  "source": "meinauto-elektro-privat",
+  "link": "https://www.meinauto.de/fahrzeugsuche/detail/cc3bc7bc2d459e04b60d6fd06057a4a4d905c0ea",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 294.0
  },
  {
   "id": "03c6deec6f748d9a",
@@ -3912,6 +4624,22 @@
   "last_rate": 306.52
  },
  {
+  "id": "d639c657ada405d4",
+  "source": "leasingmarkt-e-auto-neu-privat-10000km",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/citroen-e_c3/13425749?adVariant=41620877&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2531%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A74%257D",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 308.29
+ },
+ {
+  "id": "1e351dc32549aaa1",
+  "source": "leasingmarkt-e-auto-neu-privat-10000km",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/citroen-c3_aircross/13425736?adVariant=41620813&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2531%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A75%257D",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 308.86
+ },
+ {
   "id": "2858e6fc53402dff",
   "source": "leasingmarkt-e-auto-neu-privat-10000km",
   "link": "https://www.leasingmarkt.de/leasing/pkw/cupra-raval/13361647?adVariant=39835578&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2683%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A103%257D",
@@ -3944,12 +4672,44 @@
   "last_rate": 436.75
  },
  {
+  "id": "10575d6286f7e40d",
+  "source": "leasingmarkt-uebernahme-e-auto-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/bmw-i4/13376714?tc=1&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A35%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A9%257D",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 500.0
+ },
+ {
+  "id": "3b69b45ed7065f6f",
+  "source": "leasingmarkt-uebernahme-e-auto-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/bmw-ix/13178057?tc=1&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A35%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A18%257D",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 695.91
+ },
+ {
   "id": "8d2733c1024632e9",
   "source": "allane-elektro-privat",
   "link": "https://allane.de/de/liste/opel-frontera-483951?customerType=private",
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 350.0
+ },
+ {
+  "id": "223b195a4b9ec3bd",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/hyundai-ioniq-3-485642?customerType=private",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 396.0
+ },
+ {
+  "id": "adcb59eaf8f3dc0f",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/renault-twingo-e-tech-465446?customerType=private",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 426.0
  },
  {
   "id": "9dd49af438034267",
@@ -3960,11 +4720,27 @@
   "last_rate": 428.0
  },
  {
+  "id": "22dc6045328ae26e",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/dacia-spring-485595?customerType=private",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 430.0
+ },
+ {
   "id": "e4c1064e3fe7c033",
   "source": "allane-elektro-privat",
   "link": "https://allane.de/de/liste/dacia-spring-482918?customerType=private",
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-20T10:30:04",
+  "last_rate": 434.0
+ },
+ {
+  "id": "d82bf56689d09ace",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/dacia-spring-482917?customerType=private",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
   "last_rate": 434.0
  },
  {
@@ -3974,6 +4750,22 @@
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-20T10:30:04",
   "last_rate": 446.0
+ },
+ {
+  "id": "f79f0333f3f6bbb6",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/renault-4-e-tech-467873?customerType=private",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 504.0
+ },
+ {
+  "id": "27c0c8bd6f7fe65d",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/renault-5-e-tech-477516?customerType=private",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 529.0
  },
  {
   "id": "b46cb97cc57e2017",
@@ -3992,6 +4784,22 @@
   "last_rate": 647.0
  },
  {
+  "id": "c121558dac52f4d5",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/renault-scenic-e-tech-465444?customerType=private",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 780.0
+ },
+ {
+  "id": "66693c86878a45f9",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/renault-megane-e-tech-465442?customerType=private",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 785.0
+ },
+ {
   "id": "88507cad9c8c1802",
   "source": "allane-elektro-privat",
   "link": "https://allane.de/de/liste/hyundai-ioniq-5-476796?customerType=private",
@@ -4000,20 +4808,20 @@
   "last_rate": 857.0
  },
  {
+  "id": "8c00ba29e6aa0e14",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/hyundai-ioniq-5-478281?customerType=private",
+  "first_seen": "2026-12-06T10:35:58",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 868.0
+ },
+ {
   "id": "3a5e4d2c57bd57ad",
   "source": "allane-elektro-privat",
   "link": "https://allane.de/de/liste/hyundai-ioniq-5-480284?customerType=private",
   "first_seen": "2026-12-06T10:35:58",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 880.0
- },
- {
-  "id": "b13635c5b0462f46",
-  "source": "allane-elektro-privat",
-  "link": "https://allane.de/de/liste/skoda-enyaq-412190?customerType=private",
-  "first_seen": "2026-12-06T10:35:58",
-  "last_seen": "2026-12-22T10:30:04",
-  "last_rate": 904.0
  },
  {
   "id": "12e843d1e23a0fc2",
@@ -4056,6 +4864,14 @@
   "last_rate": 639.0
  },
  {
+  "id": "8b1182bace04926b",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13433391?adVariant=41986091&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1871%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A41%257D",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 325.0
+ },
+ {
   "id": "d377e268912f566b",
   "source": "leasingmarkt-e-auto-neu-privat",
   "link": "https://www.leasingmarkt.de/leasing/pkw/dacia-spring/13429627?adVariant=41985355&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3003%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A10%257D",
@@ -4096,12 +4912,28 @@
   "last_rate": 238.0
  },
  {
+  "id": "6862606adad3b906",
+  "source": "goleasy-marke-abarth",
+  "link": "https://www.goleasy.de/inserate?dl=c3af0567-ce43-4ceb-80d5-e4655b3a3601",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 254.0
+ },
+ {
   "id": "8c0657f30a8da900",
   "source": "goleasy-marke-abarth",
   "link": "https://www.goleasy.de/inserate?dl=d712a721-4490-413e-8b85-68065fdc87ac",
   "first_seen": "2026-12-07T10:30:04",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 254.0
+ },
+ {
+  "id": "fd42a11101572eca",
+  "source": "goleasy-marke-abarth",
+  "link": "https://www.goleasy.de/inserate?dl=289b516f-61a3-4bf3-8c7a-459a4c7ad99a",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 266.0
  },
  {
   "id": "9ce7a2c2abfb20ce",
@@ -4280,6 +5112,14 @@
   "last_rate": 285.0
  },
  {
+  "id": "89df860d89b824ce",
+  "source": "goleasy-marke-audi",
+  "link": "https://www.goleasy.de/inserate?dl=e894c1f5-9df6-4b14-9eb1-69a0eb89f6cb",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 355.0
+ },
+ {
   "id": "2d0f36c1cb6103f4",
   "source": "goleasy-marke-audi",
   "link": "https://www.goleasy.de/inserate?dl=40cfa267-c8d4-4a1b-a359-bb3986ffbf78",
@@ -4328,14 +5168,6 @@
   "last_rate": 399.0
  },
  {
-  "id": "6afbc8e3947988d4",
-  "source": "goleasy-marke-audi",
-  "link": "https://www.goleasy.de/inserate?dl=9fdcf62b-3f13-49b2-967c-546bbf169e04",
-  "first_seen": "2026-12-07T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 407.0
- },
- {
   "id": "b98b5be83c3e9e44",
   "source": "goleasy-marke-audi",
   "link": "https://www.goleasy.de/inserate?dl=8d55b84f-69b8-4fa8-8c8b-9a40318e7bd8",
@@ -4376,6 +5208,22 @@
   "last_rate": 328.58
  },
  {
+  "id": "d606a310e4cea1c1",
+  "source": "goleasy-marke-bmw",
+  "link": "https://www.goleasy.de/inserate?dl=0247736d-0875-4ac2-a8a5-9631294ac8e3",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 430.0
+ },
+ {
+  "id": "acb62a4b3e25e73e",
+  "source": "goleasy-marke-bmw",
+  "link": "https://www.goleasy.de/inserate?dl=3b73e1a1-4fda-4ef4-8e6d-b37be0708df4",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 439.0
+ },
+ {
   "id": "d52e1a829b645105",
   "source": "goleasy-marke-bmw",
   "link": "https://www.goleasy.de/inserate?dl=1cea4d3f-e065-42ba-bf75-1681de51366e",
@@ -4390,6 +5238,22 @@
   "first_seen": "2026-12-07T10:30:04",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 454.14
+ },
+ {
+  "id": "361f8b6157588b8d",
+  "source": "goleasy-marke-bmw",
+  "link": "https://www.goleasy.de/inserate?dl=a488a6ac-c478-499e-b5f7-42d488c7c1a0",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 460.0
+ },
+ {
+  "id": "c67fee7a66a0cd22",
+  "source": "goleasy-marke-bmw",
+  "link": "https://www.goleasy.de/inserate?dl=818edc29-c26c-4859-b276-8e840b97728f",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 469.0
  },
  {
   "id": "d1d75bd4b376400f",
@@ -4416,6 +5280,14 @@
   "last_rate": 465.25
  },
  {
+  "id": "5ccc481bd1bca057",
+  "source": "goleasy-marke-bmw",
+  "link": "https://www.goleasy.de/inserate?dl=2ad78f5d-8a26-443b-a690-34866b1b3661",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 490.0
+ },
+ {
   "id": "201c5a8b305d16c4",
   "source": "goleasy-marke-bmw",
   "link": "https://www.goleasy.de/inserate?dl=bbcac3f8-6641-4d7e-8d82-ed9a2a372817",
@@ -4438,6 +5310,14 @@
   "first_seen": "2026-12-07T10:30:04",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 498.67
+ },
+ {
+  "id": "551282d6ce9cdb74",
+  "source": "goleasy-marke-bmw",
+  "link": "https://www.goleasy.de/inserate?dl=a32e46fd-3964-4659-9853-c4126f99a978",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 499.0
  },
  {
   "id": "f3ecc0a86311779b",
@@ -4472,6 +5352,30 @@
   "last_rate": 456.36
  },
  {
+  "id": "9d1880074470b652",
+  "source": "goleasy-marke-byd",
+  "link": "https://www.goleasy.de/inserate?dl=066459fa-d2df-41b2-b8fc-dac90c043d1d",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 423.5
+ },
+ {
+  "id": "711b9dd21d93dae8",
+  "source": "goleasy-marke-cadillac",
+  "link": "https://www.goleasy.de/inserate?dl=c1bb115e-86f7-48fd-b940-8ec7fdb9de56",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 549.0
+ },
+ {
+  "id": "0c6b6d18a2441cda",
+  "source": "goleasy-marke-cadillac",
+  "link": "https://www.goleasy.de/inserate?dl=cc61cb9e-1938-4c7e-a50c-88e7b2665dcc",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 725.0
+ },
+ {
   "id": "aaa3a0f0ae2278c6",
   "source": "goleasy-marke-cadillac",
   "link": "https://www.goleasy.de/inserate?dl=c0d08cd2-5af9-48b3-8ec0-3ccb8c3f3ea6",
@@ -4494,6 +5398,22 @@
   "first_seen": "2026-12-07T10:30:04",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 824.52
+ },
+ {
+  "id": "4d6a66cb79cae68d",
+  "source": "goleasy-marke-cadillac",
+  "link": "https://www.goleasy.de/inserate?dl=e724cdce-4f47-4d38-9a6f-69970c574b87",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 1319.4
+ },
+ {
+  "id": "51aaa3ab5fae712b",
+  "source": "goleasy-marke-cupra",
+  "link": "https://www.goleasy.de/inserate?dl=ade04511-dc7f-4726-adc6-9c999cba908e",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 274.0
  },
  {
   "id": "bde1d8fa191a0f8a",
@@ -4536,6 +5456,14 @@
   "last_rate": 963.31
  },
  {
+  "id": "c0f9ed1bbab716de",
+  "source": "goleasy-marke-genesis",
+  "link": "https://www.goleasy.de/inserate?dl=025d0140-fea2-4461-a018-7231ec064fa7",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 1096.0
+ },
+ {
   "id": "3c5553bb698eedc2",
   "source": "goleasy-marke-lexus",
   "link": "https://www.goleasy.de/inserate?dl=8af780f4-fe89-447a-84ce-ca4edac66032",
@@ -4544,12 +5472,68 @@
   "last_rate": 699.0
  },
  {
+  "id": "f7b26cc47ac9aa83",
+  "source": "goleasy-marke-lynk-and-co",
+  "link": "https://www.goleasy.de/inserate?dl=460097df-fc71-43cf-8d24-7b4e942f70ae",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 249.0
+ },
+ {
+  "id": "6ef3b4383a4291cf",
+  "source": "goleasy-marke-lynk-and-co",
+  "link": "https://www.goleasy.de/inserate?dl=9bd5c775-31c5-4576-85a8-57cd4b9ee4b7",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 279.0
+ },
+ {
+  "id": "faac6aedb754bf59",
+  "source": "goleasy-marke-lynk-and-co",
+  "link": "https://www.goleasy.de/inserate?dl=4a6a6079-516a-4908-92cf-8c4e969e8def",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 309.0
+ },
+ {
+  "id": "f9217441d20a20b1",
+  "source": "goleasy-marke-lynk-and-co",
+  "link": "https://www.goleasy.de/inserate?dl=32e1c336-3e5e-4b87-81d2-72281dbd6c5a",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 339.0
+ },
+ {
+  "id": "60c874fd279101f3",
+  "source": "goleasy-marke-lynk-and-co",
+  "link": "https://www.goleasy.de/inserate?dl=e9cb1b0a-f9ed-4917-98e9-be8ee5282c09",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 434.0
+ },
+ {
   "id": "873f8ebe47f8d89e",
   "source": "goleasy-marke-mazda",
   "link": "https://www.goleasy.de/inserate?dl=d65a064d-46f7-4cb1-9969-564a7b463c93",
   "first_seen": "2026-12-07T10:30:04",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 398.0
+ },
+ {
+  "id": "293446e6d28d21e9",
+  "source": "goleasy-marke-mazda",
+  "link": "https://www.goleasy.de/inserate?dl=17443a3c-f81e-40dd-bf3d-dc368c02c9ca",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 423.0
+ },
+ {
+  "id": "6d772aead357ad87",
+  "source": "goleasy-marke-mazda",
+  "link": "https://www.goleasy.de/inserate?dl=081aa591-6681-4117-a4b8-020c2bec9dda",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 423.0
  },
  {
   "id": "8cbfabd66502f5a5",
@@ -4574,6 +5558,14 @@
   "first_seen": "2026-12-07T10:30:04",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 391.36
+ },
+ {
+  "id": "7ef612486e2940d4",
+  "source": "goleasy-marke-mazda",
+  "link": "https://www.goleasy.de/inserate?dl=86ca74d2-1e67-49be-9828-44f054fb897c",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 391.99
  },
  {
   "id": "c20d83e409fb6f48",
@@ -4768,6 +5760,14 @@
   "last_rate": 1154.0
  },
  {
+  "id": "10b9170febd75a0a",
+  "source": "goleasy-marke-porsche",
+  "link": "https://www.goleasy.de/inserate?dl=f0a7a197-9fab-4388-a050-7059ce88dce6",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 1155.92
+ },
+ {
   "id": "a5891ae1df774879",
   "source": "goleasy-marke-porsche",
   "link": "https://www.goleasy.de/inserate?dl=1b2e7040-896e-4b5d-92a0-d1c96e60d876",
@@ -4824,20 +5824,20 @@
   "last_rate": 1218.0
  },
  {
-  "id": "53ff896817c78b01",
-  "source": "goleasy-marke-renault",
-  "link": "https://www.goleasy.de/inserate?dl=091cfe71-f7fc-4703-a5b0-dc6de5f8e958",
-  "first_seen": "2026-12-07T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 169.0
- },
- {
   "id": "74a685c25eceac36",
   "source": "goleasy-marke-seres",
   "link": "https://www.goleasy.de/inserate?dl=f60ea7b6-cc88-4321-bc6f-72c7a020d753",
   "first_seen": "2026-12-07T10:30:04",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 591.97
+ },
+ {
+  "id": "f0fb385275ab9d80",
+  "source": "mivodo-marke-abarth",
+  "link": "https://redirect.mivodo.com/?entity_id=0b168e26-568c-405d-a287-3a47ff83f4e1&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 238.0
  },
  {
   "id": "22be094d574e07a5",
@@ -4880,36 +5880,36 @@
   "last_rate": 351.0
  },
  {
-  "id": "4f57d56db4374383",
-  "source": "mivodo-marke-alfa-romeo",
-  "link": "https://redirect.mivodo.com/?entity_id=3e076caa-aa5d-407e-ad3e-1f7775984d3a&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-07T10:30:04",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 369.0
- },
- {
-  "id": "9508b6016c10a182",
-  "source": "mivodo-marke-alfa-romeo",
-  "link": "https://redirect.mivodo.com/?entity_id=2043f561-2376-461f-89eb-73407fc5ac7e&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-07T10:30:04",
-  "last_seen": "2026-12-17T10:30:05",
-  "last_rate": 434.0
- },
- {
-  "id": "0e106fded62b68e8",
-  "source": "mivodo-marke-alfa-romeo",
-  "link": "https://redirect.mivodo.com/?entity_id=e246d6ed-f9d6-4773-948b-c5da9c3d4929&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-07T10:30:04",
-  "last_seen": "2026-12-17T10:30:05",
-  "last_rate": 452.0
- },
- {
   "id": "e35ac51dad81f22f",
   "source": "mivodo-marke-alpine",
   "link": "https://redirect.mivodo.com/?entity_id=40f33c34-0b7a-499a-a9b8-fcd0373fdb54&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-07T10:30:04",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": 699.0
+ },
+ {
+  "id": "d06c6e1eb56507e6",
+  "source": "mivodo-marke-audi",
+  "link": "https://redirect.mivodo.com/?entity_id=62e9b231-6b09-4ebe-b19b-e5ed303d89ba&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 380.8
+ },
+ {
+  "id": "56762c7fbfcfca64",
+  "source": "mivodo-marke-audi",
+  "link": "https://redirect.mivodo.com/?entity_id=2f7bb6fb-99a8-4162-a2bd-55c220216550&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 423.0
+ },
+ {
+  "id": "f39b8a77d9f75196",
+  "source": "mivodo-marke-audi",
+  "link": "https://redirect.mivodo.com/?entity_id=049878a8-06c7-4d51-9849-30a86cba7ecc&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 429.0
  },
  {
   "id": "1aabbf6554471f65",
@@ -4936,11 +5936,11 @@
   "last_rate": 450.0
  },
  {
-  "id": "f314f2bef11fedc2",
+  "id": "935c2d26c0152e7c",
   "source": "mivodo-marke-audi",
-  "link": "https://redirect.mivodo.com/?entity_id=b83b395a-38cf-4571-87ef-71c5c07ee6e6&entity_type=vehicle_monthly_offer",
+  "link": "https://redirect.mivodo.com/?entity_id=5f0a0dc5-a720-4c53-b21f-e356c000f54b&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-07T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
+  "last_seen": "2026-12-23T10:30:05",
   "last_rate": 459.0
  },
  {
@@ -5016,14 +6016,6 @@
   "last_rate": 493.0
  },
  {
-  "id": "d44ab1b9f87eae3f",
-  "source": "mivodo-marke-bmw",
-  "link": "https://redirect.mivodo.com/?entity_id=38ee24f9-5436-4bde-8d0b-4fb59fc6f671&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-07T10:30:04",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 499.0
- },
- {
   "id": "93103cf4032a52b9",
   "source": "mivodo-marke-bmw",
   "link": "https://redirect.mivodo.com/?entity_id=9c74bc6e-3481-4a14-ad94-3ca65e9dfd52&entity_type=vehicle_monthly_offer",
@@ -5064,28 +6056,28 @@
   "last_rate": 248.66
  },
  {
-  "id": "bad1dcb1e04039bf",
-  "source": "mivodo-marke-fiat",
-  "link": "https://redirect.mivodo.com/?entity_id=f166b3ee-2653-4e56-af12-f1b3669deaac&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-07T10:30:04",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 229.0
- },
- {
-  "id": "a01e9a0180ac26c9",
-  "source": "mivodo-marke-fiat",
-  "link": "https://redirect.mivodo.com/?entity_id=f1334f34-d329-42cc-a548-2ae14032cd7b&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-07T10:30:04",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 239.0
- },
- {
   "id": "7edc8a736211cfe6",
   "source": "mivodo-marke-hyundai",
   "link": "https://redirect.mivodo.com/?entity_id=04831936-8727-4165-add0-aa397aea90b7&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-07T10:30:04",
   "last_seen": "2026-12-19T10:30:05",
   "last_rate": 228.0
+ },
+ {
+  "id": "e4635166d5300135",
+  "source": "mivodo-marke-hyundai",
+  "link": "https://redirect.mivodo.com/?entity_id=ad7c2656-5678-47b6-9066-942c56f3cc64&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 275.63
+ },
+ {
+  "id": "5fff820d7242e562",
+  "source": "mivodo-marke-land-rover",
+  "link": "https://redirect.mivodo.com/?entity_id=f54214cd-c3c0-4ac2-963a-8b4c996075cf&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 1659.0
  },
  {
   "id": "d01085e1ba6456a4",
@@ -5096,12 +6088,68 @@
   "last_rate": 364.0
  },
  {
+  "id": "737b86be01a98fb4",
+  "source": "mivodo-marke-lynk-co",
+  "link": "https://redirect.mivodo.com/?entity_id=4ca83ef8-a277-4059-a8be-34d63f35d6c8&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 415.67
+ },
+ {
+  "id": "72429451bc2eb742",
+  "source": "mivodo-marke-lynk-co",
+  "link": "https://redirect.mivodo.com/?entity_id=6c2e81f3-a55e-44b0-a6c6-493016bd4773&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 417.89
+ },
+ {
+  "id": "0f43aba39c273129",
+  "source": "mivodo-marke-lynk-co",
+  "link": "https://redirect.mivodo.com/?entity_id=0e8e09a4-dd35-4188-8188-fd18ad0c3b6e&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 420.11
+ },
+ {
+  "id": "37ec7d571ff63f6d",
+  "source": "mivodo-marke-lynk-co",
+  "link": "https://redirect.mivodo.com/?entity_id=2cee3f7a-54c5-4152-9eb6-2fdf008ac59b&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 422.33
+ },
+ {
+  "id": "46074478a26cf556",
+  "source": "mivodo-marke-lynk-co",
+  "link": "https://redirect.mivodo.com/?entity_id=c175651f-d45a-4e2b-8930-493e38ab5810&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 434.0
+ },
+ {
   "id": "9a65dfe2bf050805",
   "source": "mivodo-marke-mazda",
   "link": "https://redirect.mivodo.com/?entity_id=e774df8f-daec-4c69-a7ea-e4795b778411&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-07T10:30:04",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 385.0
+ },
+ {
+  "id": "76f87f3a3ab9a3dc",
+  "source": "mivodo-marke-mazda",
+  "link": "https://redirect.mivodo.com/?entity_id=8f12e255-8e19-4473-add4-a30895c035c4&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 423.0
+ },
+ {
+  "id": "20c40e6f9652f959",
+  "source": "mivodo-marke-mazda",
+  "link": "https://redirect.mivodo.com/?entity_id=b02e15a4-4122-499d-88c1-6c939642dd73&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 423.0
  },
  {
   "id": "b165fb0a6ba3d298",
@@ -5128,12 +6176,36 @@
   "last_rate": 391.36
  },
  {
+  "id": "eb3adcfbd60ca90c",
+  "source": "mivodo-marke-mazda",
+  "link": "https://redirect.mivodo.com/?entity_id=4ad99f48-3218-4309-957a-0bda5633648e&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 391.99
+ },
+ {
+  "id": "ba68aee336705568",
+  "source": "mivodo-marke-mazda",
+  "link": "https://redirect.mivodo.com/?entity_id=7713e748-2658-4baf-8dfc-b0a7f8b4a7a9&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 399.88
+ },
+ {
   "id": "b409757b892d0847",
   "source": "mivodo-marke-mazda",
   "link": "https://redirect.mivodo.com/?entity_id=6624b4cc-ab48-41da-923a-a718544ad557&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-07T10:30:04",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 419.99
+ },
+ {
+  "id": "2dc934a4175dba8a",
+  "source": "mivodo-marke-mazda",
+  "link": "https://redirect.mivodo.com/?entity_id=9ade6999-7c4a-47e8-95db-30f16ef295e4&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 428.1
  },
  {
   "id": "ab52395c7e718394",
@@ -5168,12 +6240,28 @@
   "last_rate": 459.0
  },
  {
+  "id": "c77e378dbd8e1d79",
+  "source": "mivodo-marke-mazda",
+  "link": "https://redirect.mivodo.com/?entity_id=5dcd46f8-5d88-4748-86d5-833f83d0b7d3&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 460.82
+ },
+ {
   "id": "cc3a900dbd694125",
   "source": "mivodo-marke-mazda",
   "link": "https://redirect.mivodo.com/?entity_id=12705867-9d20-4aa4-949f-e731ee926362&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-07T10:30:04",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 465.99
+ },
+ {
+  "id": "0788c5065d29e8bd",
+  "source": "mivodo-marke-mitsubishi",
+  "link": "https://redirect.mivodo.com/?entity_id=49aa74bd-3bdc-455f-b594-3f712cc6c6a6&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 499.0
  },
  {
   "id": "963cb048d9b2a61c",
@@ -5184,6 +6272,14 @@
   "last_rate": 314.27
  },
  {
+  "id": "93936fc738744b38",
+  "source": "mivodo-marke-polestar",
+  "link": "https://redirect.mivodo.com/?entity_id=16861610-b789-4f16-a730-5d3886f43352&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 461.5
+ },
+ {
   "id": "7f69374761186b51",
   "source": "mivodo-marke-polestar",
   "link": "https://redirect.mivodo.com/?entity_id=6ba440aa-de95-43b7-aa89-debc2db82ed2&entity_type=vehicle_monthly_offer",
@@ -5192,28 +6288,28 @@
   "last_rate": 476.11
  },
  {
-  "id": "106f7e3c6092dcae",
+  "id": "19f4eb804283df85",
   "source": "mivodo-marke-polestar",
-  "link": "https://redirect.mivodo.com/?entity_id=3324833d-8e7b-4b55-8f29-aa4a7fe49ad6&entity_type=vehicle_monthly_offer",
+  "link": "https://redirect.mivodo.com/?entity_id=2a59f43a-a1e4-4762-844b-26a1942c60e5&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-07T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 1079.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 511.4
  },
  {
-  "id": "c02d49f6e1f408f0",
+  "id": "5157a970c2da724f",
   "source": "mivodo-marke-polestar",
-  "link": "https://redirect.mivodo.com/?entity_id=0a681ee8-9d15-43c2-8ca9-da4a3676bc74&entity_type=vehicle_monthly_offer",
+  "link": "https://redirect.mivodo.com/?entity_id=f0cb8d4f-b307-4909-99c7-46895203af97&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-07T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 1079.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 680.25
  },
  {
-  "id": "340e2812232b0f6a",
+  "id": "b3d85a6a0320d642",
   "source": "mivodo-marke-polestar",
-  "link": "https://redirect.mivodo.com/?entity_id=f91210ab-675c-49e6-9db4-ef82ccaae21b&entity_type=vehicle_monthly_offer",
+  "link": "https://redirect.mivodo.com/?entity_id=16685f4a-7233-472d-92d6-d83ff6074807&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-07T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 1079.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 764.25
  },
  {
   "id": "883c35a6533a1a40",
@@ -5334,6 +6430,14 @@
   "first_seen": "2026-12-07T10:30:04",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 262.82
+ },
+ {
+  "id": "321da1ee38f600c0",
+  "source": "mivodo-marke-renault",
+  "link": "https://redirect.mivodo.com/?entity_id=e0b57650-e003-4bb6-891b-f4954921ee4f&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 268.0
  },
  {
   "id": "c5d7a1b51f9736cc",
@@ -5504,6 +6608,14 @@
   "last_rate": 258.0
  },
  {
+  "id": "50b4264ccf36c215",
+  "source": "meinauto-elektro-finanzierung",
+  "link": "https://www.meinauto.de/fahrzeugsuche/detail/9b8cec6d028e4238b092e99b6f783d37a7369922",
+  "first_seen": "2026-12-07T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 261.0
+ },
+ {
   "id": "1f538a493831fa69",
   "source": "meinauto-elektro-finanzierung",
   "link": "https://www.meinauto.de/fahrzeugsuche/detail/0e0bebfebb777bf8e5c7d1cca2dfba33b087cdce",
@@ -5600,14 +6712,6 @@
   "last_rate": 311.0
  },
  {
-  "id": "b73bcf41fcc40a98",
-  "source": "meinauto-elektro-finanzierung",
-  "link": "https://www.meinauto.de/fahrzeugsuche/detail/6d1b7c8656b8ccce1a83039a2d93978485c553ac",
-  "first_seen": "2026-12-07T10:30:04",
-  "last_seen": "2026-12-22T10:30:04",
-  "last_rate": 311.0
- },
- {
   "id": "1bd2bfb1f6e578ba",
   "source": "meinauto-elektro-finanzierung",
   "link": "https://www.meinauto.de/fahrzeugsuche/detail/e152d6575f1be78b701f8635a1a4a52aee06ff0d",
@@ -5688,14 +6792,6 @@
   "last_rate": 239.0
  },
  {
-  "id": "862d6f98ed563097",
-  "source": "goleasy-abo-e-auto",
-  "link": "https://www.goleasy.de/inserate?dl=3e042f64-0a18-44e1-8f77-9e5d06e72b6b",
-  "first_seen": "2026-12-08T10:30:04",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 798.0
- },
- {
   "id": "2a183c90b2115629",
   "source": "goleasy-abo-e-auto",
   "link": "https://www.goleasy.de/inserate?dl=ee679a08-b28d-4343-97f3-de4d6e6ee7a4",
@@ -5766,14 +6862,6 @@
   "first_seen": "2026-12-08T10:30:04",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 289.0
- },
- {
-  "id": "04049ea841eafb68",
-  "source": "goleasy-marke-cupra",
-  "link": "https://www.goleasy.de/inserate?dl=2b020969-b933-4368-9f1a-0746f228fec6",
-  "first_seen": "2026-12-08T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 292.76
  },
  {
   "id": "bf41b8826f2a39ad",
@@ -5968,14 +7056,6 @@
   "last_rate": 339.0
  },
  {
-  "id": "5ba6611d855b0d4c",
-  "source": "mivodo-marke-citroen",
-  "link": "https://redirect.mivodo.com/?entity_id=c6665a43-3a2d-474f-be0b-685402eff4c1&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-08T10:30:04",
-  "last_seen": "2026-12-17T10:30:05",
-  "last_rate": 285.1
- },
- {
   "id": "37f457f29dce5771",
   "source": "mivodo-marke-cupra",
   "link": "https://redirect.mivodo.com/?entity_id=b8c28a34-72f3-496f-9dd0-adbe4f224c94&entity_type=vehicle_monthly_offer",
@@ -6064,14 +7144,6 @@
   "last_rate": 314.0
  },
  {
-  "id": "1fb1a0cd78e38844",
-  "source": "leasingmarkt-e-auto-neu-privat-10000km",
-  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-twingo/13433994?adVariant=41989146&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3002%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A50%257D",
-  "first_seen": "2026-12-08T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 268.0
- },
- {
   "id": "19c4db7fc439b9e4",
   "source": "allane-elektro-privat",
   "link": "https://allane.de/de/liste/hyundai-ioniq-5-480285?customerType=private",
@@ -6094,14 +7166,6 @@
   "first_seen": "2026-12-09T10:30:04",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 271.77
- },
- {
-  "id": "d90d833166a12ef1",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/skoda-epiq-40-essence-led-pdc-shz-acc-carplay-sunset-6fae31bc7a034145e0c07b23775b545d-p/?offer_months=48",
-  "first_seen": "2026-12-09T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 276.0
  },
  {
   "id": "d2ad85d34e6f706a",
@@ -6134,14 +7198,6 @@
   "first_seen": "2026-12-09T10:30:04",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 405.0
- },
- {
-  "id": "98dc83005c52dc3a",
-  "source": "lkc-gebraucht",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/cupra-tavascan-0469909ba1eb1bb7e7e2d98f5510d91a-p/?offer_months=48",
-  "first_seen": "2026-12-09T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 457.0
  },
  {
   "id": "4a49d6dbf4d4f62d",
@@ -6214,6 +7270,14 @@
   "first_seen": "2026-12-09T10:30:04",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": null
+ },
+ {
+  "id": "1a56f8e31946db89",
+  "source": "goleasy-marke-citroen",
+  "link": "https://www.goleasy.de/inserate?dl=e2297fcb-d66c-4ee5-b0fa-4707a0074cb9",
+  "first_seen": "2026-12-09T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 218.38
  },
  {
   "id": "cf52c2e351eb52ce",
@@ -6320,6 +7384,14 @@
   "last_rate": 299.0
  },
  {
+  "id": "93e33d5bc513fa04",
+  "source": "mivodo-marke-cupra",
+  "link": "https://redirect.mivodo.com/?entity_id=1b9cf7bc-4e54-45be-bc31-7ba0ab742065&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-09T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 325.0
+ },
+ {
   "id": "c69c1359635f3649",
   "source": "mivodo-marke-cupra",
   "link": "https://redirect.mivodo.com/?entity_id=51883e0e-10d1-4605-b916-4280ebc1a53e&entity_type=vehicle_monthly_offer",
@@ -6374,6 +7446,14 @@
   "first_seen": "2026-12-09T10:30:04",
   "last_seen": "2026-12-18T10:30:04",
   "last_rate": 329.0
+ },
+ {
+  "id": "dde9d3a0d93a2267",
+  "source": "mivodo-marke-nissan",
+  "link": "https://redirect.mivodo.com/?entity_id=23fa7936-b4eb-479b-91f9-612d2c88994a&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-09T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 375.0
  },
  {
   "id": "40ea1d4397b3ada6",
@@ -6448,6 +7528,14 @@
   "last_rate": 350.0
  },
  {
+  "id": "d5f7e1ab8c9ce9d2",
+  "source": "mydealz-rss-autos",
+  "link": "https://www.mydealz.de/deals/weinsberg-x-cursion-cuv-500-lt-wohnmobil-vw-t61-basis-35t-acc-automatik-hubbett-ruckfahr-badwc-hubdach-dt-neufahrzeug-2892025?utm_source=rss&utm_medium=rss&utm_campaign=group-autos&utm_content=weinsberg-x-cursion-cuv-500-lt-wohnmobil-vw-t61-basis-35t-acc-automatik-hubbett-ruckfahr-badwc-hubdach-dt-neufahrzeug-2892025",
+  "first_seen": "2026-12-09T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 1000.0
+ },
+ {
   "id": "ee1d9a6ce58fa3d3",
   "source": "mydealz-rss-autos",
   "link": "https://www.mydealz.de/deals/volkswagen-vw-idbuzz-inkl-lieferung190-ps58-kwh-auch-pro286-ps-generation-4motion340ps79-kwh-7-sitzereu-neuwagenforderfahig-2891928?utm_source=rss&utm_medium=rss&utm_campaign=group-elektroautos&utm_content=volkswagen-vw-idbuzz-inkl-lieferung190-ps58-kwh-auch-pro286-ps-generation-4motion340ps79-kwh-7-sitzereu-neuwagenforderfahig-2891928",
@@ -6462,6 +7550,14 @@
   "first_seen": "2026-12-10T10:30:05",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 199.0
+ },
+ {
+  "id": "04cd26f6e8e10ab6",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-600-6d31611e44873fb7b07972096c51bf3d-p/?offer_months=60",
+  "first_seen": "2026-12-10T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 272.0
  },
  {
   "id": "4572fc8873928f56",
@@ -6480,12 +7576,28 @@
   "last_rate": 279.0
  },
  {
+  "id": "128bc617c98ce17d",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-r-5-120-evolution-120-urban-ran-carplay-pdc-kame-b9d60913bfed112f665a135a68f06b38-p/?offer_months=48",
+  "first_seen": "2026-12-10T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 299.0
+ },
+ {
   "id": "05967b024b70b74f",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-inster-ev-my27-49-kwh-115-ps-2wd-trend-led-p-fd84605b95f57b6e2eded7397ca225a9-p/?offer_months=48",
   "first_seen": "2026-12-10T10:30:05",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 305.0
+ },
+ {
+  "id": "406ffb345150f351",
+  "source": "mydealz-rss-privat-leasing",
+  "link": "https://www.mydealz.de/deals/privat-hyundai-tucson-n-line-179-ps-automatik-fur-199-eurmon-eff-238-eurmon-inkl-uf-36-mon-5000-kmj-sofort-verfugbar-2892789?utm_source=rss&utm_medium=rss&utm_campaign=group-privat-leasing&utm_content=privat-hyundai-tucson-n-line-179-ps-automatik-fur-199-eurmon-eff-238-eurmon-inkl-uf-36-mon-5000-kmj-sofort-verfugbar-2892789",
+  "first_seen": "2026-12-10T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 199.0
  },
  {
   "id": "7480bb12d791dac6",
@@ -6502,6 +7614,14 @@
   "first_seen": "2026-12-10T10:30:05",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 514.7
+ },
+ {
+  "id": "43038c3c3d8a6b3c",
+  "source": "goleasy-marke-cupra",
+  "link": "https://www.goleasy.de/inserate?dl=ce995648-f776-412b-9eac-5fb131c36f16",
+  "first_seen": "2026-12-10T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 279.0
  },
  {
   "id": "fe428ee9be5ae2a1",
@@ -6526,6 +7646,14 @@
   "first_seen": "2026-12-10T10:30:05",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 289.0
+ },
+ {
+  "id": "2409e62d8761fdfa",
+  "source": "goleasy-marke-hyundai",
+  "link": "https://www.goleasy.de/inserate?dl=a4a22171-9452-4848-9b07-3f671eb59dff",
+  "first_seen": "2026-12-10T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 211.5
  },
  {
   "id": "75afe6419a3ef021",
@@ -6592,6 +7720,38 @@
   "last_rate": 319.0
  },
  {
+  "id": "7636eed7397a3e22",
+  "source": "goleasy-marke-tesla",
+  "link": "https://www.goleasy.de/inserate?dl=e0472a37-910a-4d9b-95f5-000d83c21355",
+  "first_seen": "2026-12-10T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 499.0
+ },
+ {
+  "id": "ed0d4f2aea70a381",
+  "source": "goleasy-marke-volkswagen",
+  "link": "https://www.goleasy.de/inserate?dl=a1745746-0d22-4608-a033-a9e5c341c326",
+  "first_seen": "2026-12-10T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 189.0
+ },
+ {
+  "id": "d5a037e062c12d1f",
+  "source": "goleasy-marke-volkswagen",
+  "link": "https://www.goleasy.de/inserate?dl=c5a8cff9-0ff4-412b-a746-a7b270e9ee2b",
+  "first_seen": "2026-12-10T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 267.83
+ },
+ {
+  "id": "7eeea82797122a98",
+  "source": "mivodo-elektro",
+  "link": "https://redirect.mivodo.com/?entity_id=e3d141ec-f2ea-427b-a145-e4fb8b662d9d&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-10T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 129.0
+ },
+ {
   "id": "5fce0d5187ff948f",
   "source": "mivodo-marke-audi",
   "link": "https://redirect.mivodo.com/?entity_id=b7051a0f-728e-4fd8-a8aa-deb82e52bd6c&entity_type=vehicle_monthly_offer",
@@ -6640,6 +7800,14 @@
   "last_rate": 245.0
  },
  {
+  "id": "e79b57456727e08b",
+  "source": "mivodo-marke-fiat",
+  "link": "https://redirect.mivodo.com/?entity_id=910512ce-fadf-4f0f-89ad-bf15a0ae88f5&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-10T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 272.0
+ },
+ {
   "id": "ada786051d139fd1",
   "source": "mivodo-marke-hyundai",
   "link": "https://redirect.mivodo.com/?entity_id=8af3e634-bb5c-4913-8b31-925229a9bcab&entity_type=vehicle_monthly_offer",
@@ -6648,12 +7816,12 @@
   "last_rate": 269.0
  },
  {
-  "id": "229e65ad8f5571a8",
+  "id": "52efeff3c9403117",
   "source": "mivodo-marke-mazda",
-  "link": "https://redirect.mivodo.com/?entity_id=717a1050-6081-4ca4-a2e5-d8b8ea55b282&entity_type=vehicle_monthly_offer",
+  "link": "https://redirect.mivodo.com/?entity_id=38c0fe28-e4c5-43c0-aecd-9964ff4ea729&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-10T10:30:05",
-  "last_seen": "2026-12-17T10:30:05",
-  "last_rate": 404.18
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 471.24
  },
  {
   "id": "9c546603a0c38655",
@@ -6736,6 +7904,14 @@
   "last_rate": 285.0
  },
  {
+  "id": "1afc68c1b6d05f52",
+  "source": "leasingmarkt-e-auto-neu-privat-10000km",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/fiat-600/13441257?adVariant=42179306&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2965%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A56%257D",
+  "first_seen": "2026-12-10T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 272.0
+ },
+ {
   "id": "7c8bb011b7a8baef",
   "source": "leasingmarkt-e-auto-neu-privat-10000km",
   "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-inster/13441885?adVariant=42181028&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3002%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A74%257D",
@@ -6757,6 +7933,14 @@
   "link": "https://allane.de/de/liste/opel-frontera-483943?customerType=private",
   "first_seen": "2026-12-10T10:30:05",
   "last_seen": "2026-12-22T10:30:04",
+  "last_rate": 350.0
+ },
+ {
+  "id": "10da1b11293c5c99",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/opel-frontera-483956?customerType=private",
+  "first_seen": "2026-12-10T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
   "last_rate": 350.0
  },
  {
@@ -6822,6 +8006,22 @@
   "first_seen": "2026-12-10T10:30:05",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 243.0
+ },
+ {
+  "id": "1f1f994e10afded5",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/abarth-500-266e88aa5abfaf5c658382e0ae3bfe77-p/?offer_months=36",
+  "first_seen": "2026-12-11T10:30:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 238.0
+ },
+ {
+  "id": "8470f946d063c8e6",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/skoda-epiq-40-essence-led-pdc-shz-acc-carplay-sunset-2605706e383552e16564517e5b5fa7d6-p/?offer_months=48",
+  "first_seen": "2026-12-11T10:30:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 276.0
  },
  {
   "id": "1ec6cb73c634ae61",
@@ -6896,12 +8096,28 @@
   "last_rate": 222.1
  },
  {
+  "id": "2bbeb4c771525215",
+  "source": "goleasy-privat-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=d44fa7a1-7474-4292-ab69-07196fc08813",
+  "first_seen": "2026-12-11T10:30:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 201.66
+ },
+ {
   "id": "e29126924d7e1e6a",
   "source": "goleasy-privat-e-auto",
   "link": "https://www.goleasy.de/inserate?dl=53f49d9a-cae7-4fdd-8542-985da819a531",
   "first_seen": "2026-12-11T10:30:03",
   "last_seen": "2026-12-19T10:30:05",
   "last_rate": 208.86
+ },
+ {
+  "id": "3caf6341559c641c",
+  "source": "goleasy-privat-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=93bb8411-2567-491a-ada4-d5d45ed6a6bc",
+  "first_seen": "2026-12-11T10:30:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 236.02
  },
  {
   "id": "aa13d3d8d12696e9",
@@ -7008,6 +8224,22 @@
   "last_rate": 198.53
  },
  {
+  "id": "3c11074bafa30aff",
+  "source": "mivodo-marke-abarth",
+  "link": "https://redirect.mivodo.com/?entity_id=1a58e830-dcda-417a-b23e-82f7f8766aca&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-11T10:30:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 238.0
+ },
+ {
+  "id": "6a95fbbee20bd0cf",
+  "source": "mivodo-marke-abarth",
+  "link": "https://redirect.mivodo.com/?entity_id=cd63b7b3-b800-493c-a238-99a2a5f516fa&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-11T10:30:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 295.0
+ },
+ {
   "id": "b30bf70d37351fc1",
   "source": "mivodo-marke-bmw",
   "link": "https://redirect.mivodo.com/?entity_id=d5256102-53da-4eac-b9b1-409e0251b9cd&entity_type=vehicle_monthly_offer",
@@ -7024,6 +8256,14 @@
   "last_rate": 317.0
  },
  {
+  "id": "517ec419e6f1a2ae",
+  "source": "mivodo-marke-fiat",
+  "link": "https://redirect.mivodo.com/?entity_id=5d09ab5a-b1e1-4cd8-8a1d-71ea02faa3f6&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-11T10:30:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 217.0
+ },
+ {
   "id": "a644da3ef8c0bf3a",
   "source": "mivodo-marke-ford",
   "link": "https://redirect.mivodo.com/?entity_id=387be56f-874d-40d3-b7b6-8d7c9f8ccd20&entity_type=vehicle_monthly_offer",
@@ -7032,12 +8272,44 @@
   "last_rate": 326.0
  },
  {
+  "id": "e1446e22b9dda4da",
+  "source": "mivodo-marke-ford",
+  "link": "https://redirect.mivodo.com/?entity_id=b8381a29-018b-47f5-9303-2d6de0302e77&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-11T10:30:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 327.0
+ },
+ {
   "id": "379c4b92331bc34c",
   "source": "mivodo-marke-jeep",
   "link": "https://redirect.mivodo.com/?entity_id=bd0ce2f6-b225-4d4e-a242-5567f1c8d0ed&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-11T10:30:03",
   "last_seen": "2026-12-19T10:30:05",
   "last_rate": 322.0
+ },
+ {
+  "id": "9093c31b1836f34e",
+  "source": "mivodo-marke-jeep",
+  "link": "https://redirect.mivodo.com/?entity_id=a8a76813-d012-48dc-bf09-068f813eebe3&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-11T10:30:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 444.0
+ },
+ {
+  "id": "bd149b6c3a89baea",
+  "source": "mivodo-marke-kia",
+  "link": "https://redirect.mivodo.com/?entity_id=dcf09380-72b0-4603-93b9-c3dabef11559&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-11T10:30:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 333.0
+ },
+ {
+  "id": "1940daa0bc7690ef",
+  "source": "mivodo-marke-kia",
+  "link": "https://redirect.mivodo.com/?entity_id=25dc7c48-5965-426b-b5fb-813f785c223f&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-11T10:30:03",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 359.0
  },
  {
   "id": "e92e14241e0ee742",
@@ -7120,12 +8392,12 @@
   "last_rate": 222.0
  },
  {
-  "id": "dfbfb4f30b28f84f",
+  "id": "1023d955b865db46",
   "source": "allane-elektro-privat",
-  "link": "https://allane.de/de/liste/citroen-e-c3-486698?customerType=private",
+  "link": "https://allane.de/de/liste/citroen-e-c3-486685?customerType=private",
   "first_seen": "2026-12-11T10:30:03",
-  "last_seen": "2026-12-20T10:30:04",
-  "last_rate": 227.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 225.0
  },
  {
   "id": "006620277009ec1f",
@@ -7174,14 +8446,6 @@
   "first_seen": "2026-12-11T10:30:03",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 312.0
- },
- {
-  "id": "5be715db44215fca",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-zoe-bde7f3686dad1329df3aa05913195512-p/?offer_months=60",
-  "first_seen": "2026-12-13T10:30:07",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 225.0
  },
  {
   "id": "93eb43d52828d081",
@@ -7238,14 +8502,6 @@
   "first_seen": "2026-12-13T10:30:07",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": 179.0
- },
- {
-  "id": "34e309231d997c6f",
-  "source": "leasingmarkt-e-auto-gebraucht",
-  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-zoe/13449859?adVariant=42379419&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1890%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A23%257D",
-  "first_seen": "2026-12-13T10:30:07",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 225.0
  },
  {
   "id": "654d8369340c56f2",
@@ -7334,6 +8590,14 @@
   "first_seen": "2026-12-13T10:30:07",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 327.0
+ },
+ {
+  "id": "df3dc14111110dd3",
+  "source": "goleasy-marke-hyundai",
+  "link": "https://www.goleasy.de/inserate?dl=58fe854c-b65f-47ab-976a-dd43ab7769a1",
+  "first_seen": "2026-12-13T10:30:07",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 197.0
  },
  {
   "id": "e376df16f942cf85",
@@ -7456,20 +8720,20 @@
   "last_rate": 179.0
  },
  {
-  "id": "922241f74424a4bf",
-  "source": "mivodo-elektro",
-  "link": "https://redirect.mivodo.com/?entity_id=e1f177f5-f246-44af-972e-f9d5054496a1&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-13T10:30:07",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 179.0
- },
- {
   "id": "da1cfeb7d3f303ce",
   "source": "mivodo-marke-cupra",
   "link": "https://redirect.mivodo.com/?entity_id=884fb52b-8002-466e-bb60-390fed6a41ff&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-13T10:30:07",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 299.0
+ },
+ {
+  "id": "2fc1da86c39b2558",
+  "source": "mivodo-marke-hyundai",
+  "link": "https://redirect.mivodo.com/?entity_id=dbfe1c75-82f6-40c9-8b6a-77b38ebe60cb&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-13T10:30:07",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 269.0
  },
  {
   "id": "e4e164cc88e20058",
@@ -7486,6 +8750,14 @@
   "first_seen": "2026-12-13T10:30:07",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 475.62
+ },
+ {
+  "id": "08e97823c17c62bf",
+  "source": "mivodo-marke-mazda",
+  "link": "https://redirect.mivodo.com/?entity_id=556716bc-8c4c-4508-b182-05efa48184ab&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-13T10:30:07",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 484.81
  },
  {
   "id": "c6f9e95e18a126db",
@@ -7528,12 +8800,20 @@
   "last_rate": 1153.0
  },
  {
-  "id": "cb492a5b567b49cb",
-  "source": "mivodo-marke-renault",
-  "link": "https://redirect.mivodo.com/?entity_id=289753e6-4cee-456c-b0c6-0256648f4166&entity_type=vehicle_monthly_offer",
+  "id": "a858b7332d9a7ad0",
+  "source": "mivodo-marke-porsche",
+  "link": "https://redirect.mivodo.com/?entity_id=c4c5eabd-4af4-4d0a-ad4c-3dee7d51635f&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-13T10:30:07",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 225.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 1199.0
+ },
+ {
+  "id": "5ad0cf20297455de",
+  "source": "mivodo-marke-renault",
+  "link": "https://redirect.mivodo.com/?entity_id=f444c968-8fe7-4036-bebc-ca40b0df5a98&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-13T10:30:07",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 268.0
  },
  {
   "id": "365619335cc84dc0",
@@ -7592,14 +8872,6 @@
   "last_rate": 311.42
  },
  {
-  "id": "473c11f790eb01a2",
-  "source": "mivodo-marke-vw",
-  "link": "https://redirect.mivodo.com/?entity_id=ff70a612-4c20-462c-9027-d1faf2b2539d&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-13T10:30:07",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 311.0
- },
- {
   "id": "b34490b241c909d5",
   "source": "leasingmarkt-e-auto-neu-privat-10000km",
   "link": "https://www.leasingmarkt.de/leasing/pkw/mg-mg4/13300961?adVariant=42085540&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2683%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A112%257D",
@@ -7616,12 +8888,28 @@
   "last_rate": 394.0
  },
  {
-  "id": "4998925be5b2db26",
+  "id": "39489dbe8c9e496d",
   "source": "allane-elektro-privat",
-  "link": "https://allane.de/de/liste/citroen-e-c3-486691?customerType=private",
+  "link": "https://allane.de/de/liste/citroen-e-c3-486697?customerType=private",
   "first_seen": "2026-12-13T10:30:07",
-  "last_seen": "2026-12-19T10:30:05",
-  "last_rate": 225.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 227.0
+ },
+ {
+  "id": "994a5bf659302c97",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/citroen-e-c3-486686?customerType=private",
+  "first_seen": "2026-12-13T10:30:07",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 227.0
+ },
+ {
+  "id": "7311a6ba7c516a87",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/opel-frontera-483925?customerType=private",
+  "first_seen": "2026-12-13T10:30:07",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 350.0
  },
  {
   "id": "6396c135c966606f",
@@ -7640,12 +8928,12 @@
   "last_rate": null
  },
  {
-  "id": "87dded155ab38a7d",
-  "source": "lkc-gebraucht",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/bmw-ix-5530c946b3cde47556177bf59690fccc-p/?offer_months=39",
+  "id": "0cbb1d46ea608279",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-electric-45-essential-klima-ea504aa2ff27e7839c00f37d4c4201f5-p/?offer_months=48",
   "first_seen": "2026-12-14T10:30:04",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 679.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 149.0
  },
  {
   "id": "196066ecb1425bbe",
@@ -7680,20 +8968,12 @@
   "last_rate": 250.99
  },
  {
-  "id": "4a67ecd039a00651",
+  "id": "53e0380edd4a3d95",
   "source": "mivodo-marke-audi",
-  "link": "https://redirect.mivodo.com/?entity_id=4956584b-0126-43b6-afe7-f214e22a34c7&entity_type=vehicle_monthly_offer",
+  "link": "https://redirect.mivodo.com/?entity_id=17395788-7e27-4e1d-8703-704f7c93c8e7&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-14T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 477.67
- },
- {
-  "id": "f9a4740c28b4e34c",
-  "source": "mivodo-marke-audi",
-  "link": "https://redirect.mivodo.com/?entity_id=64871f75-1a18-43b4-b48c-f562e31344f0&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-14T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 478.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 475.0
  },
  {
   "id": "ca05220a17e31d6d",
@@ -7800,6 +9080,14 @@
   "last_rate": 141.42
  },
  {
+  "id": "3ee27fe75e07f9b6",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/leapmotor-t03-062024-70-kw-bev-3a693299dc0a3df82acd6de4f00c2487-p/?offer_months=48",
+  "first_seen": "2026-12-15T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 184.0
+ },
+ {
   "id": "0378979f0511f2a8",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-ioniq-3-trend-tech-nav-elektropak-wrmepum-22kw-73f45223c2233944057baca422e89d9a-p/?offer_months=48",
@@ -7816,12 +9104,20 @@
   "last_rate": 299.0
  },
  {
-  "id": "12e350f40367ac1d",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/opel-corsa-206dfd2870a5bc38c24aea2398102dea-p/?offer_months=48",
+  "id": "6febeb2bb2330cfe",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/bmw-ix2-09f5462d28d2b0797a0b07c377cfdb3e-p/?offer_months=42",
   "first_seen": "2026-12-15T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 304.37
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 579.0
+ },
+ {
+  "id": "55f46c595a0a652f",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/bmw-i5-75db1a11b3bf4ebace4ebb2b7abf68fd-p/?offer_months=48",
+  "first_seen": "2026-12-15T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 789.0
  },
  {
   "id": "cfed3312118c12ef",
@@ -7846,6 +9142,14 @@
   "first_seen": "2026-12-15T10:30:04",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 829.0
+ },
+ {
+  "id": "bf7b1d75bcbd61f7",
+  "source": "goleasy-marke-abarth",
+  "link": "https://www.goleasy.de/inserate?dl=2eeef03d-a262-4d80-87f3-c193b66c8e08",
+  "first_seen": "2026-12-15T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 292.0
  },
  {
   "id": "b3e2d713e5911fe8",
@@ -7896,20 +9200,20 @@
   "last_rate": 239.0
  },
  {
+  "id": "3bfae1fbdb1eb59f",
+  "source": "goleasy-marke-fiat",
+  "link": "https://www.goleasy.de/inserate?dl=5387b4a5-f099-49f0-8174-7a1c70841eba",
+  "first_seen": "2026-12-15T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 220.0
+ },
+ {
   "id": "cf083f625a10e884",
   "source": "goleasy-marke-ford",
   "link": "https://www.goleasy.de/inserate?dl=d711a8cc-8614-45b5-9357-5a5c7557b078",
   "first_seen": "2026-12-15T10:30:04",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 339.0
- },
- {
-  "id": "400a87b2d0bc041c",
-  "source": "goleasy-marke-hyundai",
-  "link": "https://www.goleasy.de/inserate?dl=5e3af457-8fda-435d-a18d-7839754df66e",
-  "first_seen": "2026-12-15T10:30:04",
-  "last_seen": "2026-12-22T10:30:04",
-  "last_rate": 246.0
  },
  {
   "id": "fb102d2ec8d5d906",
@@ -7992,6 +9296,14 @@
   "last_rate": 139.0
  },
  {
+  "id": "42fc62c06dc227b2",
+  "source": "mivodo-elektro",
+  "link": "https://redirect.mivodo.com/?entity_id=24168658-8a84-4ca7-b894-4cbdebd8979e&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-15T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 184.0
+ },
+ {
   "id": "9b2953312e32fa00",
   "source": "mivodo-marke-byd",
   "link": "https://redirect.mivodo.com/?entity_id=fba70008-fbf9-4a9e-931c-9385af6551bd&entity_type=vehicle_monthly_offer",
@@ -8030,6 +9342,22 @@
   "first_seen": "2026-12-15T10:30:04",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 403.5
+ },
+ {
+  "id": "d7899955c1c9bec8",
+  "source": "mivodo-marke-mazda",
+  "link": "https://redirect.mivodo.com/?entity_id=c48d1b4f-664a-4f71-bdb9-d0b5005bb7a3&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-15T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 449.39
+ },
+ {
+  "id": "2c49b0004c5e7bfe",
+  "source": "mivodo-marke-mazda",
+  "link": "https://redirect.mivodo.com/?entity_id=3392bca6-78e5-4e54-84eb-1443e6b771f0&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-15T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 462.96
  },
  {
   "id": "17250dd7244f4618",
@@ -8096,6 +9424,14 @@
   "last_rate": 209.0
  },
  {
+  "id": "4ec94b6d438219c0",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/leapmotor-t03-487284?customerType=private",
+  "first_seen": "2026-12-15T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 212.0
+ },
+ {
   "id": "1e1a3a60c4f88d2b",
   "source": "allane-elektro-privat",
   "link": "https://allane.de/de/liste/leapmotor-t03-487264?customerType=private",
@@ -8118,6 +9454,14 @@
   "first_seen": "2026-12-15T10:30:04",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": 227.0
+ },
+ {
+  "id": "e3bccd11cf6c433b",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/opel-frontera-483945?customerType=private",
+  "first_seen": "2026-12-15T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 350.0
  },
  {
   "id": "80de5e003974ef99",
@@ -8208,12 +9552,36 @@
   "last_rate": 276.17
  },
  {
+  "id": "d482efa01cc7ba3e",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-4-evolution-120-urban-range-kam-shz-pdc-uvp-7-4bcdc974fe6f702a7bf8cfac154a2294-p/?offer_months=60",
+  "first_seen": "2026-12-16T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 296.28
+ },
+ {
   "id": "1e21a8be40e72099",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/vw-id3-b2b94db5304ebbdf97d16ca03f7858c0-p/?offer_months=48",
   "first_seen": "2026-12-16T10:30:04",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 301.0
+ },
+ {
+  "id": "621486cbcf537604",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-500e-laprima-topplus-paket-rckfahrkamera-jbl-so-8aba36b71b2128a92015196ce928d3fe-p/?offer_months=60",
+  "first_seen": "2026-12-16T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 305.0
+ },
+ {
+  "id": "812ddace6c27f645",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-kona-bed76031f2b6678ad32d101c991ca44d-p/?offer_months=48",
+  "first_seen": "2026-12-16T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 313.78
  },
  {
   "id": "8f3dce479f57e241",
@@ -8232,12 +9600,44 @@
   "last_rate": 615.0
  },
  {
+  "id": "a15ea73fd51fd18b",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/fiat-grande_panda/13437596?adVariant=42178228&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2980%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A10%257D",
+  "first_seen": "2026-12-16T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 217.0
+ },
+ {
+  "id": "09d2f3375ae3346b",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/abarth-500/13445100?adVariant=42275808&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2965%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A20%257D",
+  "first_seen": "2026-12-16T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 238.0
+ },
+ {
   "id": "40a530b68a9441d8",
   "source": "leasingmarkt-e-auto-neu-privat",
   "link": "https://www.leasingmarkt.de/leasing/pkw/skoda-epiq/13459510?adVariant=42665502&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3036%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A33%257D",
   "first_seen": "2026-12-16T10:30:04",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 253.0
+ },
+ {
+  "id": "64377d37ada3d13e",
+  "source": "goleasy-abo-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=e6a07786-c90e-40ca-91e4-da34ac834ce5",
+  "first_seen": "2026-12-16T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 860.0
+ },
+ {
+  "id": "ca4467d73d4c1869",
+  "source": "goleasy-marke-byd",
+  "link": "https://www.goleasy.de/inserate?dl=c857852d-8c82-421d-b7f0-4a7e2f835092",
+  "first_seen": "2026-12-16T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 439.73
  },
  {
   "id": "9263452d80974c96",
@@ -8294,6 +9694,14 @@
   "first_seen": "2026-12-16T10:30:04",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 445.0
+ },
+ {
+  "id": "d399e23fccc9f3a8",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=f534d568-b5ab-4844-8030-82d985513db8&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-16T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 538.99
  },
  {
   "id": "ed07c7a0c8bd66ae",
@@ -8536,6 +9944,22 @@
   "last_rate": 363.0
  },
  {
+  "id": "381324ebb95fa36f",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/dacia-spring-487607?customerType=private",
+  "first_seen": "2026-12-16T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 430.0
+ },
+ {
+  "id": "fd61540dc0f05c3d",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/opel-corsa-487569?customerType=private",
+  "first_seen": "2026-12-16T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 604.0
+ },
+ {
   "id": "199697ebb4012527",
   "source": "mydealz-rss-autos",
   "link": "https://www.mydealz.de/deals/vw-tiguan-r-line-15-etsi-mit-150-ps-und-7-gang-dsg-head-up-display-hd-matrix-area-view-park-assist-pro-el-ahk-eu-neuwagen-2896377?utm_source=rss&utm_medium=rss&utm_campaign=group-autos&utm_content=vw-tiguan-r-line-15-etsi-mit-150-ps-und-7-gang-dsg-head-up-display-hd-matrix-area-view-park-assist-pro-el-ahk-eu-neuwagen-2896377",
@@ -8584,20 +10008,12 @@
   "last_rate": null
  },
  {
-  "id": "3b35f712de783f03",
+  "id": "fad380948a658fce",
   "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-zoe-intens-r135-ze-50-navigationsitzheizung-86a1987248d39035e0a8031b2d8c6b29-p/?offer_months=60",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-zoe-e-tech-paket-evolution-ev50-110hp-c34e5a228c507b6f6a33634f9ff5896f-p/?offer_months=60",
   "first_seen": "2026-12-17T10:30:05",
-  "last_seen": "2026-12-18T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
   "last_rate": 199.0
- },
- {
-  "id": "cf7b4730d547c953",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-grande-panda-la-prima-44-kwh-navi-kam-led-a6825e639c98a94988b920112aa1be62-p/?offer_months=60",
-  "first_seen": "2026-12-17T10:30:05",
-  "last_seen": "2026-12-17T10:30:05",
-  "last_rate": 209.0
  },
  {
   "id": "19b587010704041a",
@@ -8616,14 +10032,6 @@
   "last_rate": 241.95
  },
  {
-  "id": "828d5ab5b8d07cea",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-twingo-techno-80-urban-range-e2d53216cd395b01e8622a5a27c3680a-p/?offer_months=60",
-  "first_seen": "2026-12-17T10:30:05",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 248.56
- },
- {
   "id": "f01cb76118934176",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/skoda-epiq-0f165d655aaead00eef070038a0cf4f3-p/?offer_months=48",
@@ -8640,11 +10048,27 @@
   "last_rate": 259.0
  },
  {
+  "id": "8292921c30f17b29",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-zoe-af2ebb0045337fe8ba345f2388ad3790-p/?offer_months=36",
+  "first_seen": "2026-12-17T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 259.0
+ },
+ {
   "id": "fc4bb3a1bd5e9ac5",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/leapmotor-b05-3db991ac77de023d14eb920a275358f7-p/?offer_months=48",
   "first_seen": "2026-12-17T10:30:05",
   "last_seen": "2026-12-17T10:30:05",
+  "last_rate": 269.0
+ },
+ {
+  "id": "76c22cc4ba59da2f",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-twingo-techno-urban-range-ccsnavipdcshz-33fbb9f5884679af6e1e6d3667b1855c-p/?offer_months=60",
+  "first_seen": "2026-12-17T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
   "last_rate": 269.0
  },
  {
@@ -8669,14 +10093,6 @@
   "link": "http://www.leasingkostencheck.de/leasingangebot/peugeot-e-208-business-klima-pdc-shz-kamera-navi-led-81a8bd698ef61c245406bf1372f57b80-p/?offer_months=60",
   "first_seen": "2026-12-17T10:30:05",
   "last_seen": "2026-12-18T10:30:04",
-  "last_rate": 289.0
- },
- {
-  "id": "c53ed84965335b14",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-twingo-techno-urbane-range-ccspdcsafety-paket-b6746000d80058034b802951650cc8c1-p/?offer_months=60",
-  "first_seen": "2026-12-17T10:30:05",
-  "last_seen": "2026-12-19T10:30:05",
   "last_rate": 289.0
  },
  {
@@ -8758,6 +10174,14 @@
   "first_seen": "2026-12-17T10:30:05",
   "last_seen": "2026-12-17T10:30:05",
   "last_rate": 969.0
+ },
+ {
+  "id": "839d37e92c25dc0b",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-zoe/13461083?adVariant=42668471&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1871%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A24%257D",
+  "first_seen": "2026-12-17T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 259.0
  },
  {
   "id": "a0581df40d0dc9fc",
@@ -8848,6 +10272,14 @@
   "last_rate": 329.0
  },
  {
+  "id": "a7ee8c447669eead",
+  "source": "goleasy-marke-abarth",
+  "link": "https://www.goleasy.de/inserate?dl=2dd48761-30a1-458c-b772-33984b2fbbc9",
+  "first_seen": "2026-12-17T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 232.0
+ },
+ {
   "id": "0940cca79ac03a12",
   "source": "goleasy-marke-alpine",
   "link": "https://www.goleasy.de/inserate?dl=7bc5e705-7fb6-4d8b-a713-7a5a16312d6a",
@@ -8878,6 +10310,14 @@
   "first_seen": "2026-12-17T10:30:05",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 179.0
+ },
+ {
+  "id": "a82ca302cd501aa2",
+  "source": "goleasy-marke-dacia",
+  "link": "https://www.goleasy.de/inserate?dl=8203f499-fb15-4704-99e0-37aa9488aab3",
+  "first_seen": "2026-12-17T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 209.0
  },
  {
   "id": "48d1936a0cc3f8d9",
@@ -9128,12 +10568,12 @@
   "last_rate": 399.66
  },
  {
-  "id": "8a02b7ce766f2e83",
+  "id": "5461025bb628ee5e",
   "source": "mivodo-marke-nissan",
-  "link": "https://redirect.mivodo.com/?entity_id=34e6f2fb-05b2-4bb7-a520-32440a341843&entity_type=vehicle_monthly_offer",
+  "link": "https://redirect.mivodo.com/?entity_id=e19cb03f-25c9-49b1-888d-048a7b0a4761&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-17T10:30:05",
-  "last_seen": "2026-12-22T10:30:04",
-  "last_rate": 392.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 350.0
  },
  {
   "id": "d1b277e3896ad576",
@@ -9158,6 +10598,14 @@
   "first_seen": "2026-12-17T10:30:05",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 477.52
+ },
+ {
+  "id": "1732fae248ff2a55",
+  "source": "mivodo-marke-renault",
+  "link": "https://redirect.mivodo.com/?entity_id=e3d90a2f-3a76-4d0d-8f4f-defab0c6a18a&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-17T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 259.0
  },
  {
   "id": "2052c162f8cc6079",
@@ -9240,19 +10688,19 @@
   "last_rate": 212.0
  },
  {
+  "id": "488a0e48d834af27",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/leapmotor-t03-487262?customerType=private",
+  "first_seen": "2026-12-17T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 216.0
+ },
+ {
   "id": "7fdfec69ef9fd789",
   "source": "allane-elektro-privat",
   "link": "https://allane.de/de/liste/opel-frontera-483950?customerType=private",
   "first_seen": "2026-12-17T10:30:05",
   "last_seen": "2026-12-17T10:30:05",
-  "last_rate": 350.0
- },
- {
-  "id": "1a994efeb9855a95",
-  "source": "allane-elektro-privat",
-  "link": "https://allane.de/de/liste/opel-frontera-483957?customerType=private",
-  "first_seen": "2026-12-17T10:30:05",
-  "last_seen": "2026-12-18T10:30:04",
   "last_rate": 350.0
  },
  {
@@ -9272,11 +10720,11 @@
   "last_rate": 363.0
  },
  {
-  "id": "0bbd8fa5ccee45eb",
+  "id": "c72652167bbb2de0",
   "source": "allane-elektro-privat",
-  "link": "https://allane.de/de/liste/leapmotor-b10-487390?customerType=private",
+  "link": "https://allane.de/de/liste/leapmotor-b10-487376?customerType=private",
   "first_seen": "2026-12-17T10:30:05",
-  "last_seen": "2026-12-17T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
   "last_rate": 363.0
  },
  {
@@ -9472,6 +10920,14 @@
   "last_rate": 179.0
  },
  {
+  "id": "8d109bfde9574e00",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/citroen-e_c3/13378985?adVariant=40136439&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2980%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A11%257D",
+  "first_seen": "2026-12-18T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 220.0
+ },
+ {
   "id": "b0e8cbbc2b353fa3",
   "source": "leasingmarkt-e-auto-neu-privat",
   "link": "https://www.leasingmarkt.de/leasing/pkw/fiat-grande_panda/13465182?adVariant=42682660&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3036%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A24%257D",
@@ -9536,14 +10992,6 @@
   "last_rate": 257.65
  },
  {
-  "id": "de8cf59a0eec9b84",
-  "source": "goleasy-marke-leapmotor",
-  "link": "https://www.goleasy.de/inserate?dl=17e6f0ce-3a8a-42b3-a21e-c3cf53a45f98",
-  "first_seen": "2026-12-18T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 267.08
- },
- {
   "id": "89e73a2402bd4a03",
   "source": "goleasy-marke-skoda",
   "link": "https://www.goleasy.de/inserate?dl=8b1a1f6f-9d4d-4073-899e-0bb46d09355d",
@@ -9584,6 +11032,14 @@
   "last_rate": 149.0
  },
  {
+  "id": "075d3719822e5899",
+  "source": "mivodo-elektro",
+  "link": "https://redirect.mivodo.com/?entity_id=5f83caf2-d54e-4a33-bff2-fe98dfe9c20c&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-18T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 179.0
+ },
+ {
   "id": "5ebd7b1bb5ffad8b",
   "source": "mivodo-elektro",
   "link": "https://redirect.mivodo.com/?entity_id=79e66782-ab60-4320-99a2-51648e032eda&entity_type=vehicle_monthly_offer",
@@ -9598,6 +11054,22 @@
   "first_seen": "2026-12-18T10:30:04",
   "last_seen": "2026-12-19T10:30:05",
   "last_rate": 179.0
+ },
+ {
+  "id": "fd8c64f21939e62e",
+  "source": "mivodo-marke-bmw",
+  "link": "https://redirect.mivodo.com/?entity_id=43a1abe9-bf0b-4d3f-99fb-16d2e09525de&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-18T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 319.61
+ },
+ {
+  "id": "fc2146eaef967e9f",
+  "source": "mivodo-marke-bmw",
+  "link": "https://redirect.mivodo.com/?entity_id=d5612396-78aa-4885-bbfd-8a0022b61dc2&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-18T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 320.0
  },
  {
   "id": "09fa32845ddc2c69",
@@ -9632,14 +11104,6 @@
   "last_rate": 326.89
  },
  {
-  "id": "10640503a0de3d67",
-  "source": "mivodo-marke-cupra",
-  "link": "https://redirect.mivodo.com/?entity_id=7692edfe-c65e-4f55-8640-ec416f3fdd65&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-18T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 331.0
- },
- {
   "id": "e4f0f2cb599bdf43",
   "source": "mivodo-marke-cupra",
   "link": "https://redirect.mivodo.com/?entity_id=08447c7c-d2a6-435d-8f55-a370f63607fe&entity_type=vehicle_monthly_offer",
@@ -9656,6 +11120,14 @@
   "last_rate": 341.53
  },
  {
+  "id": "579825b473b9a3ef",
+  "source": "mivodo-marke-fiat",
+  "link": "https://redirect.mivodo.com/?entity_id=48311626-9501-4531-9314-83887cd5360d&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-18T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 217.0
+ },
+ {
   "id": "b3309fcde56bff2e",
   "source": "mivodo-marke-fiat",
   "link": "https://redirect.mivodo.com/?entity_id=c204af9a-1296-4246-8b4b-abd25ec1893b&entity_type=vehicle_monthly_offer",
@@ -9670,14 +11142,6 @@
   "first_seen": "2026-12-18T10:30:04",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 269.0
- },
- {
-  "id": "069eb2ffc1b16dcd",
-  "source": "mivodo-marke-nissan",
-  "link": "https://redirect.mivodo.com/?entity_id=e33a40e1-9b14-4cc8-a379-5b2eba1c3a28&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-18T10:30:04",
-  "last_seen": "2026-12-20T10:30:04",
-  "last_rate": 392.0
  },
  {
   "id": "34f6719e58b782d8",
@@ -9752,6 +11216,14 @@
   "last_rate": 259.0
  },
  {
+  "id": "821281a5b9db7e07",
+  "source": "meinauto-elektro-privat",
+  "link": "https://www.meinauto.de/fahrzeugsuche/detail/26e33f8b1459c54f97ddd66b796ba53fe2ef6813",
+  "first_seen": "2026-12-18T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 323.0
+ },
+ {
   "id": "f241329171344309",
   "source": "leasingmarkt-e-auto-neu-privat-10000km",
   "link": "https://www.leasingmarkt.de/leasing/pkw/fiat-500e/13424763?adVariant=42677781&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2687%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A87%257D",
@@ -9765,6 +11237,14 @@
   "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_3/13441810?adVariant=42180925&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3002%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A67%257D",
   "first_seen": "2026-12-18T10:30:04",
   "last_seen": "2026-12-22T15:53:32",
+  "last_rate": 279.0
+ },
+ {
+  "id": "254844527c5c8d0a",
+  "source": "leasingmarkt-e-auto-neu-privat-10000km",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-ioniq_3/13414376?adVariant=41332317&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2965%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A67%257D",
+  "first_seen": "2026-12-18T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
   "last_rate": 279.0
  },
  {
@@ -9808,12 +11288,12 @@
   "last_rate": 225.0
  },
  {
-  "id": "ad907403a62a6094",
+  "id": "f33bbeba67db7d58",
   "source": "allane-elektro-privat",
-  "link": "https://allane.de/de/liste/leapmotor-b10-487350?customerType=private",
+  "link": "https://allane.de/de/liste/opel-frontera-487588?customerType=private",
   "first_seen": "2026-12-18T10:30:04",
-  "last_seen": "2026-12-18T10:30:04",
-  "last_rate": 357.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 344.0
  },
  {
   "id": "753dc5b4a084c362",
@@ -9821,6 +11301,14 @@
   "link": "https://allane.de/de/liste/leapmotor-b10-487360?customerType=private",
   "first_seen": "2026-12-18T10:30:04",
   "last_seen": "2026-12-18T10:30:04",
+  "last_rate": 363.0
+ },
+ {
+  "id": "f409c133606f4b9d",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/leapmotor-b10-487383?customerType=private",
+  "first_seen": "2026-12-18T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
   "last_rate": 363.0
  },
  {
@@ -9888,20 +11376,20 @@
   "last_rate": 312.0
  },
  {
+  "id": "fb8737d4f7abc5e7",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-500-elektro-abarth-basis-a2a10e3b98e52b3fd9d294b22c840b86-p/?offer_months=36",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 238.0
+ },
+ {
   "id": "49cd2272318eb362",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/abarth-500-elektro-basis-3332907df9f7d17443487b86006e5789-p/?offer_months=36",
   "first_seen": "2026-12-19T10:30:05",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": 238.0
- },
- {
-  "id": "bfab511c7bb3e71a",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-e-up-move-61kw-rearviewledklimapdc-1bedf1f8810726bc534710349fceaeef-p/?offer_months=48",
-  "first_seen": "2026-12-19T10:30:05",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 263.0
  },
  {
   "id": "bdb6266ea909d1f3",
@@ -9936,6 +11424,14 @@
   "last_rate": 283.0
  },
  {
+  "id": "685fee8f0717eb54",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-e-up-move-up-61kw-rearviewnaviledklima-3cc0f2318361e0fae767d13a2b571ca0-p/?offer_months=42",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 284.0
+ },
+ {
   "id": "a61b6dedff13699c",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/skoda-epiq-40-selection-3-monate-lieferzeit-afe381332ae9b5efd4e458514785e859-p/?offer_months=48",
@@ -9960,28 +11456,12 @@
   "last_rate": 292.0
  },
  {
-  "id": "6a49244c899800ad",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-4-evolution-120-urban-range-kam-shz-pdc-4ed7c818ec3453c3233b2ba9d224c199-p/?offer_months=60",
-  "first_seen": "2026-12-19T10:30:05",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 296.28
- },
- {
   "id": "7dbd5fc51f3492cb",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/vw-id3-017b89317939fdc2c5133e23b4ff1f7c-p/?offer_months=48",
   "first_seen": "2026-12-19T10:30:05",
   "last_seen": "2026-12-20T10:30:04",
   "last_rate": 299.0
- },
- {
-  "id": "7d0db1ce1435dcc8",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-500e-laprima-topplus-paket-rckfahrkamera-jbl-so-38c1edfb0537ea2dc427443b38f41df2-p/?offer_months=60",
-  "first_seen": "2026-12-19T10:30:05",
-  "last_seen": "2026-12-19T10:30:05",
-  "last_rate": 305.0
  },
  {
   "id": "02da51e8fd8f3c22",
@@ -10008,12 +11488,36 @@
   "last_rate": 519.0
  },
  {
+  "id": "f0af4c24f9f8196f",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_4/13368982?adVariant=40319008&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1871%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A34%257D",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 301.0
+ },
+ {
+  "id": "e50e873a6b5d00bc",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/hyundai-inster/13323160?adVariant=39186285&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2965%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A64%257D",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 277.0
+ },
+ {
   "id": "f7cce84f2da5d4fb",
   "source": "goleasy-privat-e-auto",
   "link": "https://www.goleasy.de/inserate?dl=3871762e-d066-43a6-8d46-5459793713a8",
   "first_seen": "2026-12-19T10:30:05",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 199.52
+ },
+ {
+  "id": "712b9e9496e7dce4",
+  "source": "goleasy-abo-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=ea8861b0-13b9-407c-856d-1417a7f0091a",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 875.0
  },
  {
   "id": "c9f615de71c4464c",
@@ -10120,6 +11624,14 @@
   "last_rate": 359.0
  },
  {
+  "id": "910ad8d6d033dd1e",
+  "source": "goleasy-marke-leapmotor",
+  "link": "https://www.goleasy.de/inserate?dl=7d4041d4-7ac7-4d4d-a0d1-842fb31df342",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 109.0
+ },
+ {
   "id": "87cdfbb2cefc40a2",
   "source": "goleasy-marke-leapmotor",
   "link": "https://www.goleasy.de/inserate?dl=c4c6d17c-21a6-4175-a630-00135f6a04f8",
@@ -10160,6 +11672,14 @@
   "last_rate": 499.0
  },
  {
+  "id": "be4bf2d5f37ba61b",
+  "source": "goleasy-marke-renault",
+  "link": "https://www.goleasy.de/inserate?dl=b54afd80-2127-485a-b41a-bb94c0235d85",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 159.0
+ },
+ {
   "id": "d425618065d946eb",
   "source": "goleasy-marke-volkswagen",
   "link": "https://www.goleasy.de/inserate?dl=5f099196-dcf7-4813-9258-45ebce3cd5cd",
@@ -10190,14 +11710,6 @@
   "first_seen": "2026-12-19T10:30:05",
   "last_seen": "2026-12-19T10:30:05",
   "last_rate": 159.0
- },
- {
-  "id": "5a15b558d86e25be",
-  "source": "mivodo-marke-audi",
-  "link": "https://redirect.mivodo.com/?entity_id=80dc06cd-a89a-4e90-acc7-e531323b27e2&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-19T10:30:05",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 479.0
  },
  {
   "id": "e940b76ee7a9665b",
@@ -10232,6 +11744,14 @@
   "last_rate": 357.56
  },
  {
+  "id": "bbe8e4ea524a1306",
+  "source": "mivodo-marke-cupra",
+  "link": "https://redirect.mivodo.com/?entity_id=ba59fcff-38f9-4fe5-aa46-c235eb7edbe1&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 284.0
+ },
+ {
   "id": "ea3a4b8083966914",
   "source": "mivodo-marke-cupra",
   "link": "https://redirect.mivodo.com/?entity_id=2d02b028-1985-407c-a31d-1f047a196cf2&entity_type=vehicle_monthly_offer",
@@ -10240,20 +11760,20 @@
   "last_rate": 307.0
  },
  {
-  "id": "77bea723da7e0161",
-  "source": "mivodo-marke-cupra",
-  "link": "https://redirect.mivodo.com/?entity_id=1684820b-4e04-4a5b-8bc4-76041045874f&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-19T10:30:05",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 309.0
- },
- {
   "id": "bd119dd553d16d17",
   "source": "mivodo-marke-cupra",
   "link": "https://redirect.mivodo.com/?entity_id=b4f60eff-0e4a-4a74-a80d-2405339c6ae8&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-19T10:30:05",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 334.0
+ },
+ {
+  "id": "41d1a28d9c1720f9",
+  "source": "mivodo-marke-fiat",
+  "link": "https://redirect.mivodo.com/?entity_id=e2a09e1e-1ebf-42ae-8279-d037319727c7&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 219.0
  },
  {
   "id": "d73938e8f09a6a61",
@@ -10272,20 +11792,76 @@
   "last_rate": 340.0
  },
  {
-  "id": "55c30f4e629a9d86",
-  "source": "mivodo-marke-mercedes-benz",
-  "link": "https://redirect.mivodo.com/?entity_id=224c3ed7-743f-4cf9-8361-4ccee5a29df3&entity_type=vehicle_monthly_offer",
+  "id": "ed2a578d99449a08",
+  "source": "mivodo-marke-mazda",
+  "link": "https://redirect.mivodo.com/?entity_id=5abe6899-1c3e-49f0-8f40-9fa7de9a5efa&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-19T10:30:05",
-  "last_seen": "2026-12-19T10:30:05",
-  "last_rate": 571.01
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 407.99
  },
  {
-  "id": "340566d912122a5d",
-  "source": "mivodo-marke-mercedes-benz",
-  "link": "https://redirect.mivodo.com/?entity_id=b3f2c36d-182d-41c4-a6d1-b116d1da1518&entity_type=vehicle_monthly_offer",
+  "id": "e044e4570eaee25f",
+  "source": "mivodo-marke-peugeot",
+  "link": "https://redirect.mivodo.com/?entity_id=f783fa98-dd24-4479-a80f-8c6cd3e8c331&entity_type=vehicle_monthly_offer",
   "first_seen": "2026-12-19T10:30:05",
-  "last_seen": "2026-12-19T10:30:05",
-  "last_rate": 892.3
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 316.06
+ },
+ {
+  "id": "8fa221acb900a55e",
+  "source": "mivodo-marke-peugeot",
+  "link": "https://redirect.mivodo.com/?entity_id=621fb344-10de-4ae3-b8c0-93abe944ee36&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 321.82
+ },
+ {
+  "id": "f6a4fc3fa20bba11",
+  "source": "mivodo-marke-peugeot",
+  "link": "https://redirect.mivodo.com/?entity_id=f1235f7c-6e1f-455a-93ff-9b3fc6d38bfe&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 334.44
+ },
+ {
+  "id": "e6f481b4ddfca72e",
+  "source": "mivodo-marke-peugeot",
+  "link": "https://redirect.mivodo.com/?entity_id=d4b07f18-fe72-4e98-b03d-3655cb1a0770&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 343.14
+ },
+ {
+  "id": "bd9d2c03fd17654b",
+  "source": "mivodo-marke-peugeot",
+  "link": "https://redirect.mivodo.com/?entity_id=863fdfcf-9d78-435e-afc3-c1b986ae80c3&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 347.36
+ },
+ {
+  "id": "3774610c236a6acf",
+  "source": "mivodo-marke-peugeot",
+  "link": "https://redirect.mivodo.com/?entity_id=be645b2e-223d-4b2a-883d-989293de25b2&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 358.48
+ },
+ {
+  "id": "8ff0188a0b005b24",
+  "source": "mivodo-marke-porsche",
+  "link": "https://redirect.mivodo.com/?entity_id=8a72e6ba-dbf9-488e-9b18-2b6ddb9a0d97&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 1249.0
+ },
+ {
+  "id": "96939ce5a0895261",
+  "source": "mivodo-marke-porsche",
+  "link": "https://redirect.mivodo.com/?entity_id=e2cd70ee-22d0-4347-87f2-3ecf21abe1ba&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 1249.0
  },
  {
   "id": "3a7b456b4ffb731a",
@@ -10358,6 +11934,14 @@
   "first_seen": "2026-12-19T10:30:05",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 344.0
+ },
+ {
+  "id": "2b6fc875f7fad7f3",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/leapmotor-b10-487349?customerType=private",
+  "first_seen": "2026-12-19T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 357.0
  },
  {
   "id": "21d15615285228d4",
@@ -10480,14 +12064,6 @@
   "last_rate": 246.0
  },
  {
-  "id": "bf5a091b8b39bbdf",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-e-up-move-up-61kw-rearviewklimapdcshzled-510b2a6f56330709569620ba6dc88a49-p/?offer_months=42",
-  "first_seen": "2026-12-20T10:30:04",
-  "last_seen": "2026-12-20T10:30:04",
-  "last_rate": 284.0
- },
- {
   "id": "52a26fe53e72d0a3",
   "source": "lkc-ohne-anzahlung-privat",
   "link": "http://www.leasingkostencheck.de/leasingangebot/renault-twingo-techno-80-urban-range-e-tech-ledtempo-133091c3182cc21bf1c4788cd8961fa0-p/?offer_months=60",
@@ -10568,22 +12144,6 @@
   "last_rate": 324.45
  },
  {
-  "id": "6e4c9fd558d15093",
-  "source": "allane-elektro-privat",
-  "link": "https://allane.de/de/liste/leapmotor-t03-487291?customerType=private",
-  "first_seen": "2026-12-20T10:30:04",
-  "last_seen": "2026-12-20T10:30:04",
-  "last_rate": 212.0
- },
- {
-  "id": "e118ffda9240b4af",
-  "source": "allane-elektro-privat",
-  "link": "https://allane.de/de/liste/leapmotor-t03-487266?customerType=private",
-  "first_seen": "2026-12-20T10:30:04",
-  "last_seen": "2026-12-20T10:30:04",
-  "last_rate": 216.0
- },
- {
   "id": "f2383e299c3260bd",
   "source": "allane-elektro-privat",
   "link": "https://allane.de/de/liste/citroen-e-c3-486703?customerType=private",
@@ -10608,12 +12168,68 @@
   "last_rate": 357.0
  },
  {
-  "id": "5be4b0af894f5ac5",
-  "source": "allane-elektro-privat",
-  "link": "https://allane.de/de/liste/leapmotor-b10-487343?customerType=private",
+  "id": "dc130d9c2928884a",
+  "source": "mydealz-rss-autos",
+  "link": "https://www.mydealz.de/deals/citroen-c3-you-turbo101psauch-als-plus-mit-automatik110ps-hybridfur-15615eur-oder-citroen-c3-elektro-113-ps-fur-15913eurdeutsches-best-2898799?utm_source=rss&utm_medium=rss&utm_campaign=group-autos&utm_content=citroen-c3-you-turbo101psauch-als-plus-mit-automatik110ps-hybridfur-15615eur-oder-citroen-c3-elektro-113-ps-fur-15913eurdeutsches-best-2898799",
   "first_seen": "2026-12-20T10:30:04",
-  "last_seen": "2026-12-22T10:30:04",
-  "last_rate": 363.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": null
+ },
+ {
+  "id": "27c5b2f1f9f4c9ce",
+  "source": "mydealz-rss-autos",
+  "link": "https://www.mydealz.de/deals/vw-volkswagen-polo-life-10-l-59-kw-80-ps-5-gang-2898643?utm_source=rss&utm_medium=rss&utm_campaign=group-autos&utm_content=vw-volkswagen-polo-life-10-l-59-kw-80-ps-5-gang-2898643",
+  "first_seen": "2026-12-20T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 1500.0
+ },
+ {
+  "id": "91eb79b64532a9c5",
+  "source": "mydealz-rss-autos",
+  "link": "https://www.mydealz.de/deals/volkswagen-vw-caddy-trend-15-l-tsi-85-kw-6-gang-schaltgetriebe-2898513?utm_source=rss&utm_medium=rss&utm_campaign=group-autos&utm_content=volkswagen-vw-caddy-trend-15-l-tsi-85-kw-6-gang-schaltgetriebe-2898513",
+  "first_seen": "2026-12-20T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 891.0
+ },
+ {
+  "id": "88b4028bb3bd185d",
+  "source": "mydealz-rss-autos",
+  "link": "https://www.mydealz.de/deals/skoda-elroq-60-selection-inkl-lieferung-190-ps4-j-garantiekameraaccledshznavi-85er-selection286-ps-fur-36999eur-eu-neuwagen-tz-2898488?utm_source=rss&utm_medium=rss&utm_campaign=group-autos&utm_content=skoda-elroq-60-selection-inkl-lieferung-190-ps4-j-garantiekameraaccledshznavi-85er-selection286-ps-fur-36999eur-eu-neuwagen-tz-2898488",
+  "first_seen": "2026-12-20T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": null
+ },
+ {
+  "id": "694b2923e0cb04ba",
+  "source": "mydealz-rss-autos",
+  "link": "https://www.mydealz.de/deals/kia-ev6-air-170-ps-63-kwh-auch-earth-o-gt-line-o-84-kwh-229-ps-325-ps-awdrwd-oder-gt-650ps-dt-neuwagen-eroberung-2898462?utm_source=rss&utm_medium=rss&utm_campaign=group-autos&utm_content=kia-ev6-air-170-ps-63-kwh-auch-earth-o-gt-line-o-84-kwh-229-ps-325-ps-awdrwd-oder-gt-650ps-dt-neuwagen-eroberung-2898462",
+  "first_seen": "2026-12-20T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": null
+ },
+ {
+  "id": "fea1b7300db3a500",
+  "source": "mydealz-rss-autos",
+  "link": "https://www.mydealz.de/deals/audi-a5-avant-e-hybrid-quattro299psautomatikforderfahig103km-elektrischallraddeutsches-neufahrzeug360kameranavishzstandheizung-2898386?utm_source=rss&utm_medium=rss&utm_campaign=group-autos&utm_content=audi-a5-avant-e-hybrid-quattro299psautomatikforderfahig103km-elektrischallraddeutsches-neufahrzeug360kameranavishzstandheizung-2898386",
+  "first_seen": "2026-12-20T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": null
+ },
+ {
+  "id": "c8988411de04f5de",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-ioniq-3-trend-tech-nav-elektropak-wrmepum-22kw-e024caa03f14be4d5bb8dd868992c71c-p/?offer_months=48",
+  "first_seen": "2026-12-21T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 259.0
+ },
+ {
+  "id": "2579a9b58b88693b",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-twingo-techno-80-urban-range-e-tech-e-frderung-41910c2ebb11295de8e844fee481b1ff-p/?offer_months=60",
+  "first_seen": "2026-12-21T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 289.0
  },
  {
   "id": "b5ad5f65ac7c0300",
@@ -10640,6 +12256,14 @@
   "last_rate": 516.0
  },
  {
+  "id": "0c60e7ae1a85768c",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-q6-e-tron-81d3db3aba7f4ca63736a683f5c75f62-p/?offer_months=36",
+  "first_seen": "2026-12-21T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 529.0
+ },
+ {
   "id": "559e1ade272d5d7d",
   "source": "lkc-gebraucht",
   "link": "http://www.leasingkostencheck.de/leasingangebot/audi-s6-e-tron-33917e6d30454d69056e4a7e337b78cf-p/?offer_months=24",
@@ -10654,14 +12278,6 @@
   "first_seen": "2026-12-21T10:30:04",
   "last_seen": "2026-12-21T10:30:04",
   "last_rate": 687.0
- },
- {
-  "id": "02c11261c2068583",
-  "source": "lkc-gebraucht",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-s6-e-tron-72297d9fc834340bce5c099db80e0205-p/?offer_months=24",
-  "first_seen": "2026-12-21T10:30:04",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 698.0
  },
  {
   "id": "4f2747f218241816",
@@ -10702,14 +12318,6 @@
   "first_seen": "2026-12-21T10:30:04",
   "last_seen": "2026-12-22T10:30:04",
   "last_rate": 319.0
- },
- {
-  "id": "3f5b985721f4c809",
-  "source": "mivodo-marke-audi",
-  "link": "https://redirect.mivodo.com/?entity_id=ac95f82d-cc34-4a48-884e-079bed305732&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-21T10:30:04",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 479.0
  },
  {
   "id": "6ac5f97c8eaced94",
@@ -10760,6 +12368,14 @@
   "last_rate": 269.0
  },
  {
+  "id": "f4ced406bae52a50",
+  "source": "leasingmarkt-e-auto-neu-privat-10000km",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_cross/13410772?adVariant=41067092&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2531%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A111%257D",
+  "first_seen": "2026-12-21T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 328.44
+ },
+ {
   "id": "f51d24c9f56b4583",
   "source": "allane-elektro-privat",
   "link": "https://allane.de/de/liste/leapmotor-t03-487282?customerType=private",
@@ -10774,14 +12390,6 @@
   "first_seen": "2026-12-21T10:30:04",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": 216.0
- },
- {
-  "id": "34e5d6cbf2f2e67a",
-  "source": "allane-elektro-privat",
-  "link": "https://allane.de/de/liste/opel-frontera-483942?customerType=private",
-  "first_seen": "2026-12-21T10:30:04",
-  "last_seen": "2026-12-21T10:30:04",
-  "last_rate": 350.0
  },
  {
   "id": "8ea8328112b552fa",
@@ -10808,20 +12416,52 @@
   "last_rate": 363.0
  },
  {
-  "id": "96e747f88682da2a",
-  "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-kangoo-b5e602488b88f6fbf17501db8e848dd0-p/?offer_months=60",
-  "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 199.0
+  "id": "a235f65f7bb65c71",
+  "source": "mydealz-rss-autos",
+  "link": "https://www.mydealz.de/deals/volvo-xc40-b3-essential-2027er-facelift-163-ps-7-gang-dct-fur-31490eur-inkl-uberfuhrung-uvp-43990eur-auch-coreplusultra-2898929?utm_source=rss&utm_medium=rss&utm_campaign=group-autos&utm_content=volvo-xc40-b3-essential-2027er-facelift-163-ps-7-gang-dct-fur-31490eur-inkl-uberfuhrung-uvp-43990eur-auch-coreplusultra-2898929",
+  "first_seen": "2026-12-21T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": null
  },
  {
-  "id": "6d62afbb1266f1e3",
+  "id": "d44159fd734aa5ec",
   "source": "lkc-ohne-anzahlung-privat",
-  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-twingo-75892f4c847d4bd6ea52f60188e53858-p/?offer_months=60",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-grande-panda-ev-44-kwh-icon-gjr-led-apple-carpla-f6e52aaa82ded33841e971a22c14f096-p/?offer_months=60",
   "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 268.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 217.0
+ },
+ {
+  "id": "2c23198760894fb1",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-grande-panda-c81e8a37a15c18db01ba912a608a022b-p/?offer_months=36",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 239.0
+ },
+ {
+  "id": "a5c99d1d49dab401",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-grande-panda-bf4b1b8817215241a9e61123e44b77f5-p/?offer_months=48",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 255.0
+ },
+ {
+  "id": "a484d0c46557dd6c",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/fiat-grande-panda-fda03f6f95e755bb603001689d44293c-p/?offer_months=36",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 270.46
+ },
+ {
+  "id": "c30a2a82a07d04a5",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-inster-618f1a6aeb906ad7cb9b758041bb264b-p/?offer_months=48",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 277.0
  },
  {
   "id": "f3d0684b965e40c1",
@@ -10856,12 +12496,28 @@
   "last_rate": 302.99
  },
  {
+  "id": "505561e9032e19f0",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-inster-trend-49kwh-115ps-ekomfled-paket-wrme-d355962e0b1b75ce493fd268c1b33f10-p/?offer_months=48",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 308.51
+ },
+ {
   "id": "25ea759ac782f94c",
   "source": "lkc-gebraucht",
   "link": "http://www.leasingkostencheck.de/leasingangebot/cupra-born-fdce18292589d9a5680211e856404d7d-p/?offer_months=48",
   "first_seen": "2026-12-22T10:30:04",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": 413.0
+ },
+ {
+  "id": "fd1928e51e332044",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-a6-e-tron-avant-s-line-tech-pro-ahk-luftfahrwerk-5184ea3af55da5ce8e392ef90c624781-p/?offer_months=24",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 475.0
  },
  {
   "id": "ec1f26fc95e2b036",
@@ -10880,14 +12536,6 @@
   "last_rate": 695.0
  },
  {
-  "id": "3469e7d68a8fb896",
-  "source": "leasingmarkt-e-auto-gebraucht",
-  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-kangoo/13460005?adVariant=42666645&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1890%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A19%257D",
-  "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 199.0
- },
- {
   "id": "84e9f34d8d490a58",
   "source": "leasingmarkt-e-auto-neu-privat",
   "link": "https://www.leasingmarkt.de/leasing/pkw/fiat-grande_panda/13437611?adVariant=42085011&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A3080%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A10%257D",
@@ -10904,12 +12552,28 @@
   "last_rate": 217.0
  },
  {
+  "id": "aeb8e2b93973d802",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/fiat-grande_panda/13466004?adVariant=42688068&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2980%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A13%257D",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 223.0
+ },
+ {
   "id": "c6e3feeade7d0cf0",
   "source": "goleasy-abo-e-auto",
   "link": "https://www.goleasy.de/inserate?dl=f1646ec6-5639-4c6b-bcea-945fdb97373c",
   "first_seen": "2026-12-22T10:30:04",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": 489.0
+ },
+ {
+  "id": "791f6508fba29168",
+  "source": "goleasy-abo-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=31e76f35-6aad-4bea-8c09-a67c72a5ed57",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 798.0
  },
  {
   "id": "c1ad9205f05979da",
@@ -10928,12 +12592,52 @@
   "last_rate": 870.0
  },
  {
+  "id": "791b2e27617211ed",
+  "source": "goleasy-marke-audi",
+  "link": "https://www.goleasy.de/inserate?dl=e804ed05-5e4a-48fb-b526-b46a88c00199",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 433.21
+ },
+ {
   "id": "953f290d4eebb800",
   "source": "goleasy-marke-audi",
   "link": "https://www.goleasy.de/inserate?dl=93c7c7c3-7eab-401f-9500-e79b6bdf15ae",
   "first_seen": "2026-12-22T10:30:04",
   "last_seen": "2026-12-22T10:30:04",
   "last_rate": 460.0
+ },
+ {
+  "id": "f8b6668a7c9aaf21",
+  "source": "goleasy-marke-audi",
+  "link": "https://www.goleasy.de/inserate?dl=4085427e-59d5-448f-82d1-6e3d4d8bc977",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 475.0
+ },
+ {
+  "id": "52540da11468f6ee",
+  "source": "goleasy-marke-audi",
+  "link": "https://www.goleasy.de/inserate?dl=9b125931-23d3-46da-8d25-633dbd76cc01",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 504.0
+ },
+ {
+  "id": "209bfc225d31d820",
+  "source": "goleasy-marke-bmw",
+  "link": "https://www.goleasy.de/inserate?dl=a5852ebf-1ed9-4324-8b02-7d7a95026c0b",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 520.0
+ },
+ {
+  "id": "feeb393e04144699",
+  "source": "goleasy-marke-bmw",
+  "link": "https://www.goleasy.de/inserate?dl=89790c78-6eda-49bd-a7bd-509584f74267",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 529.0
  },
  {
   "id": "945836ac52afa6be",
@@ -10944,12 +12648,52 @@
   "last_rate": 559.28
  },
  {
+  "id": "5f461310d6258453",
+  "source": "goleasy-marke-byd",
+  "link": "https://www.goleasy.de/inserate?dl=ebfd5446-9ad7-4864-8147-070761d167b5",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 455.0
+ },
+ {
+  "id": "e23b56f75e6665c0",
+  "source": "goleasy-marke-cupra",
+  "link": "https://www.goleasy.de/inserate?dl=80c10f07-5974-4b70-a445-657ffd93a59b",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 310.0
+ },
+ {
+  "id": "bf0f8a92af9cc394",
+  "source": "goleasy-marke-cupra",
+  "link": "https://www.goleasy.de/inserate?dl=1c00fe3f-aa4e-4d42-b861-8e4b6e4dc830",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 319.0
+ },
+ {
+  "id": "cf9c044246449b49",
+  "source": "goleasy-marke-cupra",
+  "link": "https://www.goleasy.de/inserate?dl=165f36ea-0f61-40b5-acad-af79e1324f50",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 321.0
+ },
+ {
   "id": "3c94ce385b48bd10",
   "source": "goleasy-marke-cupra",
   "link": "https://www.goleasy.de/inserate?dl=b23aef79-9a1d-4b04-9e18-0e640191dcac",
   "first_seen": "2026-12-22T10:30:04",
   "last_seen": "2026-12-22T10:30:04",
   "last_rate": 329.0
+ },
+ {
+  "id": "7d16591dec332c7a",
+  "source": "goleasy-marke-cupra",
+  "link": "https://www.goleasy.de/inserate?dl=07a15a4a-fa8c-4a11-ac3f-cb091a8a4473",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 339.0
  },
  {
   "id": "51f8fa9ed11a72aa",
@@ -10960,12 +12704,44 @@
   "last_rate": 725.0
  },
  {
-  "id": "1eca68d6367f0834",
+  "id": "ed27a769930ec2f3",
   "source": "goleasy-marke-mg",
-  "link": "https://www.goleasy.de/inserate?dl=3f2924b5-df57-4158-9d06-06c2258cdf9b",
+  "link": "https://www.goleasy.de/inserate?dl=2d5244c8-7f22-40f7-a29a-a7ebf0bc9cdd",
   "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 668.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 319.02
+ },
+ {
+  "id": "ed1236f0800c3bbf",
+  "source": "goleasy-marke-mg",
+  "link": "https://www.goleasy.de/inserate?dl=2244c148-ba2a-4d0b-9e4a-b0b47f76b317",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 399.0
+ },
+ {
+  "id": "3e229e13b35b68eb",
+  "source": "goleasy-marke-mg",
+  "link": "https://www.goleasy.de/inserate?dl=9b110027-48ad-4ebd-b110-393c39baf9fe",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 493.01
+ },
+ {
+  "id": "bcfcaf58e70a04c6",
+  "source": "goleasy-marke-mg",
+  "link": "https://www.goleasy.de/inserate?dl=595a018d-2954-4a0d-bd9a-69ae2e4f1ce2",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 524.91
+ },
+ {
+  "id": "bcd50dd9efbe77ae",
+  "source": "goleasy-marke-opel",
+  "link": "https://www.goleasy.de/inserate?dl=24976361-b8d9-46f6-8a43-2fd373ef57cb",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 295.67
  },
  {
   "id": "e8bef29399379047",
@@ -10974,14 +12750,6 @@
   "first_seen": "2026-12-22T10:30:04",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": 189.0
- },
- {
-  "id": "ce4052e1652c0fb5",
-  "source": "goleasy-marke-skoda",
-  "link": "https://www.goleasy.de/inserate?dl=d455f241-3f8a-449c-ab68-79ddfe79fc32",
-  "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 337.0
  },
  {
   "id": "d9ba62778bf839a2",
@@ -11016,6 +12784,30 @@
   "last_rate": 1025.0
  },
  {
+  "id": "8525e0d8eb8c1396",
+  "source": "mivodo-marke-audi",
+  "link": "https://redirect.mivodo.com/?entity_id=99fcdcba-d7d1-4ad9-934d-b30e6713f5fe&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 475.0
+ },
+ {
+  "id": "dc17078a4ca21921",
+  "source": "mivodo-marke-audi",
+  "link": "https://redirect.mivodo.com/?entity_id=2bb4ffef-105b-4587-a7bc-30f7113752eb&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 475.0
+ },
+ {
+  "id": "8482f4b7e11b0631",
+  "source": "mivodo-marke-byd",
+  "link": "https://redirect.mivodo.com/?entity_id=f32153c0-f469-46ed-9b80-f80aff5d5c40&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-22T10:30:04",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 549.82
+ },
+ {
   "id": "45f9f176c78a31fc",
   "source": "mivodo-marke-cupra",
   "link": "https://redirect.mivodo.com/?entity_id=3ecd37a1-c5d9-40eb-8420-c9eac7ac9170&entity_type=vehicle_monthly_offer",
@@ -11030,38 +12822,6 @@
   "first_seen": "2026-12-22T10:30:04",
   "last_seen": "2026-12-22T15:53:32",
   "last_rate": 337.0
- },
- {
-  "id": "11ab0c191d7ce044",
-  "source": "mivodo-marke-fiat",
-  "link": "https://redirect.mivodo.com/?entity_id=d9b97bd2-9293-4760-981b-abc1ba89d2a1&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 293.0
- },
- {
-  "id": "cb54aaf90291bad6",
-  "source": "mivodo-marke-fiat",
-  "link": "https://redirect.mivodo.com/?entity_id=c24240d3-53dd-4ddc-b236-ffe76b5bc294&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 296.0
- },
- {
-  "id": "a58c12750b629d0f",
-  "source": "mivodo-marke-fiat",
-  "link": "https://redirect.mivodo.com/?entity_id=9a60b407-e903-49ce-a0f1-11a98a158d50&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 298.46
- },
- {
-  "id": "3a114b6099188664",
-  "source": "mivodo-marke-fiat",
-  "link": "https://redirect.mivodo.com/?entity_id=d7deda3d-6d6e-4e6e-9045-849ab7ae1aac&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 299.0
  },
  {
   "id": "b8b427ac7b6a211b",
@@ -11080,14 +12840,6 @@
   "last_rate": 284.0
  },
  {
-  "id": "a61fcfff028e891e",
-  "source": "mivodo-marke-opel",
-  "link": "https://redirect.mivodo.com/?entity_id=5fa3216c-be08-42e8-883c-a188929e126f&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 317.64
- },
- {
   "id": "262cc9a9edf4ffb9",
   "source": "mivodo-marke-peugeot",
   "link": "https://redirect.mivodo.com/?entity_id=e2fe1f78-d145-48c9-9100-e7e4e0dbd105&entity_type=vehicle_monthly_offer",
@@ -11096,28 +12848,12 @@
   "last_rate": 385.0
  },
  {
-  "id": "33f8fe3fb8b05ef1",
-  "source": "mivodo-marke-peugeot",
-  "link": "https://redirect.mivodo.com/?entity_id=a23decc4-696f-4c0c-9fb3-0f0fe93f99ca&entity_type=vehicle_monthly_offer",
+  "id": "d5e3dea758fc6b6c",
+  "source": "meinauto-elektro-privat",
+  "link": "https://www.meinauto.de/fahrzeugsuche/detail/e5c570af2bbb0a830ad712d150dc4e25535af114",
   "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 385.54
- },
- {
-  "id": "5a8931a42ef97da1",
-  "source": "mivodo-marke-renault",
-  "link": "https://redirect.mivodo.com/?entity_id=74756213-d01d-4745-93c0-e9d68a02bf08&entity_type=vehicle_monthly_offer",
-  "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 199.0
- },
- {
-  "id": "9725a8f6e3887729",
-  "source": "leasingmarkt-e-auto-neu-privat-10000km",
-  "link": "https://www.leasingmarkt.de/leasing/pkw/renault-r5/13390897?adVariant=40415253&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2568%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A112%257D",
-  "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 325.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 319.0
  },
  {
   "id": "8a0630de341e0fe5",
@@ -11126,22 +12862,6 @@
   "first_seen": "2026-12-22T10:30:04",
   "last_seen": "2026-12-22T10:30:04",
   "last_rate": 212.0
- },
- {
-  "id": "1b14bb150ef129d7",
-  "source": "allane-elektro-privat",
-  "link": "https://allane.de/de/liste/citroen-e-c3-486694?customerType=private",
-  "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T10:30:04",
-  "last_rate": 227.0
- },
- {
-  "id": "fe02d44a3aa3a3cc",
-  "source": "allane-elektro-privat",
-  "link": "https://allane.de/de/liste/leapmotor-b10-487370?customerType=private",
-  "first_seen": "2026-12-22T10:30:04",
-  "last_seen": "2026-12-22T10:30:04",
-  "last_rate": 363.0
  },
  {
   "id": "5385254649cc64e1",
@@ -11184,20 +12904,20 @@
   "last_rate": 319.61
  },
  {
-  "id": "fc8d3eeb980db0d2",
-  "source": "mivodo-marke-peugeot",
-  "link": "https://redirect.mivodo.com/?entity_id=e0e67589-fcf2-4363-b604-2cadd39bf4d9&entity_type=vehicle_monthly_offer",
+  "id": "e2202547f14740f8",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-a6-e-tron-aec4678316af1eb00b9333ed51439836-p/?offer_months=24",
   "first_seen": "2026-12-22T15:53:32",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 386.13
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 495.0
  },
  {
-  "id": "9923c6bd8b7c2e13",
-  "source": "meinauto-elektro-privat",
-  "link": "https://www.meinauto.de/fahrzeugsuche/detail/a1a04cbaed390932e46208a7c6e459946470fdb4",
+  "id": "9bf58eaa0ea75292",
+  "source": "lkc-gebraucht",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/audi-sq6-e-tron-0289907372fd77e0bccdd7ab13ee58f1-p/?offer_months=36",
   "first_seen": "2026-12-22T15:53:32",
-  "last_seen": "2026-12-22T15:53:32",
-  "last_rate": 319.0
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 779.0
  },
  {
   "id": "11a9336bb484aa97",
@@ -11253,6 +12973,206 @@
   "link": "https://allane.de/de/liste/leapmotor-b10-487382?customerType=private",
   "first_seen": "2026-12-22T15:53:32",
   "last_seen": "2026-12-22T15:53:32",
+  "last_rate": 363.0
+ },
+ {
+  "id": "572695968c8c445f",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/renault-twingo-techno-80-urban-range-e6291f5fadfe4168b1ba4e25dc4ba6be-p/?offer_months=60",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 248.56
+ },
+ {
+  "id": "53f0232d655ed9b9",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id3-pro-performance-pdc-led-klima-dab-819b34f2f0fcc33d45753faaf2489568-p/?offer_months=48",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 255.0
+ },
+ {
+  "id": "16642f715f7159ea",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/hyundai-inster-trend-49-kwh-115ps-rfk-navi-klima-behlen-9e8339ca8073d73e8032a46f65d9de59-p/?offer_months=48",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 293.24
+ },
+ {
+  "id": "658e8fa597b1ce90",
+  "source": "lkc-ohne-anzahlung-privat",
+  "link": "http://www.leasingkostencheck.de/leasingangebot/opel-corsa-798f05049c4a780da85c621d99a3dd71-p/?offer_months=48",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 304.37
+ },
+ {
+  "id": "44df883f252b2604",
+  "source": "leasingmarkt-e-auto-gebraucht",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/dacia-spring/13473295?adVariant=42703631&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1871%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A1%257D",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 179.0
+ },
+ {
+  "id": "84ba6d97605d8540",
+  "source": "leasingmarkt-e-auto-neu-privat",
+  "link": "https://www.leasingmarkt.de/leasing/pkw/fiat-grande_panda/13466109?adVariant=42688168&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2980%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A12%257D",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 221.0
+ },
+ {
+  "id": "1635602bdcca9626",
+  "source": "goleasy-abo-e-auto",
+  "link": "https://www.goleasy.de/inserate?dl=0f54fee2-f277-425c-860b-bc5b1ba650b6",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 868.0
+ },
+ {
+  "id": "11daa8b5d610cecf",
+  "source": "goleasy-marke-hyundai",
+  "link": "https://www.goleasy.de/inserate?dl=ae89ceb8-3921-47b0-83d9-9c3ecebf0f43",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 287.0
+ },
+ {
+  "id": "fbb0aebef0979893",
+  "source": "goleasy-marke-renault",
+  "link": "https://www.goleasy.de/inserate?dl=5d39b7b4-0a6c-437e-846f-1a361c6dfc17",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 216.0
+ },
+ {
+  "id": "7c55efa596804f30",
+  "source": "mivodo-elektro",
+  "link": "https://redirect.mivodo.com/?entity_id=ef96d95d-5502-4992-bcfd-f0cbf1d0b099&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 179.0
+ },
+ {
+  "id": "38e17e538cf50546",
+  "source": "mivodo-marke-bmw",
+  "link": "https://redirect.mivodo.com/?entity_id=b8c0b7d6-d5bc-4669-9983-71abcddc4ed7&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 519.0
+ },
+ {
+  "id": "1ab51d078c3422ae",
+  "source": "mivodo-marke-bmw",
+  "link": "https://redirect.mivodo.com/?entity_id=97908e93-d7f8-4b97-a316-e105a5189fdf&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 519.93
+ },
+ {
+  "id": "f69488f9952ae54c",
+  "source": "mivodo-marke-fiat",
+  "link": "https://redirect.mivodo.com/?entity_id=788ebcca-6afc-4e4d-9f51-286bf35b1977&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 221.0
+ },
+ {
+  "id": "06c3302b80926a00",
+  "source": "mivodo-marke-fiat",
+  "link": "https://redirect.mivodo.com/?entity_id=4523519e-7850-47b0-b349-e2fe6ad1ee47&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 223.0
+ },
+ {
+  "id": "a021649a677c8684",
+  "source": "mivodo-marke-polestar",
+  "link": "https://redirect.mivodo.com/?entity_id=db294201-d769-445c-baea-48cd199dbe4d&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 806.5
+ },
+ {
+  "id": "402c3a4136c15486",
+  "source": "mivodo-marke-polestar",
+  "link": "https://redirect.mivodo.com/?entity_id=2a7bd704-a7b8-4f5c-be74-6c9776300d7b&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 896.5
+ },
+ {
+  "id": "a004ce433f34d142",
+  "source": "mivodo-marke-polestar",
+  "link": "https://redirect.mivodo.com/?entity_id=2d0b87cd-35c6-4c80-99aa-359bf5568507&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 916.5
+ },
+ {
+  "id": "c43f73203b9a6cf9",
+  "source": "mivodo-marke-polestar",
+  "link": "https://redirect.mivodo.com/?entity_id=90c1242a-e515-46e8-ac26-7f39b0dee78d&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 1016.5
+ },
+ {
+  "id": "6359fb2aea299f5c",
+  "source": "mivodo-marke-polestar",
+  "link": "https://redirect.mivodo.com/?entity_id=538798dd-824a-4053-99cd-a2dd444fae0a&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 1016.5
+ },
+ {
+  "id": "977d1024d2cb76bd",
+  "source": "mivodo-marke-vw",
+  "link": "https://redirect.mivodo.com/?entity_id=a75204b5-d361-4626-83cc-f9514c0dfa63&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 262.0
+ },
+ {
+  "id": "7121dae8d0ea5911",
+  "source": "mivodo-marke-vw",
+  "link": "https://redirect.mivodo.com/?entity_id=bd2e898c-c17a-4d21-9473-9dc1a978718f&entity_type=vehicle_monthly_offer",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 309.0
+ },
+ {
+  "id": "08f1e9e1cb7e3fd4",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/leapmotor-t03-487270?customerType=private",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 216.0
+ },
+ {
+  "id": "38f1df7e56a9320b",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/citroen-e-c3-488371?customerType=private",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 222.0
+ },
+ {
+  "id": "a3e3998688308151",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/leapmotor-b10-487358?customerType=private",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
+  "last_rate": 363.0
+ },
+ {
+  "id": "7404a4ed29f3b73b",
+  "source": "allane-elektro-privat",
+  "link": "https://allane.de/de/liste/leapmotor-b10-487346?customerType=private",
+  "first_seen": "2026-12-23T10:30:05",
+  "last_seen": "2026-12-23T10:30:05",
   "last_rate": 363.0
  }
 ]
