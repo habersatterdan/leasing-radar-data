@@ -1,4 +1,4 @@
-# Leasing-Radar (Stand 24.12.2026)
+# Leasing-Radar (Stand 25.12.2026)
 
 Effektiv = Rate + Einmalkosten je Monat. Ziel <= 250 EUR. `~` = Einmalkosten geschaetzt. (+N) = weitere gleiche Angebote.
 
@@ -22,7 +22,7 @@ Effektiv = Rate + Einmalkosten je Monat. Ziel <= 250 EUR. `~` = Einmalkosten ges
 | [Renault ZOE INTENS R135 Z.E. 50](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-intens-r135-ze-50-navigationsitzheizung-86a1987248d39035e0a8031b2d8c6b29-p/?offer_months=60) | 199 | 199 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault Kangoo E-Tech Van Start L1](http://www.leasingkostencheck.de/leasingangebot/renault-kangoo-b5e602488b88f6fbf17501db8e848dd0-p/?offer_months=60) | 199 | 199 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault ZOE E-Tech Paket Evolution](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-e-tech-paket-evolution-ev50-110hp-c34e5a228c507b6f6a33634f9ff5896f-p/?offer_months=60) | 199 | 199 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
-| [Renault Zoe ZE50 R110 Life](https://redirect.mivodo.com/?entity_id=379938d1-ef85-4d13-a83b-e58d8b3612ab&entity_type=vehicle_monthly_offer) | 210 | 210 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
+| [Renault Zoe ZE50 R110 Life](https://redirect.mivodo.com/?entity_id=379938d1-ef85-4d13-a83b-e58d8b3612ab&entity_type=vehicle_monthly_offer) (+2) | 210 | 210 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault ZOE E-Tech Evolution EV50](https://redirect.mivodo.com/?entity_id=51b920a0-f3b3-4d8a-8750-1f298396cc78&entity_type=vehicle_monthly_offer) | ~216 | 199 | mivodo-elektro | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault Megane E-Tech EV40 Equilibre](https://redirect.mivodo.com/?entity_id=500986bf-7dff-4bb4-b186-4a64e81dc210&entity_type=vehicle_monthly_offer) (+4) | 218 | 218 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Citroën ë-C3 Aircross Standard-Range MAX](https://redirect.mivodo.com/?entity_id=c52f06f5-8c47-4ad6-a984-c91af0dd752e&entity_type=vehicle_monthly_offer) (+1) | 219 | 219 | mivodo-marke-citroen | Rate gilt fuer 5000 km, 10.000 km erfragen |
@@ -107,7 +107,7 @@ Schlusszahlung) und den frühesten Liefertermin. Vielen Dank!
 | [Citroën ë-C3 Aircross Extended-R. COLLECTIION](https://redirect.mivodo.com/?entity_id=b2cec117-8c5f-471c-966d-1617786c7a28&entity_type=vehicle_monthly_offer) | 254 | 254 | mivodo-marke-citroen | unklar: anzahlung, laufzeit |
 | [Citroën ë-C3 Aircross Standard-Range Team D](https://redirect.mivodo.com/?entity_id=d049aea0-fa18-4c1e-bfb0-406eb0614c36&entity_type=vehicle_monthly_offer) | 254 | 254 | mivodo-marke-citroen | unklar: anzahlung, laufzeit |
 | [Fiat Grande Panda Pop 44 kWh](https://redirect.mivodo.com/?entity_id=3c8660be-61fe-4459-9c94-981cdccb5d27&entity_type=vehicle_monthly_offer) | 258 | 242 | mivodo-marke-fiat | unklar: anzahlung |
-| [Volkswagen ID.3 Pro Performance](https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13465840?adVariant=42688010&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1892%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A26%257D) (+4) | ~260 | 239 | leasingmarkt-e-auto-gebraucht | unklar: anzahlung |
+| [Volkswagen ID.3 Pro Performance](https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13465840?adVariant=42688010&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1892%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A26%257D) (+6) | ~260 | 239 | leasingmarkt-e-auto-gebraucht | unklar: anzahlung |
 | [Citroën ë-C3 Aircross Extended-Range PLUS](https://redirect.mivodo.com/?entity_id=0d3d4217-979d-4ecc-ae9a-edbe5ffd1979&entity_type=vehicle_monthly_offer) | 263 | 247 | mivodo-marke-citroen | unklar: anzahlung |
 | [Nissan Micra 40 kWh Engage](https://redirect.mivodo.com/?entity_id=ec3c5c35-2482-4fab-977b-d348b29e92ab&entity_type=vehicle_monthly_offer) | 264 | 243 | mivodo-marke-nissan | unklar: anzahlung |
 | [Citroën ë-C3 Aircross Elektromotor 113 Extended-Range MAX](https://redirect.mivodo.com/?entity_id=8cd6f1a1-939c-44f8-838e-e3d9ef164811&entity_type=vehicle_monthly_offer) | 264 | 264 | mivodo-marke-citroen | unklar: anzahlung, laufzeit |
