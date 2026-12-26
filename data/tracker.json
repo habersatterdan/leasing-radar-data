@@ -19296,6 +19296,21 @@
     "raus": 359,
     "weg": 227
    }
+  },
+  {
+   "d": "2026-12-26",
+   "fehler": null,
+   "geprueft": 0,
+   "kandidaten": 347,
+   "modell": null,
+   "offen_rest": 0,
+   "status": {
+    "anfragen": 33,
+    "offen": 85,
+    "passt": 6,
+    "raus": 359,
+    "weg": 227
+   }
   }
  ],
  "seiten": {
