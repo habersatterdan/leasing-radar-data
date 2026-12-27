@@ -1,4 +1,4 @@
-# Leasing-Radar (Stand 26.12.2026)
+# Leasing-Radar (Stand 27.12.2026)
 
 Effektiv = Rate + Einmalkosten je Monat. Ziel <= 250 EUR. `~` = Einmalkosten geschaetzt. (+N) = weitere gleiche Angebote.
 
@@ -11,7 +11,7 @@ Effektiv = Rate + Einmalkosten je Monat. Ziel <= 250 EUR. `~` = Einmalkosten ges
 | [Opel Frontera Electric 43-kWh-Batterie 83kW Start](https://redirect.mivodo.com/?entity_id=f2cc57ed-e38b-491a-bd16-dca922b98014&entity_type=vehicle_monthly_offer) | 239 | 221 | mivodo-marke-opel | 10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Detailseite) |
 | [VW ID.3 Pro Performance](http://www.leasingkostencheck.de/leasingangebot/vw-id3-9e3e6c87ce78a1173227e93cf5f9e113-p/?offer_months=48) | 260 | 239 | lkc-ohne-anzahlung-privat | Reichweite lt. WLTP-Tabelle |
 | [Volkswagen ID.3 Pure Performance ⚠️Vers.](http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id3-pure-performance-110-kw-naviappconnectled-779f066de252f43efaa176ab2c8286cb-p/?offer_months=48) | 272 | 272 | lkc-ohne-anzahlung-privat | 10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Kartentext) |
-| [Volkswagen ID.3 PRO PERFORMANCE](http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id3-pro-performance-pdc-led-klima-dab-66960ff5311ef0b819e9c5924b1ae9cb-p/?offer_months=48) | 276 | 255 | lkc-ohne-anzahlung-privat | 10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Kartentext) |
+| [Volkswagen ID.3 PRO PERFORMANCE](http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id3-pro-performance-pdc-led-klima-dab-66960ff5311ef0b819e9c5924b1ae9cb-p/?offer_months=48) (+1) | 276 | 255 | lkc-ohne-anzahlung-privat | 10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Kartentext) |
 
 ## ✉️ Anfragen (10.000 km/Konditionen erfragen)
 
@@ -90,7 +90,7 @@ Schlusszahlung) und den frühesten Liefertermin. Vielen Dank!
 | [Allego App Cashback](https://www.mydealz.de/deals/allego-bis-30-euro-cashback-fur-die-erste-ladung-neukunden-e-auto-laden-2895931?utm_source=rss&utm_medium=rss&utm_campaign=group-elektroautos&utm_content=allego-bis-30-euro-cashback-fur-die-erste-ladung-neukunden-e-auto-laden-2895931) | ~51 | 30 | mydealz-rss-elektroautos | unklar: km, anzahlung, laufzeit, reichweite, ps, privat |
 | [Fiat 500](https://www.fiat.de/aktuelle-angebote) | ~170 | 149 | hersteller-fiat | unklar: km, anzahlung, laufzeit, reichweite, ps, privat |
 | [Fiat Grande Panda](https://www.fiat.de/aktuelle-angebote) (+1) | ~170 | 149 | hersteller-fiat | unklar: km, anzahlung, laufzeit, reichweite, ps, privat |
-| [Renault ZOE R110 Z.E. 50 Experience](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-r110-ze-50-experience-ab679ba0bf1609785815972162f1c344-p/?offer_months=60) (+2) | 179 | 179 | lkc-ohne-anzahlung-privat | unklar: reichweite |
+| [Renault ZOE R110 Z.E. 50 Experience](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-r110-ze-50-experience-ab679ba0bf1609785815972162f1c344-p/?offer_months=60) (+3) | 179 | 179 | lkc-ohne-anzahlung-privat | unklar: reichweite |
 | [Renault ZOER110/Z.E. 50 Batteriekauf Experience](https://www.goleasy.de/inserate?dl=bfe9ef8e-18ef-4076-9226-223ddf108b0f) | ~196 | 179 | goleasy-marke-renault | unklar: anzahlung, reichweite |
 | [Hyundai KONA Elektro Trend](http://www.leasingkostencheck.de/leasingangebot/hyundai-kona-elektro-trend-100kw-392kwh-sitzheizung-car-7351bb528965a76999345ae1e2f1107e-p/?offer_months=48) | 219 | 219 | lkc-ohne-anzahlung-privat | unklar: reichweite |
 | [Fiat 600](https://www.fiat.de/aktuelle-angebote) | ~220 | 199 | hersteller-fiat | unklar: km, anzahlung, laufzeit, reichweite, ps, privat |
@@ -105,7 +105,7 @@ Schlusszahlung) und den frühesten Liefertermin. Vielen Dank!
 | [Citroën ë-C3 Aircross Extended-R. COLLECTIION](https://redirect.mivodo.com/?entity_id=b2cec117-8c5f-471c-966d-1617786c7a28&entity_type=vehicle_monthly_offer) | 254 | 254 | mivodo-marke-citroen | unklar: anzahlung, laufzeit |
 | [Citroën ë-C3 Aircross Standard-Range Team D](https://redirect.mivodo.com/?entity_id=d049aea0-fa18-4c1e-bfb0-406eb0614c36&entity_type=vehicle_monthly_offer) | 254 | 254 | mivodo-marke-citroen | unklar: anzahlung, laufzeit |
 | [Fiat Grande Panda Pop 44 kWh](https://redirect.mivodo.com/?entity_id=3c8660be-61fe-4459-9c94-981cdccb5d27&entity_type=vehicle_monthly_offer) | 258 | 242 | mivodo-marke-fiat | unklar: anzahlung |
-| [Volkswagen ID.3 Pro Performance](https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13465840?adVariant=42688010&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1892%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A26%257D) (+7) | ~260 | 239 | leasingmarkt-e-auto-gebraucht | unklar: anzahlung |
+| [Volkswagen ID.3 Pro Performance](https://www.leasingmarkt.de/leasing/pkw/volkswagen-id_3/13465840?adVariant=42688010&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1892%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A26%257D) (+8) | ~260 | 239 | leasingmarkt-e-auto-gebraucht | unklar: anzahlung |
 | [Citroën ë-C3 Aircross Extended-Range PLUS](https://redirect.mivodo.com/?entity_id=0d3d4217-979d-4ecc-ae9a-edbe5ffd1979&entity_type=vehicle_monthly_offer) | 263 | 247 | mivodo-marke-citroen | unklar: anzahlung |
 | [Nissan Micra 40 kWh Engage](https://redirect.mivodo.com/?entity_id=ec3c5c35-2482-4fab-977b-d348b29e92ab&entity_type=vehicle_monthly_offer) | 264 | 243 | mivodo-marke-nissan | unklar: anzahlung |
 | [Citroën ë-C3 Aircross Elektromotor 113 Extended-Range MAX](https://redirect.mivodo.com/?entity_id=8cd6f1a1-939c-44f8-838e-e3d9ef164811&entity_type=vehicle_monthly_offer) | 264 | 264 | mivodo-marke-citroen | unklar: anzahlung, laufzeit |
