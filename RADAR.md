@@ -1,4 +1,4 @@
-# Leasing-Radar (Stand 27.12.2026)
+# Leasing-Radar (Stand 28.12.2026)
 
 Effektiv = Rate + Einmalkosten je Monat. Ziel <= 250 EUR. `~` = Einmalkosten geschaetzt. (+N) = weitere gleiche Angebote.
 
@@ -10,23 +10,21 @@ Effektiv = Rate + Einmalkosten je Monat. Ziel <= 250 EUR. `~` = Einmalkosten ges
 | [Citroën ë-C3 Aircross Elektromotor 113 Standard-Range YOU](https://redirect.mivodo.com/?entity_id=5b8e0636-d049-4b2a-a747-8dd51bebc0e6&entity_type=vehicle_monthly_offer) | 227 | 210 | mivodo-marke-citroen | 10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Detailseite) |
 | [Opel Frontera Electric 43-kWh-Batterie 83kW Start](https://redirect.mivodo.com/?entity_id=f2cc57ed-e38b-491a-bd16-dca922b98014&entity_type=vehicle_monthly_offer) | 239 | 221 | mivodo-marke-opel | 10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Detailseite) |
 | [VW ID.3 Pro Performance](http://www.leasingkostencheck.de/leasingangebot/vw-id3-9e3e6c87ce78a1173227e93cf5f9e113-p/?offer_months=48) | 260 | 239 | lkc-ohne-anzahlung-privat | Reichweite lt. WLTP-Tabelle |
+| [Volkswagen ID.3 PRO PERFORMANCE](http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id3-pro-performance-pdc-led-klima-dab-64a3f890a41530fe3efbb1e04507d07a-p/?offer_months=48) (+2) | 269 | 248 | lkc-ohne-anzahlung-privat | 10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Kartentext) |
 | [Volkswagen ID.3 Pure Performance ⚠️Vers.](http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id3-pure-performance-110-kw-naviappconnectled-779f066de252f43efaa176ab2c8286cb-p/?offer_months=48) | 272 | 272 | lkc-ohne-anzahlung-privat | 10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Kartentext) |
-| [Volkswagen ID.3 PRO PERFORMANCE](http://www.leasingkostencheck.de/leasingangebot/vw-volkswagen-id3-pro-performance-pdc-led-klima-dab-66960ff5311ef0b819e9c5924b1ae9cb-p/?offer_months=48) (+1) | 276 | 255 | lkc-ohne-anzahlung-privat | 10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Kartentext) |
+| [Volkswagen ID.3 Pro](http://www.leasingkostencheck.de/leasingangebot/vw-id3-d7fae3015441307635078f5d15fc6224-p/?offer_months=48) | 300 | 279 | lkc-gebraucht | 10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Kartentext) |
 
 ## ✉️ Anfragen (10.000 km/Konditionen erfragen)
 
 | Auto | effektiv | Rate | Quelle | Hinweis |
 |---|---|---|---|---|
 | [Renault ZOE INTENS R135 Z.E. 50](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-intens-r135-ze-50-navigationsitzheizung-86a1987248d39035e0a8031b2d8c6b29-p/?offer_months=60) | 199 | 199 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
-| [Renault Kangoo E-Tech Van Start L1](http://www.leasingkostencheck.de/leasingangebot/renault-kangoo-b5e602488b88f6fbf17501db8e848dd0-p/?offer_months=60) | 199 | 199 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault ZOE E-Tech Paket Evolution](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-e-tech-paket-evolution-ev50-110hp-c34e5a228c507b6f6a33634f9ff5896f-p/?offer_months=60) | 199 | 199 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
-| [Renault Zoe ZE50 R110 Life](https://redirect.mivodo.com/?entity_id=379938d1-ef85-4d13-a83b-e58d8b3612ab&entity_type=vehicle_monthly_offer) (+2) | 210 | 210 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
+| [Renault Zoe ZE50 R110 Life](https://redirect.mivodo.com/?entity_id=ecacb401-2fc8-42b0-8086-57541eb8f24f&entity_type=vehicle_monthly_offer) (+1) | 210 | 210 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault ZOE E-Tech Evolution EV50](https://redirect.mivodo.com/?entity_id=51b920a0-f3b3-4d8a-8750-1f298396cc78&entity_type=vehicle_monthly_offer) | ~216 | 199 | mivodo-elektro | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault Megane E-Tech EV40 Equilibre](https://redirect.mivodo.com/?entity_id=500986bf-7dff-4bb4-b186-4a64e81dc210&entity_type=vehicle_monthly_offer) (+3) | 218 | 218 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Citroën ë-C3 Aircross Standard-Range MAX](https://redirect.mivodo.com/?entity_id=c52f06f5-8c47-4ad6-a984-c91af0dd752e&entity_type=vehicle_monthly_offer) (+1) | 219 | 219 | mivodo-marke-citroen | Rate gilt fuer 5000 km, 10.000 km erfragen |
-| [Renault ZOE Paket Evolution 110](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-bde7f3686dad1329df3aa05913195512-p/?offer_months=60) (+1) | 225 | 225 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault Megane E-Tech EV40 130 Equilibre Boost Charge](https://redirect.mivodo.com/?entity_id=8eeb7f7c-86b3-4d7b-be9d-acb3cc202bf4&entity_type=vehicle_monthly_offer) (+4) | 227 | 227 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
-| [Renault Zoe - Zoe ZE50 R110 Life](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-ze50-r110-life-kaut-bat-led-ccs-shz-temp-leasing-privat-c524b489a2c2606f8e5327abf598ca7a-p/?offer_months=36) | 238 | 238 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Citroën e-C3 Aircross](https://www.goleasy.de/inserate?dl=8eb4dda6-619b-434f-ad1f-c717f3d89828) | ~240 | 219 | goleasy-marke-citroen | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Fiat Grande Panda -e LA PRIMA](https://redirect.mivodo.com/?entity_id=a590f798-9bbe-4c65-a97d-23ae1cec621e&entity_type=vehicle_monthly_offer) | 246 | 219 | mivodo-marke-fiat | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault ZOER135 Z.E. 50](https://www.goleasy.de/inserate?dl=b4154d9b-f184-4c6a-a697-b2dbb725f3ed) | 246 | 319 | goleasy-abo-e-auto | Abo, 6000 km inkl., Preis fuer 10.000 km erfragen |
@@ -38,21 +36,13 @@ Effektiv = Rate + Einmalkosten je Monat. Ziel <= 250 EUR. `~` = Einmalkosten ges
 | [Opel Frontera 44 kWh](https://redirect.mivodo.com/?entity_id=09c55964-27ca-4d92-ad33-ab4817265b15&entity_type=vehicle_monthly_offer) | 270 | 248 | mivodo-marke-opel | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Opel Frontera](https://redirect.mivodo.com/?entity_id=320dccec-a7a4-49fd-8276-9dc264c3d030&entity_type=vehicle_monthly_offer) | 270 | 249 | mivodo-marke-opel | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Geely E2 Max](https://redirect.mivodo.com/?entity_id=fc77884c-9b2d-4e1b-bf27-125c8626a6c7&entity_type=vehicle_monthly_offer) | 275 | 253 | mivodo-marke-geely | Rate gilt fuer 5000 km, 10.000 km erfragen |
-| [Fiat 500e 42kWh](https://redirect.mivodo.com/?entity_id=41a835c7-a776-4bdb-a633-ad6e4c081ec4&entity_type=vehicle_monthly_offer) | 276 | 255 | mivodo-marke-fiat | Rate gilt fuer 5000 km, 10.000 km erfragen |
+| [Fiat 500e 42kWh](https://redirect.mivodo.com/?entity_id=41a835c7-a776-4bdb-a633-ad6e4c081ec4&entity_type=vehicle_monthly_offer) | 276 | 254 | mivodo-marke-fiat | Rate gilt fuer 5000 km, 10.000 km erfragen |
 
 ### Anfragetexte (Kopier-Knopf oben rechts im Kasten)
 
 **Renault ZOE INTENS R135 Z.E. 50** – [Angebot](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-intens-r135-ze-50-navigationsitzheizung-86a1987248d39035e0a8031b2d8c6b29-p/?offer_months=60)
 ```text
 Guten Tag, ich interessiere mich für Ihr Angebot Renault ZOE INTENS R135 Z.E. 50 (199 EUR/Monat).
-Bitte nennen Sie mir die Rate für Privatleasing mit 10.000 km/Jahr, 48 Monaten und 0 EUR Sonderzahlung,
-ohne E-Auto-Förderung (ich kann sie nicht nutzen), dazu alle Einmalkosten (Überführung, Zulassung,
-Schlusszahlung) und den frühesten Liefertermin. Vielen Dank!
-```
-
-**Renault Kangoo E-Tech Van Start L1** – [Angebot](http://www.leasingkostencheck.de/leasingangebot/renault-kangoo-b5e602488b88f6fbf17501db8e848dd0-p/?offer_months=60)
-```text
-Guten Tag, ich interessiere mich für Ihr Angebot Renault Kangoo E-Tech Van Start L1 (199 EUR/Monat).
 Bitte nennen Sie mir die Rate für Privatleasing mit 10.000 km/Jahr, 48 Monaten und 0 EUR Sonderzahlung,
 ohne E-Auto-Förderung (ich kann sie nicht nutzen), dazu alle Einmalkosten (Überführung, Zulassung,
 Schlusszahlung) und den frühesten Liefertermin. Vielen Dank!
@@ -66,7 +56,7 @@ ohne E-Auto-Förderung (ich kann sie nicht nutzen), dazu alle Einmalkosten (Übe
 Schlusszahlung) und den frühesten Liefertermin. Vielen Dank!
 ```
 
-**Renault Zoe ZE50 R110 Life** – [Angebot](https://redirect.mivodo.com/?entity_id=379938d1-ef85-4d13-a83b-e58d8b3612ab&entity_type=vehicle_monthly_offer)
+**Renault Zoe ZE50 R110 Life** – [Angebot](https://redirect.mivodo.com/?entity_id=ecacb401-2fc8-42b0-8086-57541eb8f24f&entity_type=vehicle_monthly_offer)
 ```text
 Guten Tag, ich interessiere mich für Ihr Angebot Renault Zoe ZE50 R110 Life (210 EUR/Monat).
 Bitte nennen Sie mir die Rate für Privatleasing mit 10.000 km/Jahr, 48 Monaten und 0 EUR Sonderzahlung,
@@ -77,6 +67,14 @@ Schlusszahlung) und den frühesten Liefertermin. Vielen Dank!
 **Renault ZOE E-Tech Evolution EV50** – [Angebot](https://redirect.mivodo.com/?entity_id=51b920a0-f3b3-4d8a-8750-1f298396cc78&entity_type=vehicle_monthly_offer)
 ```text
 Guten Tag, ich interessiere mich für Ihr Angebot Renault ZOE E-Tech Evolution EV50 (199 EUR/Monat).
+Bitte nennen Sie mir die Rate für Privatleasing mit 10.000 km/Jahr, 48 Monaten und 0 EUR Sonderzahlung,
+ohne E-Auto-Förderung (ich kann sie nicht nutzen), dazu alle Einmalkosten (Überführung, Zulassung,
+Schlusszahlung) und den frühesten Liefertermin. Vielen Dank!
+```
+
+**Renault Megane E-Tech EV40 Equilibre** – [Angebot](https://redirect.mivodo.com/?entity_id=500986bf-7dff-4bb4-b186-4a64e81dc210&entity_type=vehicle_monthly_offer)
+```text
+Guten Tag, ich interessiere mich für Ihr Angebot Renault Megane E-Tech EV40 Equilibre (218 EUR/Monat).
 Bitte nennen Sie mir die Rate für Privatleasing mit 10.000 km/Jahr, 48 Monaten und 0 EUR Sonderzahlung,
 ohne E-Auto-Förderung (ich kann sie nicht nutzen), dazu alle Einmalkosten (Überführung, Zulassung,
 Schlusszahlung) und den frühesten Liefertermin. Vielen Dank!
