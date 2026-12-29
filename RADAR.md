@@ -1,4 +1,4 @@
-# Leasing-Radar (Stand 28.12.2026)
+# Leasing-Radar (Stand 29.12.2026)
 
 Effektiv = Rate + Einmalkosten je Monat. Ziel <= 250 EUR. `~` = Einmalkosten geschaetzt. (+N) = weitere gleiche Angebote.
 
@@ -21,7 +21,7 @@ Effektiv = Rate + Einmalkosten je Monat. Ziel <= 250 EUR. `~` = Einmalkosten ges
 | [Renault ZOE INTENS R135 Z.E. 50](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-intens-r135-ze-50-navigationsitzheizung-86a1987248d39035e0a8031b2d8c6b29-p/?offer_months=60) | 199 | 199 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault ZOE E-Tech Paket Evolution](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-e-tech-paket-evolution-ev50-110hp-c34e5a228c507b6f6a33634f9ff5896f-p/?offer_months=60) | 199 | 199 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault Zoe ZE50 R110 Life](https://redirect.mivodo.com/?entity_id=ecacb401-2fc8-42b0-8086-57541eb8f24f&entity_type=vehicle_monthly_offer) (+1) | 210 | 210 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
-| [Renault ZOE E-Tech Evolution EV50](https://redirect.mivodo.com/?entity_id=51b920a0-f3b3-4d8a-8750-1f298396cc78&entity_type=vehicle_monthly_offer) | ~216 | 199 | mivodo-elektro | Rate gilt fuer 5000 km, 10.000 km erfragen |
+| [Renault ZOE E-Tech Evolution EV50](https://redirect.mivodo.com/?entity_id=51b920a0-f3b3-4d8a-8750-1f298396cc78&entity_type=vehicle_monthly_offer) (+1) | ~216 | 199 | mivodo-elektro | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault Megane E-Tech EV40 Equilibre](https://redirect.mivodo.com/?entity_id=500986bf-7dff-4bb4-b186-4a64e81dc210&entity_type=vehicle_monthly_offer) (+3) | 218 | 218 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Citroën ë-C3 Aircross Standard-Range MAX](https://redirect.mivodo.com/?entity_id=c52f06f5-8c47-4ad6-a984-c91af0dd752e&entity_type=vehicle_monthly_offer) (+1) | 219 | 219 | mivodo-marke-citroen | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault Megane E-Tech EV40 130 Equilibre Boost Charge](https://redirect.mivodo.com/?entity_id=8eeb7f7c-86b3-4d7b-be9d-acb3cc202bf4&entity_type=vehicle_monthly_offer) (+4) | 227 | 227 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
