@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T10:30:05",
- "gesamt_nach_filter": 355,
+ "generated_at": "2027-01-01T10:30:06",
+ "gesamt_nach_filter": 369,
  "kandidaten": [
   {
    "id": "3f6a95a057f30ad5",
@@ -14,6 +14,29 @@
    "text": "[Privatleasing und Gewerbeleasing]Skoda Octavia RS+ 500€ Tankgutschein+ ink.Wartung|24M|10.000km/J.|Loy. Gew. 154€/Loy Priv. 179€/Priv. 238€ 4.864€ - Mister-Leasing Bei Mister Leasing bekommt ihr den Skoda Octavia RS zum starken Preis im Privatleasing und Gewerbeleasing. Das Wartungspaket(kostet normal 30-40€/Monat) ist hier schon inklusive! On Top gibt es noch einem 500€ Tankgutschein geschenkt !"
   },
   {
+   "id": "0c81567cb13347fa",
+   "quelle": "leasingmarkt-e-auto-neu-privat",
+   "titel": "Fiat Topolino",
+   "rate_guess": 68.72,
+   "km_values": [
+    5000
+   ],
+   "link": "https://www.leasingmarkt.de/leasing/pkw/fiat-topolino/12631313?adVariant=33973115&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2131%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A1%257D",
+   "text": "4 Fiat Topolino Corallo ❗️ Lieferung innerhalb 8 Wochen❗️ 8,5 Nur Privatkunden ab 68,72 € inkl. MwSt. Angebotsdetails: Inklusive Laufleistung 5.000 km/Jahr Anpassbar Laufzeit 24 Monate Anpassbar Vergleichen Zusätzliche Fahrzeuginformationen: Deal Elektro Neuwagen 8 PS (6 kW) Automatik Kleinwagen Verfügbar: 02/2027 Informationen zum Kraftstoffverbrauch: * 8,0 kWh/100 km (komb.) • 0 g CO₂/km (komb.)",
+   "also_in": []
+  },
+  {
+   "id": "1c25850ac8698598",
+   "quelle": "mivodo-elektro",
+   "titel": "Fiat Topolino Corallo ❗️ Lieferung innerhalb 8 Wochen❗️",
+   "rate_guess": 68.72,
+   "km_values": [
+    5000
+   ],
+   "link": "https://redirect.mivodo.com/?entity_id=edbb4adb-918d-43a3-835c-54a087ff054f&entity_type=vehicle_monthly_offer",
+   "text": "0,69 Leasingfaktor Orange 4 Privat Fiat Topolino Corallo ❗️ Lieferung innerhalb 8 Wochen❗️ Elektro • Automatik • 8 PS (6 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 2 Monate Bereitstellung: 1.000,00 € A 8,0 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 75 km 68,72 € mtl. inkl. MwSt. Effektive Rate: 110,39 € 24 Monate • 5.000 km/Jahr Leasingdetails Anpassbar Zum Angebot"
+  },
+  {
    "id": "02528ff4ed07c4e2",
    "quelle": "leasingmarkt-e-auto-neu-privat",
    "titel": "Opel Rocks",
@@ -21,7 +44,7 @@
    "km_values": [
     5000
    ],
-   "link": "https://www.leasingmarkt.de/leasing/pkw/opel-rocks/11925258?adVariant=31439795&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2261%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A1%257D",
+   "link": "https://www.leasingmarkt.de/leasing/pkw/opel-rocks/11925258?adVariant=31439795&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2131%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A3%257D",
    "text": "6 Opel Rocks Edition |💛 Neues Modell 💛|🕒 ca. 20 Wochen 8,4 Nur Privatkunden ab 70,01 € inkl. MwSt. Angebotsdetails: Inklusive Laufleistung 5.000 km/Jahr Anpassbar Laufzeit 48 Monate Anpassbar Vergleichen Zusätzliche Fahrzeuginformationen: Deal Elektro Neuwagen 8 PS (6 kW) Automatik Kleinwagen Verfügbar: 05/2027 Informationen zum Kraftstoffverbrauch: * 7,2 kWh/100 km (komb.) • 0 g CO₂/km (komb.) • "
   },
   {
@@ -33,7 +56,7 @@
     5000
    ],
    "link": "https://redirect.mivodo.com/?entity_id=f22f47c1-ac72-4660-a15b-4e1fd58d88c0&entity_type=vehicle_monthly_offer",
-   "text": "0,85 Leasingfaktor Grau 6 Privat Opel Rocks Edition |💛 Neues Modell 💛|🕒 ca. 20 Wochen Elektro • Automatik • 8 PS (6 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 5 Monate Bereitstellung: 1.000,00 € A 7,2 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 75 km 479 mal angeschaut 70,01 € mtl. inkl. MwSt. Effektive Rate: 90,84 € 48 Monate • 5.000 km/Jahr Leasingdetails Anpassbar Zum Ange"
+   "text": "0,85 Leasingfaktor Grau 6 Privat Opel Rocks Edition |💛 Neues Modell 💛|🕒 ca. 20 Wochen Elektro • Automatik • 8 PS (6 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 5 Monate Bereitstellung: 1.000,00 € A 7,2 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 75 km 403 mal angeschaut 70,01 € mtl. inkl. MwSt. Effektive Rate: 90,84 € 48 Monate • 5.000 km/Jahr Leasingdetails Anpassbar Zum Ange"
   },
   {
    "id": "f18b2a8c2b90b01b",
@@ -43,7 +66,7 @@
    "km_values": [
     5000
    ],
-   "link": "https://www.leasingmarkt.de/leasing/pkw/opel-rocks/11925279?adVariant=31439895&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2261%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A2%257D",
+   "link": "https://www.leasingmarkt.de/leasing/pkw/opel-rocks/11925279?adVariant=31439895&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2131%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A4%257D",
    "text": "6 Opel Rocks GS |💛 Neues Modell 💛|🕒 ca. 20 Wochen 8,3 Nur Privatkunden ab 79,21 € inkl. MwSt. Angebotsdetails: Inklusive Laufleistung 5.000 km/Jahr Anpassbar Laufzeit 48 Monate Anpassbar Vergleichen Elektro Neuwagen 8 PS (6 kW) Automatik Kleinwagen Verfügbar: 05/2027 Informationen zum Kraftstoffverbrauch: * 7,2 kWh/100 km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse: A (komb.) • Reichweite: 75 km"
   },
   {
@@ -55,7 +78,7 @@
     5000
    ],
    "link": "https://redirect.mivodo.com/?entity_id=7773e990-054a-4018-8142-0e83f98faeb2&entity_type=vehicle_monthly_offer",
-   "text": "0,88 Leasingfaktor Grau 6 Privat Opel Rocks GS |💛 Neues Modell 💛|🕒 ca. 20 Wochen Elektro • Automatik • 8 PS (6 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 5 Monate Bereitstellung: 1.000,00 € A 7,2 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 75 km 120 mal angeschaut 79,21 € mtl. inkl. MwSt. Effektive Rate: 100,04 € 48 Monate • 5.000 km/Jahr Leasingdetails Anpassbar Zum Angebot"
+   "text": "0,88 Leasingfaktor Grau 6 Privat Opel Rocks GS |💛 Neues Modell 💛|🕒 ca. 20 Wochen Elektro • Automatik • 8 PS (6 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 5 Monate Bereitstellung: 1.000,00 € A 7,2 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 75 km 107 mal angeschaut 79,21 € mtl. inkl. MwSt. Effektive Rate: 100,04 € 48 Monate • 5.000 km/Jahr Leasingdetails Anpassbar Zum Angebot"
   },
   {
    "id": "ba96e9441a044d7c",
@@ -65,7 +88,7 @@
    "km_values": [
     5000
    ],
-   "link": "https://www.leasingmarkt.de/leasing/pkw/citroen-ami/11988186?adVariant=31639181&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2261%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A3%257D",
+   "link": "https://www.leasingmarkt.de/leasing/pkw/citroen-ami/11988186?adVariant=31639181&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2131%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A5%257D",
    "text": "4 Citroën Ami NEU! ami basis - Lieferung innerhalb von 20 Wochen 8,3 Nur Privatkunden ab 79,38 € inkl. MwSt. Angebotsdetails: Inklusive Laufleistung 5.000 km/Jahr Anpassbar Laufzeit 48 Monate Anpassbar Vergleichen Elektro Neuwagen 8 PS (6 kW) Automatik Kleinwagen Verfügbar: 05/2027 Informationen zum Kraftstoffverbrauch: * 8,0 kWh/100 km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse: A (komb.) • Reichw"
   },
   {
@@ -77,7 +100,7 @@
     5000
    ],
    "link": "https://redirect.mivodo.com/?entity_id=9ed37c9e-02ac-4e9f-a593-7ccd5d39ca52&entity_type=vehicle_monthly_offer",
-   "text": "0,93 Leasingfaktor Grau 4 Privat Citroën Ami NEU! ami basis - Lieferung innerhalb von 20 Wochen Elektro • Automatik • 8 PS (6 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 5 Monate Bereitstellung: 1.000,00 € A 8,0 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 75 km 113 mal angeschaut 79,38 € mtl. inkl. MwSt. Effektive Rate: 100,21 € 48 Monate • 5.000 km/Jahr Leasingdetails Anpassb"
+   "text": "0,93 Leasingfaktor Grau 4 Privat Citroën Ami NEU! ami basis - Lieferung innerhalb von 20 Wochen Elektro • Automatik • 8 PS (6 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 5 Monate Bereitstellung: 1.000,00 € A 8,0 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 75 km 82 mal angeschaut 79,38 € mtl. inkl. MwSt. Effektive Rate: 100,21 € 48 Monate • 5.000 km/Jahr Leasingdetails Anpassba"
   },
   {
    "id": "2bc3f877fb12bc2f",
@@ -87,7 +110,7 @@
    "km_values": [
     5000
    ],
-   "link": "https://www.leasingmarkt.de/leasing/pkw/citroen-ami/12004003?adVariant=31688350&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2261%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A4%257D",
+   "link": "https://www.leasingmarkt.de/leasing/pkw/citroen-ami/12004003?adVariant=31688350&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A2131%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A6%257D",
    "text": "9 Citroën Ami NEU! ami colour | inkl. Farbpaket in spicy rot oder minty grün 8,2 Nur Privatkunden ab 91,50 € inkl. MwSt. Angebotsdetails: Inklusive Laufleistung 5.000 km/Jahr Anpassbar Laufzeit 48 Monate Anpassbar Vergleichen Elektro Neuwagen 8 PS (6 kW) Automatik Kleinwagen Verfügbar: 05/2027 Informationen zum Kraftstoffverbrauch: * 8,0 kWh/100 km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse: A (kom"
   },
   {
@@ -132,48 +155,24 @@
     10000
    ],
    "link": "https://www.goleasy.de/inserate?dl=2deb7133-8eb0-4e96-9dc7-408b882ab168",
-   "text": "Vergleichen Dacia SpringElectric 65 Expression 65 PS (48 KW), Elektro, Automatik Nur Privat 120 Personen 36 Monate 10.000 km/Jahr 139,00 EUR /MO inkl. MwSt 1,03 Leasingfaktor Leasingdetails Verbr.*: 13,2 kWh/100km (komb.) CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: 2-6 Monate Bruttolistenpreis: 13.490,00 € Gebraucht: 28.169 km Weitere Varianten und Anbieter",
+   "text": "Vergleichen Dacia SpringElectric 65 Expression 65 PS (48 KW), Elektro, Automatik Nur Privat 134 Personen 36 Monate 10.000 km/Jahr 139,00 EUR /MO inkl. MwSt 1,03 Leasingfaktor Leasingdetails Verbr.*: 13,2 kWh/100km (komb.) CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: 2-6 Monate Bruttolistenpreis: 13.490,00 € Gebraucht: 28.169 km Weitere Varianten und Anbieter",
    "also_in": [
     "mivodo-elektro"
    ]
   },
   {
-   "id": "0cbb1d46ea608279",
+   "id": "b622094e6e2f45cc",
    "quelle": "lkc-ohne-anzahlung-privat",
-   "titel": "Dacia Spring Electric 45 Essential Klima",
+   "titel": "Dacia Spring",
    "rate_guess": 149.0,
    "km_values": [
     10000
    ],
-   "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-electric-45-essential-klima-ea504aa2ff27e7839c00f37d4c4201f5-p/?offer_months=48",
-   "text": "Privat Dacia Spring Electric 45 Essential Klima Electric 45 Essential 45 PS (33 kW) Automatik Elektrofahrzeug € 149 ,00 mtl. inkl. MWSt Hervorragendes Leasingangebot Score 93/100 48 Monate 10.000 km/Jahr Anzahlung 0 € Gebrauchtwagen Bereitstellung 0 € Effizienzklasse A B C D E F 13.9 kWh/100 km (komb.)** · CO₂ 0 g/km (komb.)** Unterhaltskosten: 143 € mtl. Sehr günstig Kleinwagen · Elektro ⇄ Vergle",
+   "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-0837b83fe67ffe555e6d03bd87475322-p/?offer_months=60",
+   "text": "Privat Dacia Spring Dacia Spring Electric 65 Extreme 65 PS (48 kW) Automatik Elektrofahrzeug € 149 ,00 mtl. inkl. MWSt Hervorragendes Leasingangebot Score 93/100 60 Monate 10.000 km/Jahr Anzahlung 0 € Gebrauchtwagen Bereitstellung 0 € Effizienzklasse A B C D E F 14,5 kWh/100 km (komb.)** · CO₂ 0 g/km (komb.)** Unterhaltskosten: 143 € mtl. Sehr günstig Kleinwagen · Elektro ⇄ Vergleichen Vollständig",
    "also_in": [
-    "lkc-gebraucht"
-   ]
-  },
-  {
-   "id": "9c4adc7463b47db0",
-   "quelle": "goleasy-marke-dacia",
-   "titel": "Cenote-Blau (Blau)",
-   "rate_guess": 149.0,
-   "km_values": [
-    10000
-   ],
-   "link": "https://www.goleasy.de/inserate?dl=d6788d6e-a00f-44bf-a2ac-0e9fd31b2f90",
-   "text": "Vergleichen Cenote-Blau (Blau) Dacia SpringExtreme ELECTRIC 65 65 PS (48 KW), Elektro, Automatik Privat & Gewerbe 43 Personen 60 Monate 10.000 km/Jahr 149,00 EUR /MO inkl. MwSt 0,58 Leasingfaktor Leasingdetails CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: Sofort verfügbar Bruttolistenpreis: 25.500,00 € Gebraucht: 14.003 km"
-  },
-  {
-   "id": "ed0c62d40e8b86a8",
-   "quelle": "goleasy-marke-dacia",
-   "titel": "Dacia SpringExtreme Electric 65 Extreme Electric 65",
-   "rate_guess": 149.0,
-   "km_values": [
-    10000
-   ],
-   "link": "https://www.goleasy.de/inserate?dl=ca17de8a-f3ad-434f-98d9-9d57e7161ddd",
-   "text": "Vergleichen Dacia SpringExtreme Electric 65 Extreme Electric 65 65 PS (48 KW), Elektro, Automatik Nur Privat 59 Personen 60 Monate 10.000 km/Jahr 149,00 EUR /MO inkl. MwSt 0,58 Leasingfaktor Leasingdetails Verbr.*: 14,5 kWh/100km (komb.) CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: 2-6 Monate Bruttolistenpreis: 25.500,00 € Gebraucht: 14.003 km",
-   "also_in": [
-    "mivodo-elektro"
+    "lkc-gebraucht",
+    "leasingmarkt-e-auto-gebraucht"
    ]
   },
   {
@@ -185,7 +184,7 @@
     10000
    ],
    "link": "https://www.goleasy.de/inserate?dl=cbb2345a-0212-45ca-bcf9-0454eafccf09",
-   "text": "Vergleichen Dacia SpringEssential Electric 45 Essential Electric 45 45 PS (33 KW), Elektro, Automatik Nur Privat 62 Personen 48 Monate 10.000 km/Jahr 149,00 EUR /MO inkl. MwSt 0,63 Leasingfaktor Leasingdetails Verbr.*: 13,9 kWh/100km (komb.) CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: 2-6 Monate Bruttolistenpreis: 23.700,00 € Gebraucht: 23.305 km",
+   "text": "Vergleichen Dacia SpringEssential Electric 45 Essential Electric 45 45 PS (33 KW), Elektro, Automatik Nur Privat 70 Personen 48 Monate 10.000 km/Jahr 149,00 EUR /MO inkl. MwSt 0,63 Leasingfaktor Leasingdetails Verbr.*: 13,9 kWh/100km (komb.) CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: 2-6 Monate Bruttolistenpreis: 23.700,00 € Gebraucht: 23.305 km",
    "also_in": [
     "mivodo-elektro"
    ]
@@ -199,7 +198,32 @@
     10000
    ],
    "link": "https://www.goleasy.de/inserate?dl=a26c716d-be06-4efb-9c06-6ddbae8a6df6",
-   "text": "Vergleichen Rot (Dunkelrot) Dacia SpringElectric 45 Essential 45 PS (33 KW), Elektro, Automatik Privat & Gewerbe 87 Personen 48 Monate 10.000 km/Jahr 149,00 EUR /MO inkl. MwSt 0,63 Leasingfaktor Leasingdetails CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: Sofort verfügbar Bruttolistenpreis: 23.700,00 € Gebraucht: 23.305 km"
+   "text": "Vergleichen Rot (Dunkelrot) Dacia SpringElectric 45 Essential 45 PS (33 KW), Elektro, Automatik Privat & Gewerbe 93 Personen 48 Monate 10.000 km/Jahr 149,00 EUR /MO inkl. MwSt 0,63 Leasingfaktor Leasingdetails CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: Sofort verfügbar Bruttolistenpreis: 23.700,00 € Gebraucht: 23.305 km"
+  },
+  {
+   "id": "82b8e71fcb3bc0c1",
+   "quelle": "goleasy-marke-dacia",
+   "titel": "Dacia SpringExtreme Electric 65 Extreme Electric 65",
+   "rate_guess": 149.0,
+   "km_values": [
+    10000
+   ],
+   "link": "https://www.goleasy.de/inserate?dl=9a1aa5cb-6501-4b41-aa70-e343f8e38f59",
+   "text": "Vergleichen Dacia SpringExtreme Electric 65 Extreme Electric 65 65 PS (48 KW), Elektro, Automatik Nur Privat 91 Personen 60 Monate 10.000 km/Jahr 149,00 EUR /MO inkl. MwSt 1,17 Leasingfaktor Leasingdetails Verbr.*: 14,5 kWh/100km (komb.) CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: 2-6 Monate Bruttolistenpreis: 12.690,00 € Gebraucht: 32.528 km",
+   "also_in": [
+    "mivodo-elektro"
+   ]
+  },
+  {
+   "id": "cc4ee85efd0b000c",
+   "quelle": "mivodo-elektro",
+   "titel": "≈ 0,55Leasingfaktor",
+   "rate_guess": 149.0,
+   "km_values": [
+    10000
+   ],
+   "link": "https://redirect.mivodo.com/?entity_id=e4688255-3219-4498-adf4-2aa57bbd934e&entity_type=vehicle_monthly_offer",
+   "text": "≈ 0,55Leasingfaktor Blau 10 Privat & Gewerbe Dacia Spring Electric 65 Extreme Elektro • Automatik • 65 PS (48 kW) Gebraucht (32.528 km) • EZ: 08/2023 Sofort verfügbar Bereitstellung: inklusive ca. 42 € mtl. Vollkasko (geschätzt) A 14,5 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 220 km 149,00 € mtl. inkl. MwSt. Effektive Rate: 149,00 € 60 Monate • 10.000 km/Jahr Leasingdetails Z"
   },
   {
    "id": "fab2209be4ab726d",
@@ -243,7 +267,7 @@
     5000
    ],
    "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-essential-45-ccs-kameraklimanavipdcbt-2dfba35b6f6bebb3d285973d0f360755-p/?offer_months=60",
-   "text": "Privat Dacia Spring ESSENTIAL 45 CCS KAMERA+KLIMA+NAVI+PDC+BT 45 PS (33 kW) Automatik Elektrofahrzeug € 169 ,00 mtl. inkl. MWSt Sehr gutes Leasingangebot Score 81/100 60 Monate 5.000 km/Jahr Anzahlung 0 € Gebrauchtwagen Bereitstellung 0 € Effizienzklasse A B C D E F CO₂ 0 g/km (komb.)** Unterhaltskosten: 143 € mtl. Sehr günstig Kleinwagen · Elektro ⇄ Vergleichen Vollständiges Angebot → Kosten & Ve",
+   "text": "Privat Dacia Spring ESSENTIAL 45 CCS KAMERA+KLIMA+NAVI+PDC+BT 45 PS (33 kW) Automatik Elektrofahrzeug € 169 ,00 mtl. inkl. MWSt Sehr gutes Leasingangebot Score 77/100 60 Monate 5.000 km/Jahr Anzahlung 0 € Gebrauchtwagen Bereitstellung 0 € Effizienzklasse A B C D E F CO₂ 0 g/km (komb.)** Unterhaltskosten: 143 € mtl. Sehr günstig Kleinwagen · Elektro ⇄ Vergleichen Vollständiges Angebot → Kosten & Ve",
    "also_in": [
     "mivodo-elektro"
    ]
@@ -268,7 +292,7 @@
     10000
    ],
    "link": "https://redirect.mivodo.com/?entity_id=6b063dbe-5223-4919-8598-b56c4b8a00ce&entity_type=vehicle_monthly_offer",
-   "text": "0,84 Leasingfaktor Schwarz Privat Citroën ë-C3 Elektromotor 113 Urban-Range TONIC Elektro • Automatik • 113 PS (83 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 6 Monate Bereitstellung: 892,50 € Kfz-Versicherung: 116,76 € mtl. optional Wartung: 27,99 € mtl. optional A 17,2 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 212 km 202 mal angeschaut 170,87 € mtl. inkl. MwSt. Effektive R"
+   "text": "0,84 Leasingfaktor Schwarz Privat Citroën ë-C3 Elektromotor 113 Urban-Range TONIC Elektro • Automatik • 113 PS (83 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 6 Monate Bereitstellung: 892,50 € Kfz-Versicherung: 116,76 € mtl. optional Wartung: 27,99 € mtl. optional A 17,2 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 212 km 195 mal angeschaut 170,87 € mtl. inkl. MwSt. Effektive R"
   },
   {
    "id": "37cd661dff4320fb",
@@ -290,7 +314,7 @@
     5000
    ],
    "link": "http://www.leasingkostencheck.de/leasingangebot/renault-twingo-e-tech-techno-navikameraklimapdcled-ce5a55162f09f632c289aedff49b1304-p/?offer_months=60",
-   "text": "Privat Renault Twingo E-TECH Techno NAVI+KAMERA+KLIMA+PDC+LED 82 PS (60 kW) Automatik Elektrofahrzeug € 175 ,00 mtl. inkl. MWSt Hervorragendes Leasingangebot Score 88/100 60 Monate 5.000 km/Jahr Anzahlung 0 € Gebrauchtwagen Bereitstellung 0 € Effizienzklasse A B C D E F CO₂ 0 g/km (komb.)** ⇄ Vergleichen Vollständiges Angebot → Kosten & Vertragsdetails anzeigen",
+   "text": "Privat Renault Twingo E-TECH Techno NAVI+KAMERA+KLIMA+PDC+LED 82 PS (60 kW) Automatik Elektrofahrzeug € 175 ,00 mtl. inkl. MWSt Hervorragendes Leasingangebot Score 87/100 60 Monate 5.000 km/Jahr Anzahlung 0 € Gebrauchtwagen Bereitstellung 0 € Effizienzklasse A B C D E F CO₂ 0 g/km (komb.)** ⇄ Vergleichen Vollständiges Angebot → Kosten & Vertragsdetails anzeigen",
    "also_in": [
     "mivodo-elektro"
    ]
@@ -311,6 +335,18 @@
    ]
   },
   {
+   "id": "44df883f252b2604",
+   "quelle": "leasingmarkt-e-auto-gebraucht",
+   "titel": "Dacia Spring",
+   "rate_guess": 179.0,
+   "km_values": [
+    10000
+   ],
+   "link": "https://www.leasingmarkt.de/leasing/pkw/dacia-spring/13473295?adVariant=42703631&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1132%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A2%257D",
+   "text": "20 Dacia Spring Electric 65 Extreme 8,0 Privat- & Gewerbekunden ab 179,00 € inkl. MwSt. Angebotsdetails: Inklusive Laufleistung 10.000 km/Jahr Anpassbar Laufzeit 36 Monate Anpassbar Vergleichen Zusätzliche Fahrzeuginformationen: Verfügbar: Sofort Inklusive: Überführung Elektro Gebraucht (29.887 km) 65 PS (48 kW) Automatik Kleinwagen Verfügbar: Sofort Informationen zum Kraftstoffverbrauch: * 14,5 k",
+   "also_in": []
+  },
+  {
    "id": "9cd21a39fd5eb978",
    "quelle": "goleasy-marke-dacia",
    "titel": "Dacia SpringExtreme Electric 65 Extreme Electric 65",
@@ -320,10 +356,7 @@
    ],
    "link": "https://www.goleasy.de/inserate?dl=cf619342-165e-453a-8697-3c19ed0d7eb4",
    "text": "Vergleichen Dacia SpringExtreme Electric 65 Extreme Electric 65 65 PS (48 KW), Elektro, Automatik Nur Privat 36 Monate 10.000 km/Jahr 179,00 EUR /MO inkl. MwSt 0,71 Leasingfaktor Leasingdetails Verbr.*: 14,5 kWh/100km (komb.) CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: 2-6 Monate Bruttolistenpreis: 25.400,00 € Gebraucht: 14.502 km Weitere Varianten und Anbieter",
-   "also_in": [
-    "mivodo-elektro",
-    "mivodo-marke-dacia"
-   ]
+   "also_in": []
   },
   {
    "id": "647c6f6d8bd7c28f",
@@ -357,9 +390,7 @@
    ],
    "link": "https://www.goleasy.de/inserate?dl=6b4a7ff5-9eec-457f-8acf-8e3c81d7c0a0",
    "text": "Vergleichen Dacia SpringEssential Electric 45 Essential Electric 45 45 PS (33 KW), Elektro, Automatik Nur Privat 48 Monate 15.000 km/Jahr 179,00 EUR /MO inkl. MwSt 0,76 Leasingfaktor Leasingdetails Verbr.*: 13,9 kWh/100km (komb.) CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: 2-6 Monate Bruttolistenpreis: 23.700,00 € Gebraucht: 23.305 km",
-   "also_in": [
-    "mivodo-elektro"
-   ]
+   "also_in": []
   },
   {
    "id": "45aca207546ef228",
@@ -384,7 +415,7 @@
     10000
    ],
    "link": "https://www.goleasy.de/inserate?dl=b21587c6-df33-43ec-aa0c-9f3eaf008be5",
-   "text": "Vergleichen Arktis-Weiß (Weiß) Renault ZOER110 Z.E. 50 Experience 110 PS (81 KW), Elektro, Automatik Privat & Gewerbe 52 Personen 60 Monate 10.000 km/Jahr 179,00 EUR /MO inkl. MwSt 0,54 Leasingfaktor Leasingdetails CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: Sofort verfügbar Bruttolistenpreis: 32.890,00 € Gebraucht: 46.466 km"
+   "text": "Vergleichen Arktis-Weiß (Weiß) Renault ZOER110 Z.E. 50 Experience 110 PS (81 KW), Elektro, Automatik Privat & Gewerbe 56 Personen 60 Monate 10.000 km/Jahr 179,00 EUR /MO inkl. MwSt 0,54 Leasingfaktor Leasingdetails CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: Sofort verfügbar Bruttolistenpreis: 32.890,00 € Gebraucht: 46.466 km"
   },
   {
    "id": "71bd2da8fc42403d",
@@ -398,15 +429,38 @@
    "text": "1,43 Leasingfaktor Silber Privat Dacia Spring ESSENTIAL ELECTRIC 45 KLIMA+CCS+NAVI+DAB+ Elektro • Automatik • 45 PS (33 kW) Gebraucht (56.300 km) • EZ: 08/2023 Lieferzeit: ca. 1 Monat Bereitstellung: inklusive ca. 42 € mtl. Vollkasko (geschätzt) A 0 g CO₂ / km (komb.)* Elektr. Reichweite: 230 km 179,00 € mtl. inkl. MwSt. Effektive Rate: 179,00 € 60 Monate • 5.000 km/Jahr Leasingdetails Zum Angebot"
   },
   {
-   "id": "77d89bd7f0a6388a",
+   "id": "34787c114f23b129",
    "quelle": "mivodo-elektro",
-   "titel": "Dacia Spring Extreme 65",
+   "titel": "≈ 0,76Leasingfaktor",
    "rate_guess": 179.0,
    "km_values": [
     10000
    ],
-   "link": "https://redirect.mivodo.com/?entity_id=30996b13-0ac9-4eff-bf7a-42231ef83df7&entity_type=vehicle_monthly_offer",
-   "text": "0,70 Leasingfaktor Grün 16 Privat & Gewerbe Dacia Spring Extreme 65 Elektro • Automatik • 65 PS (48 kW) Gebraucht (36.196 km) • EZ: 08/2023 Sofort verfügbar Bereitstellung: inklusive ca. 42 € mtl. Vollkasko (geschätzt) A 14,5 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* 179,00 € mtl. inkl. MwSt. Effektive Rate: 179,00 € 36 Monate • 10.000 km/Jahr Leasingdetails Zum Angebot"
+   "link": "https://redirect.mivodo.com/?entity_id=ff8b5591-e3ba-4336-965e-6bd99fb9fa05&entity_type=vehicle_monthly_offer",
+   "text": "≈ 0,76Leasingfaktor Weiß 10 Privat & Gewerbe Dacia Spring Electric 45 Essential Elektro • Automatik • 45 PS (33 kW) Gebraucht (18.796 km) • EZ: 08/2023 Sofort verfügbar Bereitstellung: inklusive ca. 42 € mtl. Vollkasko (geschätzt) A 13,9 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 230 km 179,00 € mtl. inkl. MwSt. Effektive Rate: 179,00 € 36 Monate • 10.000 km/Jahr Leasingdetails"
+  },
+  {
+   "id": "7c55efa596804f30",
+   "quelle": "mivodo-elektro",
+   "titel": "≈ 0,66Leasingfaktor",
+   "rate_guess": 179.0,
+   "km_values": [
+    10000
+   ],
+   "link": "https://redirect.mivodo.com/?entity_id=ef96d95d-5502-4992-bcfd-f0cbf1d0b099&entity_type=vehicle_monthly_offer",
+   "text": "≈ 0,66Leasingfaktor Weiß 10 Privat & Gewerbe Dacia Spring Electric 65 Extreme Elektro • Automatik • 65 PS (48 kW) Gebraucht (29.887 km) • EZ: 08/2023 Sofort verfügbar Bereitstellung: inklusive ca. 42 € mtl. Vollkasko (geschätzt) A 14,5 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 220 km 44 mal angeschaut 179,00 € mtl. inkl. MwSt. Effektive Rate: 179,00 € 36 Monate • 10.000 km/Jah",
+   "also_in": []
+  },
+  {
+   "id": "b98caf616b34138b",
+   "quelle": "mivodo-elektro",
+   "titel": "≈ 0,96Leasingfaktor",
+   "rate_guess": 179.0,
+   "km_values": [
+    10000
+   ],
+   "link": "https://redirect.mivodo.com/?entity_id=abee45b1-7392-4ab7-89ca-04bbefd64e2e&entity_type=vehicle_monthly_offer",
+   "text": "≈ 0,96Leasingfaktor Blau 5 Privat Dacia Spring Electric 45 Essential Elektro • Automatik • 45 PS (33 kW) Gebraucht (39.923 km) • EZ: 09/2024 Sofort verfügbar Bereitstellung: inklusive ca. 42 € mtl. Vollkasko (geschätzt) A 13,9 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 230 km 179,00 € mtl. inkl. MwSt. Effektive Rate: 179,00 € 36 Monate • 10.000 km/Jahr Leasingdetails Zum Angebo"
   },
   {
    "id": "0308001e544305f3",
@@ -476,18 +530,21 @@
     10000
    ],
    "link": "https://redirect.mivodo.com/?entity_id=ce31bd9f-c556-4afa-b34a-04c61dfb4c75&entity_type=vehicle_monthly_offer",
-   "text": "0,84 Leasingfaktor Schwarz Privat Citroën ë-C3 Elektromotor 113 Standard-Range TONIC Elektro • Automatik • 113 PS (83 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 6 Monate Bereitstellung: 892,50 € Kfz-Versicherung: 116,76 € mtl. optional Wartung: 27,99 € mtl. optional A 17,1 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 212 km 38 mal angeschaut 198,52 € mtl. inkl. MwSt. Effektive"
+   "text": "0,84 Leasingfaktor Schwarz Privat Citroën ë-C3 Elektromotor 113 Standard-Range TONIC Elektro • Automatik • 113 PS (83 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 6 Monate Bereitstellung: 892,50 € Kfz-Versicherung: 116,76 € mtl. optional Wartung: 27,99 € mtl. optional A 17,1 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 212 km 198,52 € mtl. inkl. MwSt. Effektive Rate: 213,40 € 60"
   },
   {
-   "id": "9e37d36f0a1bffe1",
+   "id": "c09b752f22d819d4",
    "quelle": "lkc-ohne-anzahlung-privat",
-   "titel": "Dacia Spring Extreme ELECTRIC 65 Kamera Klima PDC",
+   "titel": "Dacia Spring Electric Extreme",
    "rate_guess": 199.0,
    "km_values": [
-    10000
+    5000
    ],
-   "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-extreme-electric-65-kamera-klima-pdc-9d44654afe004933c16d7a6ae4cf0db6-p/?offer_months=48",
-   "text": "Privat Dacia Spring Extreme ELECTRIC 65 Kamera Klima PDC Extreme ELECTRIC 65 65 PS (48 kW) Automatik Elektrofahrzeug € 199 ,00 mtl. inkl. MWSt Hervorragendes Leasingangebot Score 91/100 48 Monate 10.000 km/Jahr Anzahlung 0 € Gebrauchtwagen Bereitstellung 0 € Effizienzklasse A B C D E F CO₂ 0 g/km (komb.)** Unterhaltskosten: 143 € mtl. Sehr günstig Kleinwagen · Elektro ⇄ Vergleichen Vollständiges A"
+   "link": "http://www.leasingkostencheck.de/leasingangebot/dacia-spring-electric-extreme-3b3eead772d9bd682d53fa1d904c99b1-p/?offer_months=60",
+   "text": "Privat Dacia Spring Electric Extreme 65 PS (48 kW) Automatik Elektrofahrzeug € 199 ,00 mtl. inkl. MWSt Gutes Leasingangebot Score 69/100 60 Monate 5.000 km/Jahr Anzahlung 0 € Gebrauchtwagen Bereitstellung 0 € Effizienzklasse A B C D E F CO₂ 0 g/km (komb.)** Unterhaltskosten: 143 € mtl. Sehr günstig Kleinwagen · Elektro ⇄ Vergleichen Vollständiges Angebot → Kosten & Vertragsdetails anzeigen",
+   "also_in": [
+    "mivodo-elektro"
+   ]
   },
   {
    "id": "3b35f712de783f03",
@@ -498,10 +555,36 @@
     5000
    ],
    "link": "http://www.leasingkostencheck.de/leasingangebot/renault-zoe-intens-r135-ze-50-navigationsitzheizung-86a1987248d39035e0a8031b2d8c6b29-p/?offer_months=60",
-   "text": "Privat Renault ZOE INTENS R135 Z.E. 50 NAVIGATION+SITZHEIZUNG 136 PS (100 kW) Automatik Elektrofahrzeug € 199 ,00 mtl. inkl. MWSt Hervorragendes Leasingangebot Score 86/100 60 Monate 5.000 km/Jahr Anzahlung 0 € Gebrauchtwagen Bereitstellung 0 € Effizienzklasse A B C D E F CO₂ 0 g/km (komb.)** Unterhaltskosten: 162 € mtl. Günstig Kleinwagen · Elektro ⇄ Vergleichen Vollständiges Angebot → Kosten & V",
+   "text": "Privat Renault ZOE INTENS R135 Z.E. 50 NAVIGATION+SITZHEIZUNG 136 PS (100 kW) Automatik Elektrofahrzeug € 199 ,00 mtl. inkl. MWSt Sehr gutes Leasingangebot Score 84/100 60 Monate 5.000 km/Jahr Anzahlung 0 € Gebrauchtwagen Bereitstellung 0 € Effizienzklasse A B C D E F CO₂ 0 g/km (komb.)** Unterhaltskosten: 162 € mtl. Günstig Kleinwagen · Elektro ⇄ Vergleichen Vollständiges Angebot → Kosten & Vertr",
    "also_in": [
     "mivodo-elektro"
    ]
+  },
+  {
+   "id": "96e747f88682da2a",
+   "quelle": "lkc-ohne-anzahlung-privat",
+   "titel": "Renault Kangoo",
+   "rate_guess": 199.0,
+   "km_values": [
+    5000
+   ],
+   "link": "http://www.leasingkostencheck.de/leasingangebot/renault-kangoo-b5e602488b88f6fbf17501db8e848dd0-p/?offer_months=60",
+   "text": "Privat Renault Kangoo Renault Kangoo ⚡E-Tech ??‍♂️Van Start L1 Open Sesame 122 PS (90 kW) Automatik Elektrofahrzeug € 199 ,00 mtl. inkl. MWSt Sehr gutes Leasingangebot Score 83/100 60 Monate 5.000 km/Jahr Anzahlung 0 € Gebrauchtwagen Bereitstellung 0 € Effizienzklasse A B C D E F 18,7 kWh/100 km (komb.)** · CO₂ 0 g/km (komb.)** ⇄ Vergleichen Vollständiges Angebot → Kosten & Vertragsdetails anzeige",
+   "also_in": [
+    "lkc-gebraucht",
+    "leasingmarkt-e-auto-gebraucht"
+   ]
+  },
+  {
+   "id": "0b997c61247c5508",
+   "quelle": "leasingmarkt-e-auto-gebraucht",
+   "titel": "Dacia Spring",
+   "rate_guess": 199.0,
+   "km_values": [
+    10000
+   ],
+   "link": "https://www.leasingmarkt.de/leasing/pkw/dacia-spring/13434851?adVariant=41990596&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1131%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A18%257D",
+   "text": "17 Dacia Spring Extreme ELECTRIC 65 Kamera Klima PDC 8,4 Privat- & Gewerbekunden ab 199,00 € inkl. MwSt. Angebotsdetails: Inklusive Laufleistung 10.000 km/Jahr Anpassbar Laufzeit 48 Monate Anpassbar Vergleichen Zusätzliche Fahrzeuginformationen: Schnell ausverkauft Verfügbar: Sofort Inklusive: Überführung Elektro Gebraucht (7.397 km) 65 PS (48 kW) Automatik Limousine Verfügbar: Sofort Informatione"
   },
   {
    "id": "d1d9714465c773e5",
@@ -526,21 +609,29 @@
     10000
    ],
    "link": "https://www.goleasy.de/inserate?dl=07e15ec4-4179-4bad-9913-49007858be59",
-   "text": "Vergleichen Grün Dacia SpringExtreme ELECTRIC 65 65 PS (48 KW), Elektro, Automatik Privat & Gewerbe 25 Personen 48 Monate 10.000 km/Jahr 199,00 EUR /MO inkl. MwSt 0,81 Leasingfaktor Leasingdetails CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: Sofort verfügbar Bruttolistenpreis: 24.500,00 € Gebraucht: 7.397 km",
-   "also_in": [
-    "mivodo-elektro"
-   ]
+   "text": "Vergleichen Grün Dacia SpringExtreme ELECTRIC 65 65 PS (48 KW), Elektro, Automatik Privat & Gewerbe 26 Personen 48 Monate 10.000 km/Jahr 199,00 EUR /MO inkl. MwSt 0,81 Leasingfaktor Leasingdetails CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: Sofort verfügbar Bruttolistenpreis: 24.500,00 € Gebraucht: 7.397 km"
   },
   {
-   "id": "19e93b47a8149fda",
+   "id": "5a8931a42ef97da1",
    "quelle": "mivodo-elektro",
-   "titel": "Dacia Spring Electric Extreme",
+   "titel": "≈ 0,47Leasingfaktor",
    "rate_guess": 199.0,
    "km_values": [
     5000
    ],
-   "link": "https://redirect.mivodo.com/?entity_id=c1903c29-0ea5-4466-9982-f214c9f9a7ab&entity_type=vehicle_monthly_offer",
-   "text": "1,21 Leasingfaktor Braun Privat Dacia Spring Electric Extreme Elektro • Automatik • 65 PS (48 kW) Gebraucht (7.500 km) • EZ: 10/2024 Lieferzeit: ca. 1 Monat ca. 42 € mtl. Vollkasko (geschätzt) A 0 g CO₂ / km (komb.)* Elektr. Reichweite: 220 km 199,00 € mtl. inkl. MwSt. Effektive Rate: 199,00 € 60 Monate • 5.000 km/Jahr Leasingdetails Zum Angebot"
+   "link": "https://redirect.mivodo.com/?entity_id=74756213-d01d-4745-93c0-e9d68a02bf08&entity_type=vehicle_monthly_offer",
+   "text": "≈ 0,47Leasingfaktor Weiß 10 Privat & Gewerbe Renault Kangoo ⚡E-Tech 🔌👷‍♂️Van Start L1 Open Sesame Elektro • Automatik • 122 PS (90 kW) Gebraucht (30.116 km) • EZ: 11/2022 Sofort verfügbar A 18,7 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 287 km 199,00 € mtl. inkl. MwSt. Effektive Rate: 199,00 € 60 Monate • 5.000 km/Jahr Leasingdetails Anpassbar Zum Angebot"
+  },
+  {
+   "id": "c2a7d48d694d36c4",
+   "quelle": "mivodo-elektro",
+   "titel": "Dacia Spring Extreme ELECTRIC 65 Kamera Klima PDC",
+   "rate_guess": 199.0,
+   "km_values": [
+    10000
+   ],
+   "link": "https://redirect.mivodo.com/?entity_id=44b077e5-9334-40aa-95e3-e5151dc723fa&entity_type=vehicle_monthly_offer",
+   "text": "0,81 Leasingfaktor Grün 10 Privat & Gewerbe Dacia Spring Extreme ELECTRIC 65 Kamera Klima PDC Elektro • Automatik • 65 PS (48 kW) Gebraucht (7.397 km) • EZ: 11/2024 Sofort verfügbar Bereitstellung: inklusive ca. 42 € mtl. Vollkasko (geschätzt) 0 g CO₂ / km (komb.)* Elektr. Reichweite: 228 km 199,00 € mtl. inkl. MwSt. Effektive Rate: 199,00 € 48 Monate • 10.000 km/Jahr Leasingdetails Anpassbar Zum "
   },
   {
    "id": "3f1f5555781e0945",
@@ -562,7 +653,7 @@
     10000
    ],
    "link": "https://redirect.mivodo.com/?entity_id=a4526f2e-7e32-4cd1-8b8b-5b835d1fb210&entity_type=vehicle_monthly_offer",
-   "text": "0,86 Leasingfaktor Blau Privat Citroën ë-C3 Elektromotor 113 Standard-Range YOU Elektro • Automatik • 113 PS (83 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 7 Monate Bereitstellung: 892,50 € Kfz-Versicherung: 116,76 € mtl. optional Wartung: 27,99 € mtl. optional A 17,1 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 212 km 38 mal angeschaut 201,32 € mtl. inkl. MwSt. Effektive Rate"
+   "text": "0,86 Leasingfaktor Blau Privat Citroën ë-C3 Elektromotor 113 Standard-Range YOU Elektro • Automatik • 113 PS (83 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 7 Monate Bereitstellung: 892,50 € Kfz-Versicherung: 116,76 € mtl. optional Wartung: 27,99 € mtl. optional A 17,1 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 212 km 32 mal angeschaut 201,32 € mtl. inkl. MwSt. Effektive Rate"
   },
   {
    "id": "f8a8b26a12550b05",
@@ -588,6 +679,28 @@
    "also_in": []
   },
   {
+   "id": "234e0f9eec169330",
+   "quelle": "leasingmarkt-e-auto-gebraucht",
+   "titel": "Renault ZOE",
+   "rate_guess": 209.0,
+   "km_values": [
+    10000
+   ],
+   "link": "https://www.leasingmarkt.de/leasing/pkw/renault-zoe/13476537?adVariant=42709594&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1131%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A19%257D",
+   "text": "20 Renault ZOE R135 Z.E.50 Experience CCS Kamera Sitzheizun 8,7 Privat- & Gewerbekunden ab 209,00 € inkl. MwSt. Angebotsdetails: Inklusive Laufleistung 10.000 km/Jahr Anpassbar Laufzeit 48 Monate Anpassbar Vergleichen Zusätzliche Fahrzeuginformationen: Verfügbar: Sofort Inklusive: Überführung Elektro Gebraucht (65.586 km) 69 PS (51 kW) Automatik Kleinwagen Verfügbar: Sofort Informationen zum Kraft"
+  },
+  {
+   "id": "929c5e08665d042b",
+   "quelle": "leasingmarkt-e-auto-gebraucht",
+   "titel": "Dacia Spring",
+   "rate_guess": 209.0,
+   "km_values": [
+    10000
+   ],
+   "link": "https://www.leasingmarkt.de/leasing/pkw/dacia-spring/13382388?adVariant=40226993&lcn=listing&lcs=Listing&lcsu=https%3A%2F%2Fwww.leasingmarkt.de%2Flisting&ga4pp=%257B%2522resultsCount%2522%253A1131%252C%2522sort%2522%253A%2522rate%2522%252C%2522position%2522%253A20%257D",
+   "text": "20 Dacia Spring Essential 45 CCS 8,3 Privat- & Gewerbekunden ab 209,00 € inkl. MwSt. Angebotsdetails: Inklusive Laufleistung 10.000 km/Jahr Anpassbar Laufzeit 36 Monate Anpassbar Vergleichen Zusätzliche Fahrzeuginformationen: Verfügbar: Sofort Inklusive: Überführung Elektro Gebraucht (19.110 km) 45 PS (33 kW) Automatik Limousine Verfügbar: Sofort Informationen zum Kraftstoffverbrauch: * 13,9 kWh/1"
+  },
+  {
    "id": "a82ca302cd501aa2",
    "quelle": "goleasy-marke-dacia",
    "titel": "Cenote-Blau (Blau)",
@@ -597,125 +710,6 @@
    ],
    "link": "https://www.goleasy.de/inserate?dl=8203f499-fb15-4704-99e0-37aa9488aab3",
    "text": "Vergleichen Cenote-Blau (Blau) Dacia SpringEssential 45 45 PS (33 KW), Elektro, Automatik Privat & Gewerbe 36 Monate 10.000 km/Jahr 209,00 EUR /MO inkl. MwSt 0,88 Leasingfaktor Leasingdetails Verbr.*: 13,9 kWh/100km (komb.) CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: Sofort verfügbar Bruttolistenpreis: 23.700,00 € Gebraucht: 13.654 km Weitere Varianten und Anbieter"
-  },
-  {
-   "id": "b0f161c954f976dd",
-   "quelle": "goleasy-marke-dacia",
-   "titel": "Dacia SpringEssential Essential",
-   "rate_guess": 209.0,
-   "km_values": [
-    10000
-   ],
-   "link": "https://www.goleasy.de/inserate?dl=72b37fc6-a4ed-4f54-804b-3f5cbd0d1470",
-   "text": "Vergleichen Dacia SpringEssential Essential 45 PS (33 KW), Elektro, Automatik Nur Privat 39 Personen 36 Monate 10.000 km/Jahr 209,00 EUR /MO inkl. MwSt 0,88 Leasingfaktor Leasingdetails Verbr.*: 13,9 kWh/100km (komb.) CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: 2-6 Monate Bruttolistenpreis: 23.700,00 € Gebraucht: 19.110 km Weitere Varianten und Anbieter",
-   "also_in": [
-    "mivodo-marke-dacia"
-   ]
-  },
-  {
-   "id": "142745bdb950add4",
-   "quelle": "goleasy-marke-renault",
-   "titel": "Renault ZOER110/Z.E. 50 Batteriekauf Experience",
-   "rate_guess": 209.0,
-   "km_values": [
-    10000
-   ],
-   "link": "https://www.goleasy.de/inserate?dl=a55d5ddd-a7f9-4fc2-86a5-5d3abbfb734f",
-   "text": "Vergleichen Renault ZOER110/Z.E. 50 Batteriekauf Experience 108 PS (80 KW), Elektro, Automatik Nur Privat 48 Monate 10.000 km/Jahr 209,00 EUR /MO inkl. MwSt 0,55 Leasingfaktor Leasingdetails Verbr.*: 17,2 kWh/100km (komb.) CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: 2-6 Monate Bruttolistenpreis: 37.890,00 € Gebraucht: 65.586 km",
-   "also_in": [
-    "mivodo-elektro"
-   ]
-  },
-  {
-   "id": "a94f27c484ac2c85",
-   "quelle": "goleasy-marke-renault",
-   "titel": "Renault ZOER135 Z.E.50 Experience",
-   "rate_guess": 209.0,
-   "km_values": [
-    10000
-   ],
-   "link": "https://www.goleasy.de/inserate?dl=8ed63106-0e6f-4aef-b023-e286eb4ac1e8",
-   "text": "Vergleichen GRAU Renault ZOER135 Z.E.50 Experience 69 PS (51 KW), Elektro, Automatik Privat & Gewerbe 21 Personen 48 Monate 10.000 km/Jahr 209,00 EUR /MO inkl. MwSt 0,55 Leasingfaktor Leasingdetails CO₂*: 0g/km (komb.) A – Details anzeigen Lieferzeit: Sofort verfügbar Bruttolistenpreis: 37.890,00 € Gebraucht: 65.586 km",
-   "also_in": [
-    "mivodo-marke-renault"
-   ]
-  },
-  {
-   "id": "88ef92b62820027e",
-   "quelle": "mivodo-elektro",
-   "titel": "Dacia Spring Essential 45",
-   "rate_guess": 209.0,
-   "km_values": [
-    10000
-   ],
-   "link": "https://redirect.mivodo.com/?entity_id=bb4bd037-74d2-48db-bb2b-1eaaa7274917&entity_type=vehicle_monthly_offer",
-   "text": "0,88 Leasingfaktor Blau 16 Privat & Gewerbe Dacia Spring Essential 45 Elektro • Automatik • 44 PS (33 kW) Gebraucht (19.110 km) • EZ: 08/2023 Sofort verfügbar Bereitstellung: inklusive ca. 42 € mtl. Vollkasko (geschätzt) A 13,9 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* 209,00 € mtl. inkl. MwSt. Effektive Rate: 209,00 € 36 Monate • 10.000 km/Jahr Leasingdetails Zum Angebot"
-  },
-  {
-   "id": "eaf285c69724a245",
-   "quelle": "allane-elektro-privat",
-   "titel": "Best Deal",
-   "rate_guess": 209.0,
-   "km_values": [
-    10000
-   ],
-   "link": "https://allane.de/de/liste/leapmotor-t03-487295?customerType=private",
-   "text": "Best Deal Leasing ab 209 € / mtl. Neuwagen | 2027 Leapmotor T03BEV 37kWh Design Elektro Automatik 95 PS (70 kW) Stoff ab 6 Monaten Leasingdetails: 30 Monate 10.000 km/Jahr 0 € Sonderzahlung mit Kaufoption Stromverbrauch (kombiniert):157 kWh/100 kmCO₂-Emissionen kombiniert:0 g/kmCO₂-Klasse:A"
-  },
-  {
-   "id": "566dbae7097174b6",
-   "quelle": "mivodo-marke-renault",
-   "titel": "Renault Zoe EV50 R110 Equilibre Kauf-Bat. CCS Nav Temp Leasing privat",
-   "rate_guess": 209.67,
-   "km_values": [
-    5000
-   ],
-   "link": "https://redirect.mivodo.com/?entity_id=5eaa8c0e-c021-44cc-aac8-a7896c440c11&entity_type=vehicle_monthly_offer",
-   "text": "0,54 Leasingfaktor Weiß 4 Privat & Gewerbe Renault Zoe EV50 R110 Equilibre Kauf-Bat. CCS Nav Temp Leasing privat Elektro • Automatik • 108 PS (79 kW) Gebraucht (75.100 km) • EZ: 12/2022 Sofort verfügbar Bereitstellung: inklusive ca. 54 € mtl. Vollkasko (geschätzt) A 17,6 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 395 km 209,67 € mtl. inkl. MwSt. Effektive Rate: 209,67 € 60 Mona"
-  },
-  {
-   "id": "a628388aa2fd3fdd",
-   "quelle": "mivodo-marke-renault",
-   "titel": "Renault Zoe ZE50 R110 Life Kaut-Bat. LED CCS SHZ Temp Leasing privat",
-   "rate_guess": 209.67,
-   "km_values": [
-    5000
-   ],
-   "link": "https://redirect.mivodo.com/?entity_id=ecacb401-2fc8-42b0-8086-57541eb8f24f&entity_type=vehicle_monthly_offer",
-   "text": "0,60 Leasingfaktor Weiß 4 Privat & Gewerbe Renault Zoe ZE50 R110 Life Kaut-Bat. LED CCS SHZ Temp Leasing privat Elektro • Automatik • 109 PS (80 kW) Gebraucht (57.250 km) • EZ: 07/2022 Sofort verfügbar Bereitstellung: inklusive ca. 54 € mtl. Vollkasko (geschätzt) A 17,4 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 395 km 209,67 € mtl. inkl. MwSt. Effektive Rate: 209,67 € 60 Monat"
-  },
-  {
-   "id": "0af9362dd82d2d16",
-   "quelle": "meinauto-elektro-privat",
-   "titel": "E-Auto-Prämie möglich",
-   "rate_guess": 210.0,
-   "km_values": [
-    10000
-   ],
-   "link": "https://konfigurator.meinauto.de/konfigurator/?vehicleId=8895354&conditionType=private&evaModelId=11073&financeProduct=leasing&conditionId=151634-12121-453908&term=54&deposit=1000&mileage=10000",
-   "text": "Modell- beispiel E-Auto-Prämie möglich konfigurierbar Konfigurierbarer Neuwagen Fiat Grande Panda Icon Elektro SUV/Geländewagen Farben:\u0017 UVP: 27.991 € ab 210 € /Monat Leasing inkl. MwSt. 54 Monate 10.000 km/Jahr 1.000 € Anzahlung Stromverbrauch (kombiniert) 16,3 – 16,8 kWh/100 km • CO2-Emission (kombiniert) 0,0 g/km • CO2-Klasse A"
-  },
-  {
-   "id": "a1ae6f68345a7649",
-   "quelle": "mivodo-marke-citroen",
-   "titel": "Citroën ë-C3 Aircross Elektromotor 113 Standard-Range YOU",
-   "rate_guess": 210.25,
-   "km_values": [
-    10000
-   ],
-   "link": "https://redirect.mivodo.com/?entity_id=5b8e0636-d049-4b2a-a747-8dd51bebc0e6&entity_type=vehicle_monthly_offer",
-   "text": "0,79 Leasingfaktor Weiß Privat Citroën ë-C3 Aircross Elektromotor 113 Standard-Range YOU Elektro • Automatik • 113 PS (83 kW) Neuwagen (konfigurierbar) Lieferzeit: ca. 6 Monate Bereitstellung: 892,50 € Kfz-Versicherung: 136,21 € mtl. optional Wartung: 27,99 € mtl. optional A 18,0 kWh / 100km (komb.)* 0 g CO₂ / km (komb.)* Elektr. Reichweite: 307 km 82 mal angeschaut 210,25 € mtl. inkl. MwSt. Effek"
-  },
-  {
-   "id": "e0c11199f0dc29b3",
-   "quelle": "allane-elektro-privat",
-   "titel": "Best Deal",
-   "rate_guess": 212.0,
-   "km_values": [
-    10000
-   ],
-   "link": "https://allane.de/de/liste/leapmotor-t03-487283?customerType=private",
-   "text": "Best Deal Leasing ab 212 € / mtl. Neuwagen | 2027 Leapmotor T03BEV 37kWh Design Elektro Automatik 95 PS (70 kW) Stoff ab 6 Monaten Leasingdetails: 30 Monate 10.000 km/Jahr 0 € Sonderzahlung mit Kaufoption Stromverbrauch (kombiniert):157 kWh/100 kmCO₂-Emissionen kombiniert:0 g/kmCO₂-Klasse:A"
   }
  ],
  "page_text_quellen": [
