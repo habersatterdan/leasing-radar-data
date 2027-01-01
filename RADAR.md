@@ -1,4 +1,4 @@
-# Leasing-Radar (Stand 31.12.2026)
+# Leasing-Radar (Stand 01.01.2027)
 
 Effektiv = Rate + Einmalkosten je Monat. Ziel <= 250 EUR. `~` = Einmalkosten geschaetzt. (+N) = weitere gleiche Angebote.
 
@@ -6,7 +6,6 @@ Effektiv = Rate + Einmalkosten je Monat. Ziel <= 250 EUR. `~` = Einmalkosten ges
 
 | Auto | effektiv | Rate | Quelle | Hinweis |
 |---|---|---|---|---|
-| [⭐ Cupra Born 60 kwh ⚠️Vers.](http://www.leasingkostencheck.de/leasingangebot/cupra-born-60-kwh-ledcarplaynavivorbereitpdcnebel-2321d48c8df59c2dea0078e114928e9c-p/?offer_months=48) | 274 | 274 | lkc-ohne-anzahlung-privat | Reichweite lt. WLTP-Tabelle |
 | [Citroën ë-C3 Aircross Elektromotor 113 Standard-Range YOU](https://redirect.mivodo.com/?entity_id=5b8e0636-d049-4b2a-a747-8dd51bebc0e6&entity_type=vehicle_monthly_offer) | 227 | 210 | mivodo-marke-citroen | 10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Detailseite) |
 | [Opel Frontera Electric 43-kWh-Batterie 83kW Start](https://redirect.mivodo.com/?entity_id=f2cc57ed-e38b-491a-bd16-dca922b98014&entity_type=vehicle_monthly_offer) | 239 | 221 | mivodo-marke-opel | 10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Detailseite) |
 | [Fiat Grande Panda Icon 44 kWh](https://redirect.mivodo.com/?entity_id=8098e326-dfa9-49e7-90ed-c7dfe6abc2b7&entity_type=vehicle_monthly_offer) | 246 | 227 | mivodo-marke-fiat | 10.000 km, 0 EUR Anzahlung, ohne Foerderung belegt (Detailseite) |
@@ -19,7 +18,7 @@ Effektiv = Rate + Einmalkosten je Monat. Ziel <= 250 EUR. `~` = Einmalkosten ges
 | Auto | effektiv | Rate | Quelle | Hinweis |
 |---|---|---|---|---|
 | [Renault ZOE INTENS R135 Z.E. 50](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-intens-r135-ze-50-navigationsitzheizung-86a1987248d39035e0a8031b2d8c6b29-p/?offer_months=60) | 199 | 199 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
-| [Renault ZOE E-Tech Paket Evolution](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-e-tech-paket-evolution-ev50-110hp-c34e5a228c507b6f6a33634f9ff5896f-p/?offer_months=60) | 199 | 199 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
+| [Renault Kangoo E-Tech Van Start L1](http://www.leasingkostencheck.de/leasingangebot/renault-kangoo-b5e602488b88f6fbf17501db8e848dd0-p/?offer_months=60) | 199 | 199 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault Zoe EV50 R110 Equilibre](https://redirect.mivodo.com/?entity_id=5eaa8c0e-c021-44cc-aac8-a7896c440c11&entity_type=vehicle_monthly_offer) | 210 | 210 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault Zoe ZE50 R110 Life](https://redirect.mivodo.com/?entity_id=ecacb401-2fc8-42b0-8086-57541eb8f24f&entity_type=vehicle_monthly_offer) (+1) | 210 | 210 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault Megane E-Tech EV40 Equilibre](https://redirect.mivodo.com/?entity_id=500986bf-7dff-4bb4-b186-4a64e81dc210&entity_type=vehicle_monthly_offer) (+3) | 218 | 218 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
@@ -27,6 +26,7 @@ Effektiv = Rate + Einmalkosten je Monat. Ziel <= 250 EUR. `~` = Einmalkosten ges
 | [Renault Megane E-Tech EV40 130 Equilibre](https://redirect.mivodo.com/?entity_id=c56d1a56-0973-44d9-8bad-4949dcc81482&entity_type=vehicle_monthly_offer) (+4) | 224 | 224 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault ZOE Evolution EV50](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-evolution-ev50-hp110-gjrcss-schnellladung-ef7c2838a6c24da30b6ea7416fe47045-p/?offer_months=60) | 229 | 229 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault ZOE Iconic EV50](https://redirect.mivodo.com/?entity_id=8bdc99a8-c898-4772-92b5-afe0e1c1c9d0&entity_type=vehicle_monthly_offer) | ~232 | 215 | mivodo-marke-renault | Rate gilt fuer 5000 km, 10.000 km erfragen |
+| [Renault Zoe - Zoe EV50 R110 Equilibre](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-ev50-r110-equilibre-kauf-bat-ccs-nav-temp-leasing-privat-985108d07909df91c603b7fcb5890aee-p/?offer_months=36) | 238 | 238 | lkc-ohne-anzahlung-privat | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Citroën e-C3 Aircross](https://www.goleasy.de/inserate?dl=8eb4dda6-619b-434f-ad1f-c717f3d89828) | ~240 | 219 | goleasy-marke-citroen | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Fiat Grande Panda -e LA PRIMA](https://redirect.mivodo.com/?entity_id=a590f798-9bbe-4c65-a97d-23ae1cec621e&entity_type=vehicle_monthly_offer) | 246 | 219 | mivodo-marke-fiat | Rate gilt fuer 5000 km, 10.000 km erfragen |
 | [Renault ZOER135 Z.E. 50](https://www.goleasy.de/inserate?dl=b4154d9b-f184-4c6a-a697-b2dbb725f3ed) | 246 | 319 | goleasy-abo-e-auto | Abo, 6000 km inkl., Preis fuer 10.000 km erfragen |
@@ -52,9 +52,9 @@ ohne E-Auto-Förderung (ich kann sie nicht nutzen), dazu alle Einmalkosten (Übe
 Schlusszahlung) und den frühesten Liefertermin. Vielen Dank!
 ```
 
-**Renault ZOE E-Tech Paket Evolution** – [Angebot](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-e-tech-paket-evolution-ev50-110hp-c34e5a228c507b6f6a33634f9ff5896f-p/?offer_months=60)
+**Renault Kangoo E-Tech Van Start L1** – [Angebot](http://www.leasingkostencheck.de/leasingangebot/renault-kangoo-b5e602488b88f6fbf17501db8e848dd0-p/?offer_months=60)
 ```text
-Guten Tag, ich interessiere mich für Ihr Angebot Renault ZOE E-Tech Paket Evolution (199 EUR/Monat).
+Guten Tag, ich interessiere mich für Ihr Angebot Renault Kangoo E-Tech Van Start L1 (199 EUR/Monat).
 Bitte nennen Sie mir die Rate für Privatleasing mit 10.000 km/Jahr, 48 Monaten und 0 EUR Sonderzahlung,
 ohne E-Auto-Förderung (ich kann sie nicht nutzen), dazu alle Einmalkosten (Überführung, Zulassung,
 Schlusszahlung) und den frühesten Liefertermin. Vielen Dank!
@@ -89,17 +89,16 @@ Schlusszahlung) und den frühesten Liefertermin. Vielen Dank!
 | Auto | effektiv | Rate | Quelle | Hinweis |
 |---|---|---|---|---|
 | [Allego App Cashback](https://www.mydealz.de/deals/allego-bis-30-euro-cashback-fur-die-erste-ladung-neukunden-e-auto-laden-2895931?utm_source=rss&utm_medium=rss&utm_campaign=group-elektroautos&utm_content=allego-bis-30-euro-cashback-fur-die-erste-ladung-neukunden-e-auto-laden-2895931) | ~51 | 30 | mydealz-rss-elektroautos | unklar: km, anzahlung, laufzeit, reichweite, ps, privat |
-| [Fiat 500](https://www.fiat.de/aktuelle-angebote) | ~170 | 149 | hersteller-fiat | unklar: km, anzahlung, laufzeit, reichweite, ps, privat |
-| [Fiat Grande Panda](https://www.fiat.de/aktuelle-angebote) (+1) | ~170 | 149 | hersteller-fiat | unklar: km, anzahlung, laufzeit, reichweite, ps, privat |
+| [Fiat 500](https://www.fiat.de/aktuelle-angebote) (+1) | ~170 | 149 | hersteller-fiat | unklar: km, anzahlung, laufzeit, reichweite, ps, privat |
+| [Fiat Grande Panda](https://www.fiat.de/aktuelle-angebote) (+2) | ~170 | 149 | hersteller-fiat | unklar: km, anzahlung, laufzeit, reichweite, ps, privat |
 | [Renault ZOE R110 Z.E. 50 Experience](http://www.leasingkostencheck.de/leasingangebot/renault-zoe-r110-ze-50-experience-ab679ba0bf1609785815972162f1c344-p/?offer_months=60) (+1) | 179 | 179 | lkc-ohne-anzahlung-privat | unklar: reichweite |
 | [Renault ZOER110/Z.E. 50 Batteriekauf Experience](https://www.goleasy.de/inserate?dl=bfe9ef8e-18ef-4076-9226-223ddf108b0f) | ~196 | 179 | goleasy-marke-renault | unklar: anzahlung, reichweite |
 | [Hyundai KONA Elektro Trend](http://www.leasingkostencheck.de/leasingangebot/hyundai-kona-elektro-trend-100kw-392kwh-sitzheizung-car-7351bb528965a76999345ae1e2f1107e-p/?offer_months=48) | 219 | 219 | lkc-ohne-anzahlung-privat | unklar: reichweite |
-| [Fiat 600](https://www.fiat.de/aktuelle-angebote) | ~220 | 199 | hersteller-fiat | unklar: km, anzahlung, laufzeit, reichweite, ps, privat |
-| [Fiat Qubo L](https://www.fiat.de/aktuelle-angebote) | ~220 | 199 | hersteller-fiat | unklar: km, anzahlung, laufzeit, reichweite, ps, privat |
+| [Fiat 600](https://www.fiat.de/aktuelle-angebote) (+1) | ~220 | 199 | hersteller-fiat | unklar: km, anzahlung, laufzeit, reichweite, ps, privat |
+| [Fiat Qubo L](https://www.fiat.de/aktuelle-angebote) (+1) | ~220 | 199 | hersteller-fiat | unklar: km, anzahlung, laufzeit, reichweite, ps, privat |
 | [Kia EV2 Frontantrieb, 4-Sitzer, 61,0-kWh-Batterie GT-Line](https://www.kia.com/de/angebote/angebote/) | ~220 | 199 | hersteller-kia | unklar: km, anzahlung, laufzeit |
 | [Renault ZOE R110/Z.E. 50](https://www.goleasy.de/inserate?dl=a55d5ddd-a7f9-4fc2-86a5-5d3abbfb734f) (+1) | ~230 | 209 | goleasy-marke-renault | unklar: anzahlung, reichweite |
 | [Citroën ë-C3 Aircross Elektromotor 113 Standard-Range PLUS](https://redirect.mivodo.com/?entity_id=2db65940-e860-437a-a9d3-a5a00e6e6125&entity_type=vehicle_monthly_offer) | 231 | 231 | mivodo-marke-citroen | unklar: anzahlung, laufzeit |
-| [Citroën e-C3](https://www.goleasy.de/inserate?dl=d7178315-dfd1-44eb-b215-595b2f51a37b) (+3) | ~241 | 199 | goleasy-marke-citroen | unklar: anzahlung, reichweite, ps |
 | [Citroën ë-C3 Aircross Standard-Range MAX](https://redirect.mivodo.com/?entity_id=7cd1f927-b3c9-4d10-9856-d493eddb68b1&entity_type=vehicle_monthly_offer) | 248 | 248 | mivodo-marke-citroen | unklar: anzahlung, laufzeit |
 | [Opel Frontera Electric 43-kWh-Batterie 83kW Edition](https://redirect.mivodo.com/?entity_id=615f4da5-169a-40c4-a407-a5928ccc7e16&entity_type=vehicle_monthly_offer) | 248 | 232 | mivodo-marke-opel | unklar: anzahlung |
 | [Citroën ë-C3 Aircross Extended-R. COLLECTIION](https://redirect.mivodo.com/?entity_id=b2cec117-8c5f-471c-966d-1617786c7a28&entity_type=vehicle_monthly_offer) | 254 | 254 | mivodo-marke-citroen | unklar: anzahlung, laufzeit |
@@ -111,8 +110,9 @@ Schlusszahlung) und den frühesten Liefertermin. Vielen Dank!
 | [Opel Frontera Electric Edition](https://redirect.mivodo.com/?entity_id=d4a58687-28c6-4b41-92ea-d967a591d15c&entity_type=vehicle_monthly_offer) | 265 | 249 | mivodo-marke-opel | unklar: anzahlung |
 | [Opel Frontera Electric GS](https://redirect.mivodo.com/?entity_id=7c2b563c-4362-4e65-8c6b-a53d2f9e778c&entity_type=vehicle_monthly_offer) | 265 | 249 | mivodo-marke-opel | unklar: anzahlung |
 | [Fiat Grande Panda La Prima](https://redirect.mivodo.com/?entity_id=9089f919-2294-4b53-9ad5-72716193bf30&entity_type=vehicle_monthly_offer) (+1) | 268 | 252 | mivodo-marke-fiat | unklar: anzahlung, reichweite |
-| [Renault Megane E-TECH EV40 TECHNO](http://www.leasingkostencheck.de/leasingangebot/renault-megane-e-tech-ev40-130hp-techno-boost-charge-7eaf5760b9d4b019e5226bf2f8ad3183-p/?offer_months=60) | 269 | 269 | lkc-ohne-anzahlung-privat | unklar: reichweite |
+| [Renault Megane E-TECH EV40 TECHNO](http://www.leasingkostencheck.de/leasingangebot/renault-megane-e-tech-ev40-130hp-techno-boost-charge-7eaf5760b9d4b019e5226bf2f8ad3183-p/?offer_months=60) (+1) | 269 | 269 | lkc-ohne-anzahlung-privat | unklar: reichweite |
 | [Renault Megane E-TECH Equilibre EV40](http://www.leasingkostencheck.de/leasingangebot/renault-megane-e-tech-equilibre-ev40-ccs-acc-kamera-efe431b48ee493b8d60a2c41af97ab2d-p/?offer_months=48) | 269 | 269 | lkc-ohne-anzahlung-privat | unklar: reichweite |
+| [Hyundai Inster 49 kWh Select](https://redirect.mivodo.com/?entity_id=61d9b6b8-87a5-4c3d-8f69-c460089420e5&entity_type=vehicle_monthly_offer) | 269 | 250 | mivodo-marke-hyundai | unklar: anzahlung |
 
 ## 🏦 Finanzierung (eff. Zins <= 2,5 %)
 
